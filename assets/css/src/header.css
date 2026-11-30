@@ -1,0 +1,61 @@
+.site-header {
+	position: relative;
+	border-block-end: 1px solid var(--wp--preset--color--border);
+	background: var(--wp--preset--color--base);
+}
+
+.site-header__inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding-block: 1rem;
+}
+
+.st-header-stacked .site-header__inner {
+	flex-direction: column;
+	justify-content: center;
+	text-align: center;
+}
+
+.site-title {
+	margin: 0;
+	font-size: var(--wp--preset--font-size--large);
+	font-weight: 700;
+	line-height: 1.2;
+}
+
+.site-title a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.site-description {
+	margin: 0.15em 0 0;
+	font-size: var(--wp--preset--font-size--small);
+	color: var(--wp--preset--color--contrast-muted);
+}
+
+.custom-logo {
+	width: auto;
+	max-height: 3.5rem;
+}
+
+.custom-logo-link {
+	display: inline-block;
+	line-height: 0;
+}
+
+.st-transparent-header .site-header {
+	position: absolute;
+	z-index: 10;
+	border-color: transparent;
+	background: transparent;
+	inset-block-start: 0;
+	inset-inline: 0;
+}
+
+.admin-bar.st-transparent-header .site-header {
+	inset-block-start: var(--wp-admin--admin-bar--height, 32px);
+}

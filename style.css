@@ -1,0 +1,19 @@
+/*
+Theme Name: SmokyTheme
+Theme URI: https://smokytheme.com/
+Author: SmokySystems
+Author URI: https://smokysystems.com/
+Description: A fast, lightweight and translation-ready WordPress theme. No jQuery, no render-blocking requests, one small inline stylesheet, and classic templates powered by theme.json so the editor matches the front end.
+Version: 0.1.0
+Requires at least: 6.6
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: smokytheme
+Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
+
+SmokyTheme is distributed under the terms of the GNU GPL.
+This file only holds the theme header. All styles are printed inline by the theme
+(see assets/css/src) to avoid an extra render-blocking request.
+*/

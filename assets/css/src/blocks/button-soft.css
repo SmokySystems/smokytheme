@@ -1,0 +1,9 @@
+.wp-block-button.is-style-soft .wp-block-button__link {
+	background: color-mix(in srgb, var(--wp--preset--color--accent) 12%, transparent);
+	color: var(--wp--preset--color--accent);
+}
+
+.wp-block-button.is-style-soft .wp-block-button__link:hover {
+	background: color-mix(in srgb, var(--wp--preset--color--accent) 20%, transparent);
+	color: var(--wp--preset--color--accent-hover);
+}
