@@ -11,6 +11,12 @@ msgctxt "post author"
 msgid "By"
 msgstr ""
 
+#: comments.php
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
 #: inc/class-smokytheme-customizer.php
 msgid "1 column"
 msgstr ""
@@ -21,6 +27,22 @@ msgstr ""
 
 #: inc/class-smokytheme-customizer.php
 msgid "3 columns"
+msgstr ""
+
+#: patterns/hero.php
+msgid "A clear headline that says what you do"
+msgstr ""
+
+#: patterns/hero.php
+msgid "A large heading, a short text and two buttons."
+msgstr ""
+
+#: patterns/call-to-action.php
+msgid "A short message with a button on a coloured background."
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "All fonts are included in the theme and served from your own site."
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
@@ -44,6 +66,10 @@ msgid "Blog, archives and search"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
+msgid "Body font"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
 msgid "Borders"
 msgstr ""
 
@@ -55,12 +81,20 @@ msgstr ""
 msgid "Build the header with"
 msgstr ""
 
+#: patterns/call-to-action.php
+msgid "Call to action"
+msgstr ""
+
 #: inc/class-smokytheme-customizer.php
 msgid "Columns in post lists"
 msgstr ""
 
 #: comments.php
 msgid "Comments are closed."
+msgstr ""
+
+#: patterns/call-to-action.php
+msgid "Contact us"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
@@ -91,8 +125,16 @@ msgstr ""
 msgid "Default"
 msgstr ""
 
+#: patterns/features.php
+msgid "Describe the benefit in one or two short sentences."
+msgstr ""
+
 #: inc/class-smokytheme-customizer.php
 msgid "Excerpt length (words)"
+msgstr ""
+
+#: patterns/features.php
+msgid "First feature"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
@@ -111,6 +153,10 @@ msgstr ""
 msgid "Footer widget columns"
 msgstr ""
 
+#: patterns/hero.php
+msgid "Get started"
+msgstr ""
+
 #: inc/class-smokytheme-customizer.php
 msgid "Header"
 msgstr ""
@@ -119,12 +165,24 @@ msgstr ""
 msgid "Header layout"
 msgstr ""
 
+#: inc/class-smokytheme-customizer.php
+msgid "Heading font"
+msgstr ""
+
+#: patterns/hero.php
+msgid "Hero"
+msgstr ""
+
 #: inc/class-smokytheme-layout.php
 msgid "Hide the title (screen readers still read it)"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
 msgid "Layout"
+msgstr ""
+
+#: patterns/hero.php
+msgid "Learn more"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
@@ -175,6 +233,10 @@ msgstr ""
 msgid "Nothing was found at this address. Try a search instead."
 msgstr ""
 
+#: patterns/hero.php
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+
 #: template-parts/content/content-page.php template-parts/content/content-single.php
 msgid "Page"
 msgstr ""
@@ -195,8 +257,16 @@ msgstr ""
 msgid "Primary menu"
 msgstr ""
 
+#: patterns/call-to-action.php
+msgid "Ready to talk?"
+msgstr ""
+
 #: search.php
 msgid "Search results for: %s"
+msgstr ""
+
+#: patterns/features.php
+msgid "Second feature"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
@@ -227,12 +297,16 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: inc/class-smokytheme-customizer.php
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-setup.php
 msgid "SmokyTheme"
 msgstr ""
 
 #: inc/class-smokytheme-layout.php
 msgid "SmokyTheme settings"
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "System font (fastest)"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
@@ -243,8 +317,24 @@ msgstr ""
 msgid "There is nothing here yet."
 msgstr ""
 
+#: patterns/features.php
+msgid "Third feature"
+msgstr ""
+
+#: patterns/features.php
+msgid "Three columns with a heading and a short text each."
+msgstr ""
+
+#: patterns/features.php
+msgid "Three features"
+msgstr ""
+
 #: inc/class-smokytheme-layout.php
 msgid "Transparent header over the content"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Typography"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php

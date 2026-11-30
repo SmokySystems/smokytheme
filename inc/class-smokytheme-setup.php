@@ -20,6 +20,7 @@ class SmokyTheme_Setup {
 	public function __construct() {
 		add_action( 'after_setup_theme', array( $this, 'setup' ) );
 		add_action( 'widgets_init', array( $this, 'register_sidebars' ) );
+		add_action( 'init', array( $this, 'register_pattern_category' ) );
 		add_filter( 'should_load_separate_core_block_assets', '__return_true' );
 		add_filter( 'excerpt_length', array( $this, 'excerpt_length' ) );
 		add_filter( 'excerpt_more', array( $this, 'excerpt_more' ) );
@@ -117,5 +118,15 @@ class SmokyTheme_Setup {
 	 */
 	public function excerpt_more() {
 		return '&hellip;';
+	}
+
+	/**
+	 * Registers the pattern category used by the bundled patterns.
+	 */
+	public function register_pattern_category() {
+		register_block_pattern_category(
+			'smokytheme',
+			array( 'label' => __( 'SmokyTheme', 'smokytheme' ) )
+		);
 	}
 }
