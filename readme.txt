@@ -30,7 +30,7 @@ SmokyTheme is built for speed, especially on mobile. Its styles are printed inli
 
 == Privacy ==
 
-SmokyTheme makes no external requests and collects no data by default. It uses a system font until you choose a Google Font in Appearance > Customize > SmokyTheme > Typography. When you publish that change, your web server (not your visitors' browsers) downloads the font files once from Google Fonts (fonts.googleapis.com and fonts.gstatic.com) and stores them in wp-content/uploads/fonts. Your server's IP address is sent to Google for that download. After that, the fonts are served from your own site and visitors never contact Google. The theme never downloads anything on its own without you saving that setting.
+SmokyTheme makes no external requests and collects no data by default. It uses a system font until you choose a Google Font in Appearance > Customize > SmokyTheme > Typography. When you publish that change, your web server (not your visitors' browsers) downloads the font files once from Google Fonts (fonts.googleapis.com and fonts.gstatic.com) and stores them in wp-content/uploads/smokytheme/fonts. Your server's IP address is sent to Google for that download. After that, the fonts are served from your own site and visitors never contact Google. The theme never downloads anything on its own without you saving that setting.
 
 == Changelog ==
 
