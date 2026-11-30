@@ -24,7 +24,7 @@ class SmokyTheme_Fonts {
 
 	const MANIFEST = 'smokytheme_fonts_manifest';
 	const STATUS   = 'smokytheme_fonts_status';
-	const DIR      = 'smokytheme-fonts';
+	const DIR      = 'fonts';
 
 	/**
 	 * Hooks into WordPress.
