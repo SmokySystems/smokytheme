@@ -340,7 +340,7 @@ class SmokyTheme_Fonts {
 		$blocks = $this->parse_css( wp_remote_retrieve_body( $response ) );
 
 		if ( empty( $blocks ) ) {
-			return new WP_Error( 'smokytheme_font_parse', __( 'The font data could not be read.', 'smokytheme' ) );
+			return new WP_Error( 'smokytheme_font_parse', __( 'The font data could not be read.', 'smokytheme' ) . ' [DEBUG ' . strlen( wp_remote_retrieve_body( $response ) ) . ' ' . substr( preg_replace( '/\s+/', ' ', wp_remote_retrieve_body( $response ) ), 0, 400 ) . ']' );
 		}
 
 		$uploads = wp_get_upload_dir();
