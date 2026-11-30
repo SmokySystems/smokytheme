@@ -139,3 +139,23 @@
 		grid-template-columns: repeat(3, minmax(0, 1fr));
 	}
 }
+
+/* WordPress core classes. */
+.sticky .entry-title::after {
+	content: "\2605";
+	margin-inline-start: 0.4em;
+	color: var(--wp--preset--color--accent);
+	font-size: 0.7em;
+}
+
+.gallery-caption {
+	margin: 0.25em 0 0;
+	font-size: var(--wp--preset--font-size--small);
+	text-align: center;
+}
+
+.bypostauthor > .comment-body .fn::after {
+	content: "\2713";
+	margin-inline-start: 0.35em;
+	color: var(--wp--preset--color--accent);
+}
