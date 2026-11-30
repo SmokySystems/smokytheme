@@ -86,19 +86,49 @@ class SmokyTheme_Customizer {
 	 * @param WP_Customize_Manager $wp_customize Customizer manager.
 	 */
 	private function register_typography( $wp_customize ) {
+		require_once get_template_directory() . '/inc/class-smokytheme-font-control.php';
+
+		$description = esc_html__( 'Pick any Google Font. When you publish, your site downloads the font once and serves it itself, so visitors never contact Google.', 'smokytheme' );
+
+		foreach ( SmokyTheme_Fonts::errors() as $family => $message ) {
+			/* translators: 1: font name, 2: error message. */
+			$description .= ' ' . sprintf( esc_html__( '%1$s could not be downloaded: %2$s', 'smokytheme' ), esc_html( $family ), esc_html( $message ) );
+		}
+
 		$wp_customize->add_section(
 			'smokytheme_typography',
 			array(
 				'title'       => esc_html__( 'Typography', 'smokytheme' ),
-				'description' => esc_html__( 'All fonts are included in the theme and served from your own site.', 'smokytheme' ),
+				'description' => $description,
 				'panel'       => 'smokytheme',
 			)
 		);
 
-		$choices = SmokyTheme_Fonts::choices();
+		$labels   = array(
+			'font_body'     => __( 'Body font', 'smokytheme' ),
+			'font_headings' => __( 'Heading font', 'smokytheme' ),
+		);
+		$defaults = SmokyTheme_Options::defaults();
 
-		$this->add_select( $wp_customize, 'font_body', 'smokytheme_typography', __( 'Body font', 'smokytheme' ), $choices );
-		$this->add_select( $wp_customize, 'font_headings', 'smokytheme_typography', __( 'Heading font', 'smokytheme' ), $choices );
+		foreach ( $labels as $key => $label ) {
+			$wp_customize->add_setting(
+				'smokytheme_' . $key,
+				array(
+					'default'           => $defaults[ $key ],
+					'sanitize_callback' => array( 'SmokyTheme_Fonts', 'sanitize' ),
+				)
+			);
+			$wp_customize->add_control(
+				new SmokyTheme_Font_Control(
+					$wp_customize,
+					'smokytheme_' . $key,
+					array(
+						'label'   => $label,
+						'section' => 'smokytheme_typography',
+					)
+				)
+			);
+		}
 	}
 
 	/**

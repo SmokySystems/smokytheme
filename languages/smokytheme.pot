@@ -42,10 +42,6 @@ msgid "A short message with a button on a coloured background."
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
-msgid "All fonts are included in the theme and served from your own site."
-msgstr ""
-
-#: inc/class-smokytheme-customizer.php
 msgid "Alternative background"
 msgstr ""
 
@@ -305,7 +301,7 @@ msgstr ""
 msgid "SmokyTheme settings"
 msgstr ""
 
-#: inc/class-smokytheme-fonts.php
+#: inc/class-smokytheme-font-control.php
 msgid "System font (fastest)"
 msgstr ""
 
@@ -343,4 +339,53 @@ msgstr ""
 
 #: inc/class-smokytheme-setup.php
 msgid "Widgets shown next to your content."
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Pick any Google Font. When you publish, your site downloads the font once and serves it itself, so visitors never contact Google."
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+#. translators: 1: font name, 2: error message.
+msgid "%1$s could not be downloaded: %2$s"
+msgstr ""
+
+#: inc/class-smokytheme-font-control.php
+msgid "Popular"
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "Sans serif"
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "Serif"
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "Monospace"
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "Display"
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "Handwriting"
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "Google Fonts did not return this font."
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "The font data could not be read."
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "The uploads folder is not writable."
+msgstr ""
+
+#: inc/class-smokytheme-fonts.php
+msgid "A font file could not be downloaded."
 msgstr ""
