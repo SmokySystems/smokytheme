@@ -44,8 +44,6 @@ class SmokyTheme_Options {
 					'header_source'    => 'classic',
 					'footer_source'    => 'classic',
 					'footer_columns'   => 3,
-					'font_body'        => 'system',
-					'font_headings'    => 'system',
 					'footer_copyright' => '&copy; {year} {site_title}',
 				)
 			);

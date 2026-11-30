@@ -46,7 +46,6 @@ class SmokyTheme_Customizer {
 		);
 
 		$this->register_layout( $wp_customize );
-		$this->register_typography( $wp_customize );
 		$this->register_header( $wp_customize );
 		$this->register_blog( $wp_customize );
 		$this->register_footer( $wp_customize );
@@ -78,57 +77,6 @@ class SmokyTheme_Customizer {
 		$this->add_select( $wp_customize, 'layout_blog', 'smokytheme_layout', __( 'Blog, archives and search', 'smokytheme' ), $sidebar_choices );
 		$this->add_select( $wp_customize, 'layout_post', 'smokytheme_layout', __( 'Single posts', 'smokytheme' ), $sidebar_choices );
 		$this->add_select( $wp_customize, 'layout_page', 'smokytheme_layout', __( 'Pages', 'smokytheme' ), $sidebar_choices );
-	}
-
-	/**
-	 * Typography section.
-	 *
-	 * @param WP_Customize_Manager $wp_customize Customizer manager.
-	 */
-	private function register_typography( $wp_customize ) {
-		require_once get_template_directory() . '/inc/class-smokytheme-font-control.php';
-
-		$description = esc_html__( 'Pick any Google Font. When you publish, your site downloads the font once and serves it itself, so visitors never contact Google.', 'smokytheme' );
-
-		foreach ( SmokyTheme_Fonts::errors() as $family => $message ) {
-			/* translators: 1: font name, 2: error message. */
-			$description .= ' ' . sprintf( esc_html__( '%1$s could not be downloaded: %2$s', 'smokytheme' ), esc_html( $family ), esc_html( $message ) );
-		}
-
-		$wp_customize->add_section(
-			'smokytheme_typography',
-			array(
-				'title'       => esc_html__( 'Typography', 'smokytheme' ),
-				'description' => $description,
-				'panel'       => 'smokytheme',
-			)
-		);
-
-		$labels   = array(
-			'font_body'     => __( 'Body font', 'smokytheme' ),
-			'font_headings' => __( 'Heading font', 'smokytheme' ),
-		);
-		$defaults = SmokyTheme_Options::defaults();
-
-		foreach ( $labels as $key => $label ) {
-			$wp_customize->add_setting(
-				'smokytheme_' . $key,
-				array(
-					'default'           => $defaults[ $key ],
-					'sanitize_callback' => array( 'SmokyTheme_Fonts', 'sanitize' ),
-				)
-			);
-			$wp_customize->add_control(
-				new SmokyTheme_Font_Control(
-					$wp_customize,
-					'smokytheme_' . $key,
-					array(
-						'label'   => $label,
-						'section' => 'smokytheme_typography',
-					)
-				)
-			);
-		}
 	}
 
 	/**
