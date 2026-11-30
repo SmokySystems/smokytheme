@@ -35,7 +35,6 @@ class SmokyTheme_Fonts {
 		add_filter( 'block_editor_settings_all', array( $this, 'editor_settings' ) );
 		add_filter( 'wp_theme_json_data_theme', array( $this, 'filter_theme_json' ) );
 		add_action( 'customize_save_after', array( $this, 'sync' ) );
-		add_action( 'admin_init', array( $this, 'maybe_retry' ) );
 	}
 
 	/**
@@ -267,7 +266,8 @@ class SmokyTheme_Fonts {
 	}
 
 	/**
-	 * Downloads the chosen fonts that are not on the site yet.
+	 * Downloads the chosen fonts that are not on the site yet. Runs only when the
+	 * site owner saves the Customizer, never on its own.
 	 */
 	public function sync() {
 		$manifest = self::manifest();
@@ -292,20 +292,6 @@ class SmokyTheme_Fonts {
 		update_option( self::MANIFEST, $manifest );
 		update_option( self::STATUS, array( 'errors' => $errors ), false );
 		WP_Theme_JSON_Resolver::clean_cached_data();
-	}
-
-	/**
-	 * Tries again, at most once an hour, when a chosen font failed to download.
-	 */
-	public function maybe_retry() {
-		$status = get_option( self::STATUS, array() );
-
-		if ( empty( $status['errors'] ) || get_transient( 'smokytheme_fonts_retry' ) ) {
-			return;
-		}
-
-		set_transient( 'smokytheme_fonts_retry', 1, HOUR_IN_SECONDS );
-		$this->sync();
 	}
 
 	/**
