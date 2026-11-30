@@ -29,6 +29,10 @@
 	padding-block: var(--wp--preset--spacing--60, 3rem);
 }
 
+.st-title-hidden .site-main--full {
+	padding-block-start: 0;
+}
+
 .site-main--full .entry-header,
 .site-main--full .entry-content > * {
 	max-width: var(--st-container, 1200px);

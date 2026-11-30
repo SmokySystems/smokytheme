@@ -25,6 +25,7 @@ class SmokyTheme_Layout {
 		add_filter( 'body_class', array( $this, 'body_class' ) );
 		add_action( 'add_meta_boxes', array( $this, 'add_meta_box' ) );
 		add_action( 'save_post', array( $this, 'save_meta_box' ) );
+		add_action( 'init', array( $this, 'register_meta' ) );
 	}
 
 	/**
@@ -82,11 +83,49 @@ class SmokyTheme_Layout {
 			$classes[] = 'st-header-stacked';
 		}
 
+		if ( self::is_title_hidden() ) {
+			$classes[] = 'st-title-hidden';
+		}
+
 		if ( is_singular() && get_post_meta( get_queried_object_id(), self::META_TRANSPARENT, true ) ) {
 			$classes[] = 'st-transparent-header';
 		}
 
 		return $classes;
+	}
+
+	/**
+	 * Exposes the per-page settings to the REST API so the block editor and
+	 * tools can read and write them.
+	 */
+	public function register_meta() {
+		$args = array(
+			'single'        => true,
+			'show_in_rest'  => true,
+			'auth_callback' => static function ( $allowed, $meta_key, $post_id ) {
+				return current_user_can( 'edit_post', $post_id );
+			},
+		);
+
+		foreach ( array( 'post', 'page' ) as $post_type ) {
+			register_post_meta(
+				$post_type,
+				self::META_LAYOUT,
+				array_merge(
+					$args,
+					array(
+						'type'              => 'string',
+						'sanitize_callback' => static function ( $value ) {
+							return in_array( $value, array( 'right', 'left', 'none' ), true ) ? $value : '';
+						},
+					)
+				)
+			);
+
+			foreach ( array( self::META_HIDE_TITLE, self::META_TRANSPARENT ) as $key ) {
+				register_post_meta( $post_type, $key, array_merge( $args, array( 'type' => 'boolean' ) ) );
+			}
+		}
 	}
 
 	/**
