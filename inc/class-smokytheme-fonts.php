@@ -319,28 +319,33 @@ class SmokyTheme_Fonts {
 			$wanted = array( (int) $catalog[ $family ][1][0] );
 		}
 
-		$url      = 'https://fonts.googleapis.com/css2?family=' . rawurlencode( $family ) . ':wght@' . implode( ';', $wanted ) . '&display=swap';
-		$response = wp_remote_get(
-			$url,
-			array(
-				'timeout'    => 20,
-				// A current browser agent makes Google answer with woff2 files split by script.
-				'user-agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
-			)
-		);
+		$url    = 'https://fonts.googleapis.com/css2?family=' . rawurlencode( $family ) . ':wght@' . implode( ';', $wanted ) . '&display=swap';
+		$blocks = array();
+		$error  = null;
 
-		if ( is_wp_error( $response ) ) {
-			return $response;
+		// Google sometimes answers with an empty or partial stylesheet, so try twice.
+		for ( $attempt = 0; $attempt < 2 && empty( $blocks ); $attempt++ ) {
+			$response = wp_remote_get(
+				$url,
+				array(
+					'timeout'    => 20,
+					// A current browser agent makes Google answer with woff2 files split by script.
+					'user-agent' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+				)
+			);
+
+			if ( is_wp_error( $response ) ) {
+				$error = $response;
+			} elseif ( 200 !== (int) wp_remote_retrieve_response_code( $response ) ) {
+				$error = new WP_Error( 'smokytheme_font_css', __( 'Google Fonts did not return this font.', 'smokytheme' ) );
+			} else {
+				$blocks = $this->parse_css( wp_remote_retrieve_body( $response ) );
+				$error  = new WP_Error( 'smokytheme_font_parse', __( 'The font data could not be read.', 'smokytheme' ) );
+			}
 		}
-
-		if ( 200 !== (int) wp_remote_retrieve_response_code( $response ) ) {
-			return new WP_Error( 'smokytheme_font_css', __( 'Google Fonts did not return this font.', 'smokytheme' ) );
-		}
-
-		$blocks = $this->parse_css( wp_remote_retrieve_body( $response ) );
 
 		if ( empty( $blocks ) ) {
-			return new WP_Error( 'smokytheme_font_parse', __( 'The font data could not be read.', 'smokytheme' ) . ' [DEBUG ' . strlen( wp_remote_retrieve_body( $response ) ) . ' ' . substr( preg_replace( '/\s+/', ' ', wp_remote_retrieve_body( $response ) ), 0, 400 ) . ']' );
+			return $error;
 		}
 
 		$uploads = wp_get_upload_dir();
