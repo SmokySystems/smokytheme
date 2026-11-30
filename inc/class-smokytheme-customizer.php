@@ -46,6 +46,7 @@ class SmokyTheme_Customizer {
 		);
 
 		$this->register_layout( $wp_customize );
+		$this->register_typography( $wp_customize );
 		$this->register_header( $wp_customize );
 		$this->register_blog( $wp_customize );
 		$this->register_footer( $wp_customize );
@@ -77,6 +78,27 @@ class SmokyTheme_Customizer {
 		$this->add_select( $wp_customize, 'layout_blog', 'smokytheme_layout', __( 'Blog, archives and search', 'smokytheme' ), $sidebar_choices );
 		$this->add_select( $wp_customize, 'layout_post', 'smokytheme_layout', __( 'Single posts', 'smokytheme' ), $sidebar_choices );
 		$this->add_select( $wp_customize, 'layout_page', 'smokytheme_layout', __( 'Pages', 'smokytheme' ), $sidebar_choices );
+	}
+
+	/**
+	 * Typography section.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 */
+	private function register_typography( $wp_customize ) {
+		$wp_customize->add_section(
+			'smokytheme_typography',
+			array(
+				'title'       => esc_html__( 'Typography', 'smokytheme' ),
+				'description' => esc_html__( 'All fonts are included in the theme and served from your own site.', 'smokytheme' ),
+				'panel'       => 'smokytheme',
+			)
+		);
+
+		$choices = SmokyTheme_Fonts::choices();
+
+		$this->add_select( $wp_customize, 'font_body', 'smokytheme_typography', __( 'Body font', 'smokytheme' ), $choices );
+		$this->add_select( $wp_customize, 'font_headings', 'smokytheme_typography', __( 'Heading font', 'smokytheme' ), $choices );
 	}
 
 	/**

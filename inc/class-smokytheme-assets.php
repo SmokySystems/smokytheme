@@ -94,7 +94,12 @@ class SmokyTheme_Assets {
 			$css .= $this->read_file( $path );
 		}
 
-		return $css;
+		/**
+		 * Filters the combined inline theme CSS.
+		 *
+		 * @param string $css CSS.
+		 */
+		return apply_filters( 'smokytheme_inline_css', $css );
 	}
 
 	/**
