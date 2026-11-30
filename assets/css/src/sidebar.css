@@ -1,0 +1,17 @@
+.widget {
+	margin-block-end: 2rem;
+}
+
+.widget-title {
+	margin: 0 0 0.75rem;
+	font-size: var(--wp--preset--font-size--medium);
+}
+
+.widget ul {
+	margin: 0;
+	padding-inline-start: 1.2em;
+}
+
+.widget li {
+	margin-block-end: 0.35em;
+}

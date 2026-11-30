@@ -1,0 +1,256 @@
+# SmokyTheme translation template.
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyTheme 0.1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"MIME-Version: 1.0\n"
+"X-Domain: smokytheme\n"
+
+#: inc/template-tags.php
+msgctxt "post author"
+msgid "By"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "1 column"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "2 columns"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "3 columns"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Alternative background"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Background"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Block template part (edit with blocks)"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Blog"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Blog, archives and search"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Borders"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Build the footer with"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Build the header with"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Columns in post lists"
+msgstr ""
+
+#: comments.php
+msgid "Comments are closed."
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Container width (px)"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
+msgid "Content and right sidebar"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
+msgid "Content only"
+msgstr ""
+
+#: template-parts/content/content.php
+msgid "Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Copyright text"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Customizer layout (fastest)"
+msgstr ""
+
+#: inc/class-smokytheme-layout.php
+msgid "Default"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Excerpt length (words)"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Footer"
+msgstr ""
+
+#: inc/class-smokytheme-setup.php
+msgid "Footer column %d"
+msgstr ""
+
+#: inc/class-smokytheme-setup.php template-parts/footer/footer.php
+msgid "Footer menu"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Footer widget columns"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Header"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Header layout"
+msgstr ""
+
+#: inc/class-smokytheme-layout.php
+msgid "Hide the title (screen readers still read it)"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
+msgid "Layout"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
+msgid "Left sidebar and content"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Links and buttons"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Links and buttons on hover"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Logo centered, menu below"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Logo left, menu right"
+msgstr ""
+
+#: template-parts/header/navigation.php
+msgid "Menu"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Muted text"
+msgstr ""
+
+#: single.php
+msgid "Next"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "No widget columns"
+msgstr ""
+
+#: template-parts/content/content-none.php
+msgid "Nothing found"
+msgstr ""
+
+#: template-parts/content/content-none.php
+msgid "Nothing matched your search. Try different keywords."
+msgstr ""
+
+#: 404.php
+msgid "Nothing was found at this address. Try a search instead."
+msgstr ""
+
+#: template-parts/content/content-page.php template-parts/content/content-single.php
+msgid "Page"
+msgstr ""
+
+#: 404.php
+msgid "Page not found"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Pages"
+msgstr ""
+
+#: single.php
+msgid "Previous"
+msgstr ""
+
+#: inc/class-smokytheme-setup.php template-parts/header/navigation.php
+msgid "Primary menu"
+msgstr ""
+
+#: search.php
+msgid "Search results for: %s"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Show the author"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Show the categories"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Show the date"
+msgstr ""
+
+#: inc/class-smokytheme-setup.php
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr ""
+
+#: inc/class-smokytheme-setup.php sidebar.php
+msgid "Sidebar"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Single posts"
+msgstr ""
+
+#: header.php
+msgid "Skip to content"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "SmokyTheme"
+msgstr ""
+
+#: inc/class-smokytheme-layout.php
+msgid "SmokyTheme settings"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Text"
+msgstr ""
+
+#: template-parts/content/content-none.php
+msgid "There is nothing here yet."
+msgstr ""
+
+#: inc/class-smokytheme-layout.php
+msgid "Transparent header over the content"
+msgstr ""
+
+#: inc/class-smokytheme-customizer.php
+msgid "Use {year} and {site_title} as placeholders."
+msgstr ""
+
+#: inc/class-smokytheme-setup.php
+msgid "Widgets shown next to your content."
+msgstr ""

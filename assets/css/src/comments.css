@@ -1,0 +1,66 @@
+.comments-area {
+	margin-block-start: 3rem;
+}
+
+.comments-title {
+	margin: 0 0 1.5rem;
+	font-size: var(--wp--preset--font-size--large);
+}
+
+.comment-list,
+.comment-list .children {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.comment-list .children {
+	padding-inline-start: 1.5rem;
+}
+
+.comment-body {
+	margin-block-end: 1.5rem;
+	padding-block-end: 1rem;
+	border-block-end: 1px solid var(--wp--preset--color--border);
+}
+
+.comment-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem 1rem;
+	margin-block-end: 0.5rem;
+	font-size: var(--wp--preset--font-size--small);
+}
+
+.comment-author {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	font-weight: 600;
+}
+
+.comment-author .avatar {
+	border-radius: 50%;
+}
+
+.comment-metadata a {
+	color: var(--wp--preset--color--contrast-muted);
+}
+
+.reply a {
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+}
+
+.comment-form label {
+	display: block;
+	margin-block-end: 0.25rem;
+}
+
+.comment-form input[type="text"],
+.comment-form input[type="email"],
+.comment-form input[type="url"],
+.comment-form textarea {
+	width: 100%;
+}
