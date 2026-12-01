@@ -25,10 +25,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<?php do_action( 'smokytheme_before_header' ); ?>
 
 	<?php
-	if ( 'block' === SmokyTheme_Options::get( 'header_source' ) && function_exists( 'block_template_part' ) ) {
-		block_template_part( 'header' );
-	} else {
-		get_template_part( 'template-parts/header/header' );
+	/**
+	 * Filters whether the theme prints its own header. Return false to replace it.
+	 *
+	 * @param bool $render Whether to print the theme header.
+	 */
+	if ( apply_filters( 'smokytheme_render_header', true ) ) {
+		if ( 'block' === SmokyTheme_Options::get( 'header_source' ) && function_exists( 'block_template_part' ) ) {
+			block_template_part( 'header' );
+		} else {
+			get_template_part( 'template-parts/header/header' );
+		}
 	}
 	?>
 
