@@ -2,7 +2,7 @@
 /**
  * Title: Hero with background image
  * Slug: smokytheme/hero-cover
- * Description: A full-width cover for the top of a page. Choose a background image and turn on Transparent header for this page.
+ * Description: A full-width cover for the top of a page. Choose a background image and turn on "Transparent header over the content" for this page.
  * Categories: smokytheme, featured
  * Keywords: hero, banner, cover, image
  *

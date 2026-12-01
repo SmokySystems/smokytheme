@@ -354,5 +354,5 @@ msgstr ""
 #: patterns/hero-cover.php
 msgid ""
 "A full-width cover for the top of a page. Choose a background image and turn"
-" on Transparent header for this page."
+" on \"Transparent header over the content\" for this page."
 msgstr ""
