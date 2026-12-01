@@ -346,3 +346,13 @@ msgstr ""
 #: inc/class-smokytheme-customizer.php:110
 msgid "Keep the header visible while scrolling"
 msgstr ""
+
+#: patterns/hero-cover.php
+msgid "Hero with background image"
+msgstr ""
+
+#: patterns/hero-cover.php
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on Transparent header for this page."
+msgstr ""

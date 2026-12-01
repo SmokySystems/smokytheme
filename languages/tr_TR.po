@@ -350,3 +350,15 @@ msgstr "İçeriğinizin yanında gösterilen bileşenler."
 #: inc/class-smokytheme-customizer.php:110
 msgid "Keep the header visible while scrolling"
 msgstr "Kaydırırken üstbilgiyi görünür tut"
+
+#: patterns/hero-cover.php
+msgid "Hero with background image"
+msgstr "Arka plan görselli kahraman alan"
+
+#: patterns/hero-cover.php
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on Transparent header for this page."
+msgstr ""
+"Sayfanın en üstü için tam genişlikte kapak. Bir arka plan görseli seçin ve "
+"bu sayfada Şeffaf üstbilgiyi açın."
