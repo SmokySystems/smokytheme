@@ -1,0 +1,348 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyTheme 0.1.0\n"
+"Last-Translator: SmokySystems\n"
+"Language-Team: Turkish\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: smokytheme\n"
+
+#: comments.php
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s yorum"
+msgstr[1] "%s yorum"
+
+#: inc/class-smokytheme-customizer.php
+msgid "1 column"
+msgstr "1 sütun"
+
+#: inc/class-smokytheme-customizer.php
+msgid "2 columns"
+msgstr "2 sütun"
+
+#: inc/class-smokytheme-customizer.php
+msgid "3 columns"
+msgstr "3 sütun"
+
+#: patterns/hero.php
+msgid "A clear headline that says what you do"
+msgstr "Ne yaptığınızı anlatan net bir başlık"
+
+#: patterns/hero.php
+msgid "A large heading, a short text and two buttons."
+msgstr "Büyük bir başlık, kısa bir metin ve iki düğme."
+
+#: patterns/call-to-action.php
+msgid "A short message with a button on a coloured background."
+msgstr "Renkli bir zeminde kısa bir mesaj ve bir düğme."
+
+#: inc/class-smokytheme-customizer.php
+msgid "Alternative background"
+msgstr "Alternatif arka plan"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Background"
+msgstr "Arka plan"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Block template part (edit with blocks)"
+msgstr "Blok şablon parçası (bloklarla düzenle)"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Blog"
+msgstr "Blog"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Blog, archives and search"
+msgstr "Blog, arşivler ve arama"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Borders"
+msgstr "Kenarlıklar"
+
+#: inc/class-smokytheme-block-styles.php
+msgid "Boxed"
+msgstr "Çerçeveli"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Build the footer with"
+msgstr "Altbilgiyi şununla oluştur"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Build the header with"
+msgstr "Üstbilgiyi şununla oluştur"
+
+#: inc/template-tags.php
+msgctxt "post author"
+msgid "By"
+msgstr "Yazar"
+
+#: patterns/call-to-action.php
+msgid "Call to action"
+msgstr "Harekete geçirici mesaj"
+
+#: inc/class-smokytheme-block-styles.php
+msgid "Card"
+msgstr "Kart"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Columns in post lists"
+msgstr "Yazı listelerindeki sütunlar"
+
+#: comments.php
+msgid "Comments are closed."
+msgstr "Yorumlar kapalı."
+
+#: patterns/call-to-action.php
+msgid "Contact us"
+msgstr "Bize ulaşın"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Container width (px)"
+msgstr "İçerik genişliği (px)"
+
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
+msgid "Content and right sidebar"
+msgstr "İçerik ve sağ kenar çubuğu"
+
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
+msgid "Content only"
+msgstr "Yalnızca içerik"
+
+#: template-parts/content/content.php
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "Devamını oku<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Copyright text"
+msgstr "Telif hakkı metni"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Customizer layout (fastest)"
+msgstr "Özelleştirici düzeni (en hızlı)"
+
+#: inc/class-smokytheme-layout.php
+msgid "Default"
+msgstr "Varsayılan"
+
+#: patterns/features.php
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Faydayı bir iki kısa cümleyle anlatın."
+
+#: inc/class-smokytheme-customizer.php
+msgid "Excerpt length (words)"
+msgstr "Özet uzunluğu (kelime)"
+
+#: patterns/features.php
+msgid "First feature"
+msgstr "Birinci özellik"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Footer"
+msgstr "Altbilgi"
+
+#: inc/class-smokytheme-setup.php
+msgid "Footer column %d"
+msgstr "Altbilgi sütunu %d"
+
+#: inc/class-smokytheme-setup.php template-parts/footer/footer.php
+msgid "Footer menu"
+msgstr "Altbilgi menüsü"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Footer widget columns"
+msgstr "Altbilgi bileşen sütunları"
+
+#: patterns/hero.php
+msgid "Get started"
+msgstr "Başlayın"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Header"
+msgstr "Üstbilgi"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Header layout"
+msgstr "Üstbilgi düzeni"
+
+#: patterns/hero.php
+msgid "Hero"
+msgstr "Kahraman alan"
+
+#: inc/class-smokytheme-layout.php
+msgid "Hide the title (screen readers still read it)"
+msgstr "Başlığı gizle (ekran okuyucular yine okur)"
+
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
+msgid "Layout"
+msgstr "Düzen"
+
+#: patterns/hero.php
+msgid "Learn more"
+msgstr "Daha fazla bilgi"
+
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-layout.php
+msgid "Left sidebar and content"
+msgstr "Sol kenar çubuğu ve içerik"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Links and buttons"
+msgstr "Bağlantılar ve düğmeler"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Links and buttons on hover"
+msgstr "Üzerine gelince bağlantılar ve düğmeler"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Logo centered, menu below"
+msgstr "Logo ortada, menü altta"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Logo left, menu right"
+msgstr "Logo solda, menü sağda"
+
+#: template-parts/header/navigation.php
+msgid "Menu"
+msgstr "Menü"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Muted text"
+msgstr "Soluk metin"
+
+#: single.php
+msgid "Next"
+msgstr "Sonraki"
+
+#: inc/class-smokytheme-customizer.php
+msgid "No widget columns"
+msgstr "Bileşen sütunu yok"
+
+#: template-parts/content/content-none.php
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
+
+#: template-parts/content/content-none.php
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Aramanızla eşleşen bir şey yok. Farklı anahtar kelimeler deneyin."
+
+#: 404.php
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Bu adreste bir şey bulunamadı. Bunun yerine aramayı deneyin."
+
+#: patterns/hero.php
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "Kimin için olduğunu ve neden önemli olduğunu anlatan bir iki cümle."
+
+#: template-parts/content/content-page.php
+#: template-parts/content/content-single.php
+msgid "Page"
+msgstr "Sayfa"
+
+#: 404.php
+msgid "Page not found"
+msgstr "Sayfa bulunamadı"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Pages"
+msgstr "Sayfalar"
+
+#: single.php
+msgid "Previous"
+msgstr "Önceki"
+
+#: inc/class-smokytheme-setup.php template-parts/header/navigation.php
+msgid "Primary menu"
+msgstr "Ana menü"
+
+#: patterns/call-to-action.php
+msgid "Ready to talk?"
+msgstr "Konuşmaya hazır mısınız?"
+
+#: search.php
+msgid "Search results for: %s"
+msgstr "Arama sonuçları: %s"
+
+#: patterns/features.php
+msgid "Second feature"
+msgstr "İkinci özellik"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Show the author"
+msgstr "Yazarı göster"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Show the categories"
+msgstr "Kategorileri göster"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Show the date"
+msgstr "Tarihi göster"
+
+#: inc/class-smokytheme-setup.php
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Altbilgide gösterilir. Sütun sayısı Özelleştirici'den ayarlanır."
+
+#: inc/class-smokytheme-setup.php sidebar.php
+msgid "Sidebar"
+msgstr "Kenar çubuğu"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Single posts"
+msgstr "Tekil yazılar"
+
+#: header.php
+msgid "Skip to content"
+msgstr "İçeriğe geç"
+
+#: inc/class-smokytheme-customizer.php inc/class-smokytheme-setup.php
+msgid "SmokyTheme"
+msgstr "SmokyTheme"
+
+#: inc/class-smokytheme-layout.php
+msgid "SmokyTheme settings"
+msgstr "SmokyTheme ayarları"
+
+#: inc/class-smokytheme-block-styles.php
+msgid "Soft"
+msgstr "Yumuşak"
+
+#: inc/class-smokytheme-block-styles.php
+msgid "Soft corners"
+msgstr "Yumuşak köşeler"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Text"
+msgstr "Metin"
+
+#: template-parts/content/content-none.php
+msgid "There is nothing here yet."
+msgstr "Burada henüz bir şey yok."
+
+#: patterns/features.php
+msgid "Third feature"
+msgstr "Üçüncü özellik"
+
+#: patterns/features.php
+msgid "Three columns with a heading and a short text each."
+msgstr "Her birinde başlık ve kısa metin olan üç sütun."
+
+#: patterns/features.php
+msgid "Three features"
+msgstr "Üç özellik"
+
+#: inc/class-smokytheme-layout.php
+msgid "Transparent header over the content"
+msgstr "İçeriğin üzerinde saydam üstbilgi"
+
+#: inc/class-smokytheme-customizer.php
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Yer tutucu olarak {year} ve {site_title} kullanın."
+
+#: inc/class-smokytheme-setup.php
+msgid "Widgets shown next to your content."
+msgstr "İçeriğinizin yanında gösterilen bileşenler."

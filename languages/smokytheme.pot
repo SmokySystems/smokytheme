@@ -2,14 +2,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: SmokyTheme 0.1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "X-Domain: smokytheme\n"
-
-#: inc/template-tags.php
-msgctxt "post author"
-msgid "By"
-msgstr ""
 
 #: comments.php
 msgid "%s comment"
@@ -65,6 +60,10 @@ msgstr ""
 msgid "Borders"
 msgstr ""
 
+#: inc/class-smokytheme-block-styles.php
+msgid "Boxed"
+msgstr ""
+
 #: inc/class-smokytheme-customizer.php
 msgid "Build the footer with"
 msgstr ""
@@ -73,8 +72,17 @@ msgstr ""
 msgid "Build the header with"
 msgstr ""
 
+#: inc/template-tags.php
+msgctxt "post author"
+msgid "By"
+msgstr ""
+
 #: patterns/call-to-action.php
 msgid "Call to action"
+msgstr ""
+
+#: inc/class-smokytheme-block-styles.php
+msgid "Card"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
@@ -102,7 +110,8 @@ msgid "Content only"
 msgstr ""
 
 #: template-parts/content/content.php
-msgid "Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
@@ -225,7 +234,8 @@ msgstr ""
 msgid "One or two sentences that explain who it is for and why it matters."
 msgstr ""
 
-#: template-parts/content/content-page.php template-parts/content/content-single.php
+#: template-parts/content/content-page.php
+#: template-parts/content/content-single.php
 msgid "Page"
 msgstr ""
 
@@ -291,6 +301,14 @@ msgstr ""
 
 #: inc/class-smokytheme-layout.php
 msgid "SmokyTheme settings"
+msgstr ""
+
+#: inc/class-smokytheme-block-styles.php
+msgid "Soft"
+msgstr ""
+
+#: inc/class-smokytheme-block-styles.php
+msgid "Soft corners"
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php
