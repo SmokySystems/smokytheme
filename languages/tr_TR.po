@@ -346,3 +346,7 @@ msgstr "Yer tutucu olarak {year} ve {site_title} kullanın."
 #: inc/class-smokytheme-setup.php
 msgid "Widgets shown next to your content."
 msgstr "İçeriğinizin yanında gösterilen bileşenler."
+
+#: inc/class-smokytheme-customizer.php:110
+msgid "Keep the header visible while scrolling"
+msgstr "Kaydırırken üstbilgiyi görünür tut"

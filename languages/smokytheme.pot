@@ -342,3 +342,7 @@ msgstr ""
 #: inc/class-smokytheme-setup.php
 msgid "Widgets shown next to your content."
 msgstr ""
+
+#: inc/class-smokytheme-customizer.php:110
+msgid "Keep the header visible while scrolling"
+msgstr ""

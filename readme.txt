@@ -19,6 +19,7 @@ SmokyTheme is built for speed, especially on mobile. Its styles are printed inli
 * Works with the block editor and theme.json
 * Header and footer can be built with blocks
 * Sidebar layouts per page, post and archive
+* Optional sticky header
 * Right-to-left languages supported
 * Translation ready
 

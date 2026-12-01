@@ -104,6 +104,8 @@ class SmokyTheme_Customizer {
 			)
 		);
 
+		$this->add_checkbox( $wp_customize, 'header_sticky', 'smokytheme_header', __( 'Keep the header visible while scrolling', 'smokytheme' ) );
+
 		$source_choices = array(
 			'classic' => esc_html__( 'Customizer layout (fastest)', 'smokytheme' ),
 			'block'   => esc_html__( 'Block template part (edit with blocks)', 'smokytheme' ),

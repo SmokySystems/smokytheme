@@ -1,0 +1,9 @@
+/* Editor-only touches. Colours, fonts and layout widths come from theme.json. */
+.editor-styles-wrapper {
+	overflow-wrap: break-word;
+}
+
+.editor-styles-wrapper img {
+	height: auto;
+	max-width: 100%;
+}

@@ -59,3 +59,13 @@
 .admin-bar.st-transparent-header .site-header {
 	inset-block-start: var(--wp-admin--admin-bar--height, 32px);
 }
+
+.st-sticky-header:not(.st-transparent-header) .site-header {
+	position: sticky;
+	z-index: 100;
+	inset-block-start: 0;
+}
+
+.admin-bar.st-sticky-header:not(.st-transparent-header) .site-header {
+	inset-block-start: var(--wp-admin--admin-bar--height, 32px);
+}
