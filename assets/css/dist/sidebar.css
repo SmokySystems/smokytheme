@@ -1,1 +1,1 @@
-.widget{margin-block-end:2rem}.widget-title{font-size:var(--wp--preset--font-size--medium);margin:0 0 .75rem}.widget ul{margin:0;padding-inline-start:1.2em}.widget li{margin-block-end:.35em}
+.widget{margin-block-end:2rem}.widget-title,.widget .wp-block-heading,.widget .wp-block-search__label{font-size:var(--wp--preset--font-size--medium);margin:0 0 .75rem;line-height:1.3}.widget ul{margin:0;padding-inline-start:1.2em}.widget li{margin-block-end:.35em}.widget .wp-block-latest-posts,.widget .wp-block-latest-comments{padding-inline-start:0;list-style:none}
