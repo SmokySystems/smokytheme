@@ -41,6 +41,13 @@ if ( ! function_exists( 'smokytheme_entry_meta' ) ) {
 			$items[] = '<span class="cat-links">' . get_the_category_list( ', ' ) . '</span>';
 		}
 
+		/**
+		 * Filters the meta items (each one is a safe HTML string) printed under a post title.
+		 *
+		 * @param string[] $items Meta items.
+		 */
+		$items = apply_filters( 'smokytheme_entry_meta_items', $items );
+
 		if ( empty( $items ) ) {
 			return;
 		}
