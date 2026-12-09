@@ -356,3 +356,7 @@ msgid ""
 "A full-width cover for the top of a page. Choose a background image and turn"
 " on \"Transparent header over the content\" for this page."
 msgstr ""
+
+#: inc/class-smokytheme-customizer.php:237
+msgid "Underline links in text"
+msgstr ""

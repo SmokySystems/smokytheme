@@ -42,6 +42,7 @@ class SmokyTheme_Options {
 					'show_categories'  => true,
 					'header_layout'    => 'inline',
 					'header_sticky'    => false,
+					'link_underline'   => true,
 					'header_source'    => 'classic',
 					'footer_source'    => 'classic',
 					'footer_columns'   => 3,

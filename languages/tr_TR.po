@@ -362,3 +362,7 @@ msgid ""
 msgstr ""
 "Sayfanın en üstü için tam genişlikte kapak. Bir arka plan görseli seçin ve "
 "bu sayfada \"İçeriğin üzerinde saydam üstbilgi\" ayarını açın."
+
+#: inc/class-smokytheme-customizer.php:237
+msgid "Underline links in text"
+msgstr "Metindeki linklerin altını çiz"

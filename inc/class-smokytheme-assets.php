@@ -94,6 +94,11 @@ class SmokyTheme_Assets {
 			$css .= $this->read_file( $path );
 		}
 
+		if ( ! SmokyTheme_Options::get( 'link_underline' ) ) {
+			// Beats the link style WordPress prints from theme.json, which comes later.
+			$css .= 'body a:not(.wp-element-button){text-decoration:none}';
+		}
+
 		/**
 		 * Filters the combined inline theme CSS.
 		 *

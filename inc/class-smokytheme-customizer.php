@@ -233,6 +233,8 @@ class SmokyTheme_Customizer {
 				)
 			);
 		}
+
+		$this->add_checkbox( $wp_customize, 'link_underline', 'colors', __( 'Underline links in text', 'smokytheme' ) );
 	}
 
 	/**
