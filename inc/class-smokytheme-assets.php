@@ -170,12 +170,16 @@ class SmokyTheme_Assets {
 			$button .= 'color:' . $hex( 'color_button_text' ) . ';';
 		}
 
+		// Kept light (one class) so a button's own block styles still win.
+		$buttons = ':root :is(.wp-element-button,.wp-block-button__link),:root input[type=submit],:root button[type=submit]:not(.menu-toggle)';
+		$hovers  = ':root :is(.wp-element-button,.wp-block-button__link):hover,:root input[type=submit]:hover,:root button[type=submit]:not(.menu-toggle):hover';
+
 		if ( '' !== $button ) {
-			$css .= ':root :is(.wp-element-button,.wp-block-button__link,input[type=submit],button[type=submit]:not(.menu-toggle)){' . $button . '}';
+			$css .= $buttons . '{' . $button . '}';
 		}
 
 		if ( $hex( 'color_button_hover' ) ) {
-			$css .= ':root :is(.wp-element-button,.wp-block-button__link,input[type=submit],button[type=submit]:not(.menu-toggle)):hover{background-color:' . $hex( 'color_button_hover' ) . '}';
+			$css .= $hovers . '{background-color:' . $hex( 'color_button_hover' ) . '}';
 		}
 
 		return $css;
