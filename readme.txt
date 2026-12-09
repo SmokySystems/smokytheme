@@ -32,7 +32,11 @@ SmokyTheme is built for speed, especially on mobile. Its styles are printed inli
 == Changelog ==
 
 = 0.1.1 =
-* New Customizer option under Colors: Underline links in text (on by default).
+* Colors: Underline links in text (on by default), and optional colors for the header, menu, submenu and buttons.
+* Site Identity: logo width and a tagline switch.
+* Header: space above and below the header content.
+* New Typography section: text, heading (desktop and mobile) and menu font sizes, and menu weight.
+* Underlined links block style for paragraphs, headings and lists.
 
 = 0.1.0 =
 * First development version.

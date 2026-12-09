@@ -20,7 +20,7 @@ $smokytheme_description = get_bloginfo( 'description', 'display' );
 		<?php else : ?>
 			<p class="site-title"><a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home"><?php bloginfo( 'name' ); ?></a></p>
 		<?php endif; ?>
-		<?php if ( $smokytheme_description ) : ?>
+		<?php if ( $smokytheme_description && SmokyTheme_Options::get( 'show_tagline' ) ) : ?>
 			<p class="site-description"><?php echo esc_html( $smokytheme_description ); ?></p>
 		<?php endif; ?>
 	<?php endif; ?>

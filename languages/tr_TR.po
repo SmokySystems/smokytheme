@@ -366,3 +366,73 @@ msgstr ""
 #: inc/class-smokytheme-customizer.php:237
 msgid "Underline links in text"
 msgstr "Metindeki linklerin altını çiz"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Logo genişliği (px, 0 = otomatik)"
+
+msgid "Show the tagline under the site title"
+msgstr "Site başlığının altında sloganı göster"
+
+msgid "Typography"
+msgstr "Yazı tipi"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr ""
+"Yazı boyutları piksel olarak. Temanın boyutunu korumak için 0 bırakın."
+
+msgid "Heading %d"
+msgstr "Başlık %d"
+
+msgid "Heading %d on mobile"
+msgstr "Mobilde başlık %d"
+
+msgid "Menu weight"
+msgstr "Menü kalınlığı"
+
+msgid "Theme default"
+msgstr "Tema varsayılanı"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Semi-bold"
+msgstr "Yarı kalın"
+
+msgid "Bold"
+msgstr "Kalın"
+
+msgid "Space above and below the header content (px)"
+msgstr "Header içeriğinin üstündeki ve altındaki boşluk (px)"
+
+msgid "Header background"
+msgstr "Header arka planı"
+
+msgid "Header text and site title"
+msgstr "Header metni ve site başlığı"
+
+msgid "Menu links"
+msgstr "Menü linkleri"
+
+msgid "Menu links on hover and current page"
+msgstr "Üzerine gelince ve geçerli sayfada menü linkleri"
+
+msgid "Submenu background"
+msgstr "Alt menü arka planı"
+
+msgid "Button background"
+msgstr "Buton arka planı"
+
+msgid "Button text"
+msgstr "Buton metni"
+
+msgid "Button background on hover"
+msgstr "Üzerine gelince buton arka planı"
+
+msgid "Empty uses the colors above."
+msgstr "Boş bırakılırsa yukarıdaki renkler kullanılır."
+
+msgid "Underlined links"
+msgstr "Altı çizili linkler"

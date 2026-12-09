@@ -50,6 +50,61 @@ class SmokyTheme_Customizer {
 		$this->register_blog( $wp_customize );
 		$this->register_footer( $wp_customize );
 		$this->register_colors( $wp_customize );
+		$this->register_typography( $wp_customize );
+		$this->register_branding( $wp_customize );
+	}
+
+	/**
+	 * Logo size and tagline, added to the core Site Identity section.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 */
+	private function register_branding( $wp_customize ) {
+		$this->add_number( $wp_customize, 'logo_width', 'title_tagline', __( 'Logo width (px, 0 = automatic)', 'smokytheme' ), 0, 600, 1 );
+		$this->add_checkbox( $wp_customize, 'show_tagline', 'title_tagline', __( 'Show the tagline under the site title', 'smokytheme' ) );
+	}
+
+	/**
+	 * Typography section: font sizes in pixels. 0 keeps the theme's size.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 */
+	private function register_typography( $wp_customize ) {
+		$wp_customize->add_section(
+			'smokytheme_typography',
+			array(
+				'title'       => esc_html__( 'Typography', 'smokytheme' ),
+				'description' => esc_html__( 'Font sizes in pixels. Leave 0 to keep the theme size.', 'smokytheme' ),
+				'panel'       => 'smokytheme',
+			)
+		);
+
+		$this->add_number( $wp_customize, 'font_size_body', 'smokytheme_typography', __( 'Text', 'smokytheme' ), 0, 40, 1 );
+
+		foreach ( array( 1, 2, 3, 4, 5, 6 ) as $level ) {
+			/* translators: %d: heading level, 1 to 6. */
+			$this->add_number( $wp_customize, 'font_size_h' . $level, 'smokytheme_typography', sprintf( __( 'Heading %d', 'smokytheme' ), $level ), 0, 120, 1 );
+		}
+
+		foreach ( array( 1, 2, 3, 4, 5, 6 ) as $level ) {
+			/* translators: %d: heading level, 1 to 6. */
+			$this->add_number( $wp_customize, 'font_size_h' . $level . '_m', 'smokytheme_typography', sprintf( __( 'Heading %d on mobile', 'smokytheme' ), $level ), 0, 120, 1 );
+		}
+
+		$this->add_number( $wp_customize, 'font_size_menu', 'smokytheme_typography', __( 'Menu', 'smokytheme' ), 0, 40, 1 );
+		$this->add_select(
+			$wp_customize,
+			'font_weight_menu',
+			'smokytheme_typography',
+			__( 'Menu weight', 'smokytheme' ),
+			array(
+				''    => esc_html__( 'Theme default', 'smokytheme' ),
+				'400' => esc_html__( 'Normal', 'smokytheme' ),
+				'500' => esc_html__( 'Medium', 'smokytheme' ),
+				'600' => esc_html__( 'Semi-bold', 'smokytheme' ),
+				'700' => esc_html__( 'Bold', 'smokytheme' ),
+			)
+		);
 	}
 
 	/**
@@ -105,6 +160,7 @@ class SmokyTheme_Customizer {
 		);
 
 		$this->add_checkbox( $wp_customize, 'header_sticky', 'smokytheme_header', __( 'Keep the header visible while scrolling', 'smokytheme' ) );
+		$this->add_number( $wp_customize, 'header_padding', 'smokytheme_header', __( 'Space above and below the header content (px)', 'smokytheme' ), 0, 120, 1 );
 
 		$source_choices = array(
 			'classic' => esc_html__( 'Customizer layout (fastest)', 'smokytheme' ),
@@ -235,6 +291,38 @@ class SmokyTheme_Customizer {
 		}
 
 		$this->add_checkbox( $wp_customize, 'link_underline', 'colors', __( 'Underline links in text', 'smokytheme' ) );
+
+		$extra = array(
+			'color_header_bg'    => __( 'Header background', 'smokytheme' ),
+			'color_header_text'  => __( 'Header text and site title', 'smokytheme' ),
+			'color_menu'         => __( 'Menu links', 'smokytheme' ),
+			'color_menu_hover'   => __( 'Menu links on hover and current page', 'smokytheme' ),
+			'color_submenu_bg'   => __( 'Submenu background', 'smokytheme' ),
+			'color_button_bg'    => __( 'Button background', 'smokytheme' ),
+			'color_button_text'  => __( 'Button text', 'smokytheme' ),
+			'color_button_hover' => __( 'Button background on hover', 'smokytheme' ),
+		);
+
+		foreach ( $extra as $key => $label ) {
+			$wp_customize->add_setting(
+				'smokytheme_' . $key,
+				array(
+					'default'           => '',
+					'sanitize_callback' => 'sanitize_hex_color',
+				)
+			);
+			$wp_customize->add_control(
+				new WP_Customize_Color_Control(
+					$wp_customize,
+					'smokytheme_' . $key,
+					array(
+						'label'       => esc_html( $label ),
+						'description' => esc_html__( 'Empty uses the colors above.', 'smokytheme' ),
+						'section'     => 'colors',
+					)
+				)
+			);
+		}
 	}
 
 	/**

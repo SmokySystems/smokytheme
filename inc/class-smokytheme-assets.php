@@ -82,6 +82,106 @@ class SmokyTheme_Assets {
 	}
 
 	/**
+	 * CSS for the size and color options. Only options that were changed print anything.
+	 * :root raises the weight above the theme.json styles, which WordPress prints later.
+	 *
+	 * @return string
+	 */
+	private function option_css() {
+		$css = '';
+		$px  = static function ( $key ) {
+			return max( 0, (int) SmokyTheme_Options::get( $key ) );
+		};
+		$hex = static function ( $key ) {
+			$value = sanitize_hex_color( (string) SmokyTheme_Options::get( $key ) );
+
+			return $value ? $value : '';
+		};
+
+		if ( $px( 'logo_width' ) ) {
+			$css .= '.custom-logo{width:' . $px( 'logo_width' ) . 'px;height:auto;max-height:none}';
+		}
+
+		if ( 16 !== $px( 'header_padding' ) ) {
+			$css .= '.site-header__inner{padding-block:' . $px( 'header_padding' ) . 'px}';
+		}
+
+		if ( $px( 'font_size_body' ) ) {
+			$css .= ':root body{font-size:' . $px( 'font_size_body' ) . 'px}';
+		}
+
+		$mobile = '';
+
+		foreach ( array( 1, 2, 3, 4, 5, 6 ) as $level ) {
+			if ( $px( 'font_size_h' . $level ) ) {
+				$css .= ':root h' . $level . '{font-size:' . $px( 'font_size_h' . $level ) . 'px}';
+			}
+
+			if ( $px( 'font_size_h' . $level . '_m' ) ) {
+				$mobile .= ':root h' . $level . '{font-size:' . $px( 'font_size_h' . $level . '_m' ) . 'px}';
+			}
+		}
+
+		if ( '' !== $mobile ) {
+			$css .= '@media (max-width:767px){' . $mobile . '}';
+		}
+
+		$menu = '';
+
+		if ( $px( 'font_size_menu' ) ) {
+			$menu .= 'font-size:' . $px( 'font_size_menu' ) . 'px;';
+		}
+
+		if ( in_array( (string) SmokyTheme_Options::get( 'font_weight_menu' ), array( '400', '500', '600', '700' ), true ) ) {
+			$menu .= 'font-weight:' . SmokyTheme_Options::get( 'font_weight_menu' ) . ';';
+		}
+
+		if ( $hex( 'color_menu' ) ) {
+			$menu .= 'color:' . $hex( 'color_menu' ) . ';';
+		}
+
+		if ( '' !== $menu ) {
+			$css .= '.main-navigation a{' . $menu . '}';
+		}
+
+		if ( $hex( 'color_menu_hover' ) ) {
+			$css .= '.main-navigation a:hover,.main-navigation .current-menu-item>a,.main-navigation .current-menu-ancestor>a{color:' . $hex( 'color_menu_hover' ) . '}';
+		}
+
+		if ( $hex( 'color_submenu_bg' ) ) {
+			$css .= '.main-navigation .sub-menu{background:' . $hex( 'color_submenu_bg' ) . '}';
+		}
+
+		if ( $hex( 'color_header_bg' ) ) {
+			$css .= '.site-header{background:' . $hex( 'color_header_bg' ) . '}';
+		}
+
+		if ( $hex( 'color_header_text' ) ) {
+			$css .= '.site-header,.site-title a,.site-description{color:' . $hex( 'color_header_text' ) . '}';
+		}
+
+		$button = '';
+
+		if ( $hex( 'color_button_bg' ) ) {
+			$button .= 'background-color:' . $hex( 'color_button_bg' ) . ';';
+		}
+
+		if ( $hex( 'color_button_text' ) ) {
+			$button .= 'color:' . $hex( 'color_button_text' ) . ';';
+		}
+
+		if ( '' !== $button ) {
+			$css .= ':root :is(.wp-element-button,.wp-block-button__link,input[type=submit],button[type=submit]:not(.menu-toggle)){' . $button . '}';
+		}
+
+		if ( $hex( 'color_button_hover' ) ) {
+			$css .= ':root :is(.wp-element-button,.wp-block-button__link,input[type=submit],button[type=submit]:not(.menu-toggle)):hover{background-color:' . $hex( 'color_button_hover' ) . '}';
+		}
+
+		return $css;
+	}
+
+	/**
 	 * Builds the combined stylesheet.
 	 *
 	 * @return string
@@ -98,6 +198,8 @@ class SmokyTheme_Assets {
 			// Beats the link style WordPress prints from theme.json, which comes later.
 			$css .= 'body a:not(.wp-element-button){text-decoration:none}';
 		}
+
+		$css .= $this->option_css();
 
 		/**
 		 * Filters the combined inline theme CSS.

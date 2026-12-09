@@ -44,6 +44,14 @@ class SmokyTheme_Block_Styles {
 			),
 		);
 
+		// The same style for text blocks: their links get an underline, whatever the site setting.
+		foreach ( array( 'core/paragraph', 'core/heading', 'core/list' ) as $text_block ) {
+			$styles[ $text_block ] = array(
+				'file'   => 'links-underlined',
+				'styles' => array( 'links-underlined' => __( 'Underlined links', 'smokytheme' ) ),
+			);
+		}
+
 		foreach ( $styles as $block => $config ) {
 			foreach ( $config['styles'] as $name => $label ) {
 				register_block_style(

@@ -360,3 +360,72 @@ msgstr ""
 #: inc/class-smokytheme-customizer.php:237
 msgid "Underline links in text"
 msgstr ""
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr ""
+
+msgid "Show the tagline under the site title"
+msgstr ""
+
+msgid "Typography"
+msgstr ""
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr ""
+
+msgid "Heading %d"
+msgstr ""
+
+msgid "Heading %d on mobile"
+msgstr ""
+
+msgid "Menu weight"
+msgstr ""
+
+msgid "Theme default"
+msgstr ""
+
+msgid "Normal"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "Semi-bold"
+msgstr ""
+
+msgid "Bold"
+msgstr ""
+
+msgid "Space above and below the header content (px)"
+msgstr ""
+
+msgid "Header background"
+msgstr ""
+
+msgid "Header text and site title"
+msgstr ""
+
+msgid "Menu links"
+msgstr ""
+
+msgid "Menu links on hover and current page"
+msgstr ""
+
+msgid "Submenu background"
+msgstr ""
+
+msgid "Button background"
+msgstr ""
+
+msgid "Button text"
+msgstr ""
+
+msgid "Button background on hover"
+msgstr ""
+
+msgid "Empty uses the colors above."
+msgstr ""
+
+msgid "Underlined links"
+msgstr ""
