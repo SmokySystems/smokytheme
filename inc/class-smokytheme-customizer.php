@@ -162,6 +162,7 @@ class SmokyTheme_Customizer {
 
 		$this->add_checkbox( $wp_customize, 'header_sticky', 'smokytheme_header', __( 'Keep the header visible while scrolling', 'smokytheme' ) );
 		$this->add_number( $wp_customize, 'header_padding', 'smokytheme_header', __( 'Space above and below the header content (px)', 'smokytheme' ), 0, 120, 1 );
+		$this->add_number( $wp_customize, 'header_padding_x', 'smokytheme_header', __( 'Space left and right of the header content (px, 0 = automatic)', 'smokytheme' ), 0, 120, 1 );
 		$this->add_number( $wp_customize, 'menu_padding', 'smokytheme_header', __( 'Space left and right of each menu link (px, 0 = automatic)', 'smokytheme' ), 0, 60, 1 );
 
 		$source_choices = array(

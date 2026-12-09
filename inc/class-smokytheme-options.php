@@ -62,6 +62,7 @@ class SmokyTheme_Options {
 					'font_size_menu'     => 0,
 					'font_weight_menu'   => '',
 					'menu_padding'       => 0,
+					'header_padding_x'   => 0,
 					'show_site_title'    => false,
 					'color_header_bg'    => '',
 					'color_header_text'  => '',

@@ -106,6 +106,10 @@ class SmokyTheme_Assets {
 			$css .= '.site-header__inner{padding-block:' . $px( 'header_padding' ) . 'px}';
 		}
 
+		if ( $px( 'header_padding_x' ) ) {
+			$css .= '.site-header__inner{max-width:var(--st-container);padding-inline:' . $px( 'header_padding_x' ) . 'px}';
+		}
+
 		if ( $px( 'font_size_body' ) ) {
 			$css .= ':root body{font-size:' . $px( 'font_size_body' ) . 'px}';
 		}
