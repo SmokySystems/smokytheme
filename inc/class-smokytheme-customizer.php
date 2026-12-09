@@ -61,6 +61,7 @@ class SmokyTheme_Customizer {
 	 */
 	private function register_branding( $wp_customize ) {
 		$this->add_number( $wp_customize, 'logo_width', 'title_tagline', __( 'Logo width (px, 0 = automatic)', 'smokytheme' ), 0, 600, 1 );
+		$this->add_checkbox( $wp_customize, 'show_site_title', 'title_tagline', __( 'Show the site title next to the logo', 'smokytheme' ) );
 		$this->add_checkbox( $wp_customize, 'show_tagline', 'title_tagline', __( 'Show the tagline under the site title', 'smokytheme' ) );
 	}
 
@@ -161,6 +162,7 @@ class SmokyTheme_Customizer {
 
 		$this->add_checkbox( $wp_customize, 'header_sticky', 'smokytheme_header', __( 'Keep the header visible while scrolling', 'smokytheme' ) );
 		$this->add_number( $wp_customize, 'header_padding', 'smokytheme_header', __( 'Space above and below the header content (px)', 'smokytheme' ), 0, 120, 1 );
+		$this->add_number( $wp_customize, 'menu_padding', 'smokytheme_header', __( 'Space left and right of each menu link (px, 0 = automatic)', 'smokytheme' ), 0, 60, 1 );
 
 		$source_choices = array(
 			'classic' => esc_html__( 'Customizer layout (fastest)', 'smokytheme' ),
@@ -296,7 +298,8 @@ class SmokyTheme_Customizer {
 			'color_header_bg'    => __( 'Header background', 'smokytheme' ),
 			'color_header_text'  => __( 'Header text and site title', 'smokytheme' ),
 			'color_menu'         => __( 'Menu links', 'smokytheme' ),
-			'color_menu_hover'   => __( 'Menu links on hover and current page', 'smokytheme' ),
+			'color_menu_hover'   => __( 'Menu links on hover', 'smokytheme' ),
+			'color_menu_current' => __( 'Menu link of the current page', 'smokytheme' ),
 			'color_submenu_bg'   => __( 'Submenu background', 'smokytheme' ),
 			'color_button_bg'    => __( 'Button background', 'smokytheme' ),
 			'color_button_text'  => __( 'Button text', 'smokytheme' ),

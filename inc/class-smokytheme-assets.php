@@ -145,7 +145,17 @@ class SmokyTheme_Assets {
 		}
 
 		if ( $hex( 'color_menu_hover' ) ) {
-			$css .= '.main-navigation a:hover,.main-navigation .current-menu-item>a,.main-navigation .current-menu-ancestor>a{color:' . $hex( 'color_menu_hover' ) . '}';
+			$css .= '.main-navigation a:hover{color:' . $hex( 'color_menu_hover' ) . '}';
+		}
+
+		$current = $hex( 'color_menu_current' ) ? $hex( 'color_menu_current' ) : $hex( 'color_menu_hover' );
+
+		if ( $current ) {
+			$css .= '.main-navigation .current-menu-item>a,.main-navigation .current-menu-ancestor>a{color:' . $current . '}';
+		}
+
+		if ( $px( 'menu_padding' ) ) {
+			$css .= '.main-navigation a{padding-inline:' . $px( 'menu_padding' ) . 'px}';
 		}
 
 		if ( $hex( 'color_submenu_bg' ) ) {

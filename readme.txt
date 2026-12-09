@@ -3,7 +3,7 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.1
+Stable tag: 0.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -30,6 +30,10 @@ SmokyTheme is built for speed, especially on mobile. Its styles are printed inli
 3. Open Appearance > Customize > SmokyTheme.
 
 == Changelog ==
+
+= 0.1.2 =
+* Site Identity: option to show the site title next to the logo.
+* Header: space left and right of each menu link, and a separate color for the current page's menu link.
 
 = 0.1.1 =
 * Colors: Underline links in text (on by default), and optional colors for the header, menu, submenu and buttons.
