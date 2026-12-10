@@ -102,12 +102,22 @@ class SmokyTheme_Assets {
 			$css .= '.custom-logo{width:' . $px( 'logo_width' ) . 'px;height:auto;max-height:none}';
 		}
 
-		if ( 16 !== $px( 'header_padding' ) ) {
-			$css .= '.site-header__inner{padding-block:' . $px( 'header_padding' ) . 'px}';
+		$header = '';
+
+		foreach ( array( 'top', 'bottom' ) as $side ) {
+			if ( 16 !== $px( 'header_padding_' . $side ) ) {
+				$header .= 'padding-' . $side . ':' . $px( 'header_padding_' . $side ) . 'px;';
+			}
 		}
 
-		if ( $px( 'header_padding_x' ) ) {
-			$css .= '.site-header__inner{max-width:var(--st-container);padding-inline:' . $px( 'header_padding_x' ) . 'px}';
+		foreach ( array( 'left', 'right' ) as $side ) {
+			if ( $px( 'header_padding_' . $side ) ) {
+				$header .= 'padding-' . $side . ':' . $px( 'header_padding_' . $side ) . 'px;';
+			}
+		}
+
+		if ( '' !== $header ) {
+			$css .= '.site-header__inner{' . $header . '}';
 		}
 
 		if ( $px( 'font_size_body' ) ) {

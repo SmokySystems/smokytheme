@@ -404,9 +404,6 @@ msgstr "Yarı kalın"
 msgid "Bold"
 msgstr "Kalın"
 
-msgid "Space above and below the header content (px)"
-msgstr "Header içeriğinin üstündeki ve altındaki boşluk (px)"
-
 msgid "Header background"
 msgstr "Header arka planı"
 
@@ -415,9 +412,6 @@ msgstr "Header metni ve site başlığı"
 
 msgid "Menu links"
 msgstr "Menü linkleri"
-
-msgid "Menu links on hover and current page"
-msgstr "Üzerine gelince ve geçerli sayfada menü linkleri"
 
 msgid "Submenu background"
 msgstr "Alt menü arka planı"
@@ -436,3 +430,27 @@ msgstr "Boş bırakılırsa yukarıdaki renkler kullanılır."
 
 msgid "Underlined links"
 msgstr "Altı çizili linkler"
+
+msgid "Space above the header content (px)"
+msgstr "Header içeriğinin üstündeki boşluk (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Header içeriğinin altındaki boşluk (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Header içeriğinin solundaki boşluk (px, 0 = otomatik)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Header içeriğinin sağındaki boşluk (px, 0 = otomatik)"
+
+msgid "Show the site title next to the logo"
+msgstr "Site adını logonun yanında göster"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Her menü linkinin solundaki ve sağındaki boşluk (px, 0 = otomatik)"
+
+msgid "Menu links on hover"
+msgstr "Üzerine gelince menü linkleri"
+
+msgid "Menu link of the current page"
+msgstr "Geçerli sayfanın menü linki"

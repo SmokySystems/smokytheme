@@ -397,9 +397,6 @@ msgstr ""
 msgid "Bold"
 msgstr ""
 
-msgid "Space above and below the header content (px)"
-msgstr ""
-
 msgid "Header background"
 msgstr ""
 
@@ -407,9 +404,6 @@ msgid "Header text and site title"
 msgstr ""
 
 msgid "Menu links"
-msgstr ""
-
-msgid "Menu links on hover and current page"
 msgstr ""
 
 msgid "Submenu background"
@@ -428,4 +422,28 @@ msgid "Empty uses the colors above."
 msgstr ""
 
 msgid "Underlined links"
+msgstr ""
+
+msgid "Space above the header content (px)"
+msgstr ""
+
+msgid "Space below the header content (px)"
+msgstr ""
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr ""
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr ""
+
+msgid "Show the site title next to the logo"
+msgstr ""
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr ""
+
+msgid "Menu links on hover"
+msgstr ""
+
+msgid "Menu link of the current page"
 msgstr ""
