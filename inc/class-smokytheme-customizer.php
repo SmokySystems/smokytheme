@@ -152,7 +152,7 @@ class SmokyTheme_Customizer {
 			)
 		);
 
-		$this->add_checkbox( $wp_customize, 'header_sticky', 'smokytheme_header', __( 'Keep the header visible while scrolling', 'smokytheme' ) );
+		$this->add_checkbox( $wp_customize, 'header_sticky', 'smokytheme_header', __( 'Keep the header visible while scrolling (sticky header)', 'smokytheme' ) );
 		$this->add_number( $wp_customize, 'header_padding_top', 'smokytheme_header', __( 'Space above the header content (px)', 'smokytheme' ), 0, 120, 1 );
 		$this->add_number( $wp_customize, 'header_padding_bottom', 'smokytheme_header', __( 'Space below the header content (px)', 'smokytheme' ), 0, 120, 1 );
 		$this->add_number( $wp_customize, 'header_padding_left', 'smokytheme_header', __( 'Space left of the header content (px, 0 = automatic)', 'smokytheme' ), 0, 120, 1 );

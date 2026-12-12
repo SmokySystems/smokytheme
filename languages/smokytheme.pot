@@ -344,7 +344,7 @@ msgid "Widgets shown next to your content."
 msgstr ""
 
 #: inc/class-smokytheme-customizer.php:110
-msgid "Keep the header visible while scrolling"
+msgid "Keep the header visible while scrolling (sticky header)"
 msgstr ""
 
 #: patterns/hero-cover.php

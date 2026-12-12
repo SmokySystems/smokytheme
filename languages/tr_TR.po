@@ -348,8 +348,8 @@ msgid "Widgets shown next to your content."
 msgstr "İçeriğinizin yanında gösterilen bileşenler."
 
 #: inc/class-smokytheme-customizer.php:110
-msgid "Keep the header visible while scrolling"
-msgstr "Kaydırırken üstbilgiyi görünür tut"
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Kaydırırken üstbilgiyi görünür tut (sabit header)"
 
 #: patterns/hero-cover.php
 msgid "Hero with background image"
