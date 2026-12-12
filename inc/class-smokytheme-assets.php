@@ -180,6 +180,12 @@ class SmokyTheme_Assets {
 			$css .= '.site-header{background:' . $hex( 'color_header_bg' ) . '}';
 		}
 
+		$header_image = get_header_image();
+
+		if ( $header_image ) {
+			$css .= '.site-header{background-image:url(' . esc_url( $header_image ) . ');background-size:cover;background-position:center;background-repeat:no-repeat}';
+		}
+
 		if ( $hex( 'color_header_text' ) ) {
 			$css .= '.site-header,.site-title a,.site-description{color:' . $hex( 'color_header_text' ) . '}';
 		}

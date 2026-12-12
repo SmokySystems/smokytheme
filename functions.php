@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SMOKYTHEME_VERSION', '0.1.7' );
+define( 'SMOKYTHEME_VERSION', '0.1.8' );
 define( 'SMOKYTHEME_DIR', get_template_directory() );
 
 require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-options.php';

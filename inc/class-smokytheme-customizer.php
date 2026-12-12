@@ -19,6 +19,7 @@ class SmokyTheme_Customizer {
 	 */
 	public function __construct() {
 		add_action( 'customize_register', array( $this, 'register' ) );
+		add_action( 'customize_register', array( $this, 'order_header_image' ), 20 );
 		add_action( 'customize_save_after', array( $this, 'flush_global_styles' ) );
 	}
 
@@ -44,6 +45,19 @@ class SmokyTheme_Customizer {
 		$this->register_colors( $wp_customize );
 		$this->register_typography( $wp_customize );
 		$this->register_branding( $wp_customize );
+	}
+
+	/**
+	 * Puts the header image section right after the Header section.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 */
+	public function order_header_image( $wp_customize ) {
+		$header_image = $wp_customize->get_section( 'header_image' );
+
+		if ( $header_image ) {
+			$header_image->priority = 25;
+		}
 	}
 
 	/**

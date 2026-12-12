@@ -45,6 +45,16 @@ class SmokyTheme_Setup {
 				'default-color' => 'ffffff',
 			)
 		);
+		add_theme_support(
+			'custom-header',
+			array(
+				'width'       => 1920,
+				'height'      => 300,
+				'flex-width'  => true,
+				'flex-height' => true,
+				'header-text' => false,
+			)
+		);
 		add_editor_style( 'assets/css/editor.css' );
 		add_theme_support( 'block-template-parts' );
 		add_theme_support( 'customize-selective-refresh-widgets' );
