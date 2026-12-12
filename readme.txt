@@ -3,7 +3,7 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.4
+Stable tag: 0.1.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -27,9 +27,12 @@ SmokyTheme is built for speed, especially on mobile. Its styles are printed inli
 
 1. Go to Appearance > Themes > Add New and upload the zip, or search for SmokyTheme.
 2. Activate the theme.
-3. Open Appearance > Customize > SmokyTheme.
+3. Open Appearance > Customize. Layout, Header, Typography, Blog and Footer are listed there.
 
 == Changelog ==
+
+= 0.1.5 =
+* Customizer: the SmokyTheme panel is gone. Layout, Header, Typography, Blog and Footer are now listed one after another in the main Customizer menu.
 
 = 0.1.4 =
 * Header: space above, below, left and right of the header content are now separate settings.

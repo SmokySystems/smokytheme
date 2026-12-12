@@ -37,14 +37,6 @@ class SmokyTheme_Customizer {
 	 * @param WP_Customize_Manager $wp_customize Customizer manager.
 	 */
 	public function register( $wp_customize ) {
-		$wp_customize->add_panel(
-			'smokytheme',
-			array(
-				'title'    => esc_html__( 'SmokyTheme', 'smokytheme' ),
-				'priority' => 30,
-			)
-		);
-
 		$this->register_layout( $wp_customize );
 		$this->register_header( $wp_customize );
 		$this->register_blog( $wp_customize );
@@ -74,9 +66,9 @@ class SmokyTheme_Customizer {
 		$wp_customize->add_section(
 			'smokytheme_typography',
 			array(
+				'priority'    => 42,
 				'title'       => esc_html__( 'Typography', 'smokytheme' ),
 				'description' => esc_html__( 'Font sizes in pixels. Leave 0 to keep the theme size.', 'smokytheme' ),
-				'panel'       => 'smokytheme',
 			)
 		);
 
@@ -117,8 +109,8 @@ class SmokyTheme_Customizer {
 		$wp_customize->add_section(
 			'smokytheme_layout',
 			array(
-				'title' => esc_html__( 'Layout', 'smokytheme' ),
-				'panel' => 'smokytheme',
+				'priority' => 22,
+				'title'    => esc_html__( 'Layout', 'smokytheme' ),
 			)
 		);
 
@@ -144,8 +136,8 @@ class SmokyTheme_Customizer {
 		$wp_customize->add_section(
 			'smokytheme_header',
 			array(
-				'title' => esc_html__( 'Header', 'smokytheme' ),
-				'panel' => 'smokytheme',
+				'priority' => 24,
+				'title'    => esc_html__( 'Header', 'smokytheme' ),
 			)
 		);
 
@@ -185,8 +177,8 @@ class SmokyTheme_Customizer {
 		$wp_customize->add_section(
 			'smokytheme_blog',
 			array(
-				'title' => esc_html__( 'Blog', 'smokytheme' ),
-				'panel' => 'smokytheme',
+				'priority' => 44,
+				'title'    => esc_html__( 'Blog', 'smokytheme' ),
 			)
 		);
 
@@ -217,8 +209,8 @@ class SmokyTheme_Customizer {
 		$wp_customize->add_section(
 			'smokytheme_footer',
 			array(
-				'title' => esc_html__( 'Footer', 'smokytheme' ),
-				'panel' => 'smokytheme',
+				'priority' => 46,
+				'title'    => esc_html__( 'Footer', 'smokytheme' ),
 			)
 		);
 
