@@ -3,7 +3,7 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.6
+Stable tag: 0.1.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -30,6 +30,9 @@ SmokyTheme is built for speed, especially on mobile. Its styles are printed inli
 3. Open Appearance > Customize. Layout, Header, Typography, Blog and Footer are listed there.
 
 == Changelog ==
+
+= 0.1.7 =
+* The screen width where the menu becomes a button can be changed with the smokytheme_mobile_breakpoint filter (default 768).
 
 = 0.1.6 =
 * Header: the sticky header option is now labelled "sticky header".

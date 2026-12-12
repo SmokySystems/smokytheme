@@ -210,6 +210,20 @@ class SmokyTheme_Assets {
 	}
 
 	/**
+	 * Screen width in pixels where the menu switches to the mobile button.
+	 *
+	 * @return int
+	 */
+	public static function menu_breakpoint() {
+		/**
+		 * Filters the width where the menu switches to the mobile button.
+		 *
+		 * @param int $width Width in pixels. Default 768.
+		 */
+		return max( 320, min( 1600, (int) apply_filters( 'smokytheme_mobile_breakpoint', 768 ) ) );
+	}
+
+	/**
 	 * Builds the combined stylesheet.
 	 *
 	 * @return string
@@ -218,8 +232,17 @@ class SmokyTheme_Assets {
 		$width = max( 600, (int) SmokyTheme_Options::get( 'container_width' ) );
 		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px}';
 
-		foreach ( self::components() as $path ) {
-			$css .= $this->read_file( $path );
+		$breakpoint = self::menu_breakpoint();
+
+		foreach ( self::components() as $slug => $path ) {
+			$part = $this->read_file( $path );
+
+			// The width where the menu switches between the mobile button and the full menu.
+			if ( 'navigation' === $slug && 768 !== $breakpoint ) {
+				$part = str_replace( array( '(min-width:768px)', '(max-width:767.98px)' ), array( '(min-width:' . $breakpoint . 'px)', '(max-width:' . ( $breakpoint - 0.02 ) . 'px)' ), $part );
+			}
+
+			$css .= $part;
 		}
 
 		if ( ! SmokyTheme_Options::get( 'link_underline' ) ) {
