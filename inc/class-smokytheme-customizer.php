@@ -48,16 +48,19 @@ class SmokyTheme_Customizer {
 	}
 
 	/**
-	 * Puts the header image section right after the Header section.
+	 * Moves the header image control into the Header section, so it is not a section of its own.
 	 *
 	 * @param WP_Customize_Manager $wp_customize Customizer manager.
 	 */
 	public function order_header_image( $wp_customize ) {
-		$header_image = $wp_customize->get_section( 'header_image' );
+		$control = $wp_customize->get_control( 'header_image' );
 
-		if ( $header_image ) {
-			$header_image->priority = 25;
+		if ( $control ) {
+			$control->section  = 'smokytheme_header';
+			$control->priority = 300;
 		}
+
+		$wp_customize->remove_section( 'header_image' );
 	}
 
 	/**
