@@ -40,6 +40,8 @@ class SmokyTheme_Customizer {
 	public function register( $wp_customize ) {
 		$this->register_layout( $wp_customize );
 		$this->register_header( $wp_customize );
+		$this->register_social( $wp_customize );
+		$this->register_title_bar( $wp_customize );
 		$this->register_blog( $wp_customize );
 		$this->register_footer( $wp_customize );
 		$this->register_colors( $wp_customize );
@@ -131,7 +133,19 @@ class SmokyTheme_Customizer {
 			)
 		);
 
+		$this->add_select(
+			$wp_customize,
+			'site_layout',
+			'smokytheme_layout',
+			__( 'Site layout', 'smokytheme' ),
+			array(
+				'wide'  => esc_html__( 'Wide (full-width header and footer)', 'smokytheme' ),
+				'boxed' => esc_html__( 'Boxed (the whole site in a centered box)', 'smokytheme' ),
+				'full'  => esc_html__( 'Full width (no side margins)', 'smokytheme' ),
+			)
+		);
 		$this->add_number( $wp_customize, 'container_width', 'smokytheme_layout', __( 'Container width (px)', 'smokytheme' ), 600, 1920, 10 );
+		$this->add_number( $wp_customize, 'sidebar_width', 'smokytheme_layout', __( 'Sidebar width (px)', 'smokytheme' ), 200, 500, 10 );
 
 		$sidebar_choices = array(
 			'right' => esc_html__( 'Content and right sidebar', 'smokytheme' ),
@@ -176,6 +190,12 @@ class SmokyTheme_Customizer {
 		$this->add_number( $wp_customize, 'header_padding_right', 'smokytheme_header', __( 'Space right of the header content (px, 0 = automatic)', 'smokytheme' ), 0, 120, 1 );
 		$this->add_number( $wp_customize, 'menu_padding', 'smokytheme_header', __( 'Space left and right of each menu link (px, 0 = automatic)', 'smokytheme' ), 0, 60, 1 );
 
+		$this->add_checkbox( $wp_customize, 'header_search', 'smokytheme_header', __( 'Show a search icon in the header', 'smokytheme' ) );
+		$this->add_checkbox( $wp_customize, 'header_social', 'smokytheme_header', __( 'Show the social links in the header', 'smokytheme' ) );
+		$this->add_text( $wp_customize, 'header_button_text', 'smokytheme_header', __( 'Header button text (empty = no button)', 'smokytheme' ), 'sanitize_text_field' );
+		$this->add_text( $wp_customize, 'header_button_url', 'smokytheme_header', __( 'Header button link', 'smokytheme' ), 'esc_url_raw', 'url' );
+		$this->add_checkbox( $wp_customize, 'header_button_new_tab', 'smokytheme_header', __( 'Open the header button in a new tab', 'smokytheme' ) );
+
 		$source_choices = array(
 			'classic' => esc_html__( 'Customizer layout (fastest)', 'smokytheme' ),
 			'block'   => esc_html__( 'Block template part (edit with blocks)', 'smokytheme' ),
@@ -215,6 +235,8 @@ class SmokyTheme_Customizer {
 		$this->add_checkbox( $wp_customize, 'show_date', 'smokytheme_blog', __( 'Show the date', 'smokytheme' ) );
 		$this->add_checkbox( $wp_customize, 'show_author', 'smokytheme_blog', __( 'Show the author', 'smokytheme' ) );
 		$this->add_checkbox( $wp_customize, 'show_categories', 'smokytheme_blog', __( 'Show the categories', 'smokytheme' ) );
+		$this->add_checkbox( $wp_customize, 'author_box', 'smokytheme_blog', __( 'Show an author box under single posts', 'smokytheme' ) );
+		$this->add_checkbox( $wp_customize, 'post_navigation', 'smokytheme_blog', __( 'Show previous and next post links', 'smokytheme' ) );
 	}
 
 	/**
@@ -246,6 +268,19 @@ class SmokyTheme_Customizer {
 			)
 		);
 
+		$this->add_checkbox( $wp_customize, 'footer_social', 'smokytheme_footer', __( 'Show the social links in the footer', 'smokytheme' ) );
+		$this->add_checkbox( $wp_customize, 'scroll_top', 'smokytheme_footer', __( 'Show a back-to-top button', 'smokytheme' ) );
+		$this->add_select(
+			$wp_customize,
+			'scroll_top_side',
+			'smokytheme_footer',
+			__( 'Back-to-top button position', 'smokytheme' ),
+			array(
+				'right' => esc_html__( 'Bottom right', 'smokytheme' ),
+				'left'  => esc_html__( 'Bottom left', 'smokytheme' ),
+			)
+		);
+
 		$defaults = SmokyTheme_Options::defaults();
 
 		$wp_customize->add_setting(
@@ -262,6 +297,101 @@ class SmokyTheme_Customizer {
 				'description' => esc_html__( 'Use {year} and {site_title} as placeholders.', 'smokytheme' ),
 				'section'     => 'smokytheme_footer',
 				'type'        => 'textarea',
+			)
+		);
+	}
+
+	/**
+	 * Social links section.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 */
+	private function register_social( $wp_customize ) {
+		$wp_customize->add_section(
+			'smokytheme_social',
+			array(
+				'priority'    => 26,
+				'title'       => esc_html__( 'Social links', 'smokytheme' ),
+				'description' => esc_html__( 'Fill in the profiles you use. Switch them on in the Header and Footer sections.', 'smokytheme' ),
+			)
+		);
+
+		foreach ( SmokyTheme_Features::networks() as $key => $label ) {
+			if ( 'email' === $key ) {
+				$this->add_text( $wp_customize, 'social_email', 'smokytheme_social', $label, 'sanitize_email', 'email' );
+			} else {
+				$this->add_text( $wp_customize, 'social_' . $key, 'smokytheme_social', $label, 'esc_url_raw', 'url' );
+			}
+		}
+	}
+
+	/**
+	 * Page title bar section.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 */
+	private function register_title_bar( $wp_customize ) {
+		$wp_customize->add_section(
+			'smokytheme_title_bar',
+			array(
+				'priority' => 27,
+				'title'    => esc_html__( 'Page title bar', 'smokytheme' ),
+			)
+		);
+
+		$this->add_checkbox( $wp_customize, 'title_bar', 'smokytheme_title_bar', __( 'Show a title bar under the header', 'smokytheme' ) );
+		$this->add_checkbox( $wp_customize, 'title_bar_breadcrumbs', 'smokytheme_title_bar', __( 'Show breadcrumbs in the title bar', 'smokytheme' ) );
+		$this->add_select(
+			$wp_customize,
+			'title_bar_align',
+			'smokytheme_title_bar',
+			__( 'Text alignment', 'smokytheme' ),
+			array(
+				'left'   => esc_html__( 'Left', 'smokytheme' ),
+				'center' => esc_html__( 'Center', 'smokytheme' ),
+				'right'  => esc_html__( 'Right', 'smokytheme' ),
+			)
+		);
+		$this->add_number( $wp_customize, 'title_bar_padding', 'smokytheme_title_bar', __( 'Space above and below (px)', 'smokytheme' ), 0, 300, 1 );
+
+		foreach ( array(
+			'title_bar_bg'    => __( 'Background color', 'smokytheme' ),
+			'title_bar_color' => __( 'Text color', 'smokytheme' ),
+		) as $key => $label ) {
+			$wp_customize->add_setting(
+				'smokytheme_' . $key,
+				array(
+					'default'           => '',
+					'sanitize_callback' => 'sanitize_hex_color',
+				)
+			);
+			$wp_customize->add_control(
+				new WP_Customize_Color_Control(
+					$wp_customize,
+					'smokytheme_' . $key,
+					array(
+						'label'   => esc_html( $label ),
+						'section' => 'smokytheme_title_bar',
+					)
+				)
+			);
+		}
+
+		$wp_customize->add_setting(
+			'smokytheme_title_bar_image',
+			array(
+				'default'           => '',
+				'sanitize_callback' => 'esc_url_raw',
+			)
+		);
+		$wp_customize->add_control(
+			new WP_Customize_Image_Control(
+				$wp_customize,
+				'smokytheme_title_bar_image',
+				array(
+					'label'   => esc_html__( 'Background image', 'smokytheme' ),
+					'section' => 'smokytheme_title_bar',
+				)
 			)
 		);
 	}
@@ -434,6 +564,34 @@ class SmokyTheme_Customizer {
 				'label'   => esc_html( $label ),
 				'section' => $section,
 				'type'    => 'checkbox',
+			)
+		);
+	}
+
+	/**
+	 * Adds a text setting and control.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 * @param string               $key          Option name.
+	 * @param string               $section      Section ID.
+	 * @param string               $label        Control label.
+	 * @param callable             $sanitize     Sanitize callback.
+	 * @param string               $type         Input type.
+	 */
+	private function add_text( $wp_customize, $key, $section, $label, $sanitize, $type = 'text' ) {
+		$wp_customize->add_setting(
+			'smokytheme_' . $key,
+			array(
+				'default'           => '',
+				'sanitize_callback' => $sanitize,
+			)
+		);
+		$wp_customize->add_control(
+			'smokytheme_' . $key,
+			array(
+				'label'   => esc_html( $label ),
+				'section' => $section,
+				'type'    => $type,
 			)
 		);
 	}

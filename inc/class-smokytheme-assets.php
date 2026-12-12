@@ -98,6 +98,34 @@ class SmokyTheme_Assets {
 			return $value ? $value : '';
 		};
 
+		$bar = '';
+
+		if ( $hex( 'title_bar_bg' ) ) {
+			$bar .= 'background-color:' . $hex( 'title_bar_bg' ) . ';';
+		}
+
+		if ( $hex( 'title_bar_color' ) ) {
+			$bar .= 'color:' . $hex( 'title_bar_color' ) . ';';
+		}
+
+		$bar_image = esc_url_raw( (string) SmokyTheme_Options::get( 'title_bar_image' ) );
+
+		if ( $bar_image ) {
+			$bar .= 'background-image:url(' . esc_url( $bar_image ) . ');';
+		}
+
+		if ( 48 !== $px( 'title_bar_padding' ) ) {
+			$bar .= '--st-title-pad:' . $px( 'title_bar_padding' ) . 'px;';
+		}
+
+		if ( '' !== $bar ) {
+			$css .= '.st-title-bar{' . $bar . '}';
+
+			if ( $hex( 'title_bar_color' ) ) {
+				$css .= '.st-title-bar a{color:inherit}';
+			}
+		}
+
 		if ( $px( 'logo_width' ) ) {
 			$css .= '.custom-logo{width:' . $px( 'logo_width' ) . 'px;height:auto;max-height:none}';
 		}
@@ -236,7 +264,7 @@ class SmokyTheme_Assets {
 	 */
 	private function build_css() {
 		$width = max( 600, (int) SmokyTheme_Options::get( 'container_width' ) );
-		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px}';
+		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px;--st-sidebar:' . min( 500, max( 200, (int) SmokyTheme_Options::get( 'sidebar_width' ) ) ) . 'px}';
 
 		$breakpoint = self::menu_breakpoint();
 

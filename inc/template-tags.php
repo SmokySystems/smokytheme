@@ -104,3 +104,86 @@ if ( ! function_exists( 'smokytheme_footer_columns' ) ) {
 		return $active;
 	}
 }
+
+if ( ! function_exists( 'smokytheme_title_in_bar' ) ) {
+	/**
+	 * Whether the main title of this request is printed in the page title bar instead of in the content.
+	 *
+	 * @return bool
+	 */
+	function smokytheme_title_in_bar() {
+		return SmokyTheme_Features::title_in_bar();
+	}
+}
+
+if ( ! function_exists( 'smokytheme_breadcrumbs' ) ) {
+	/**
+	 * A simple breadcrumb trail for the current request.
+	 *
+	 * @return string Safe HTML. Empty when there is nothing to show.
+	 */
+	function smokytheme_breadcrumbs() {
+		if ( is_front_page() ) {
+			return '';
+		}
+
+		$trail = array( array( __( 'Home', 'smokytheme' ), home_url( '/' ) ) );
+
+		if ( is_singular() ) {
+			$post = get_queried_object();
+
+			if ( $post instanceof WP_Post ) {
+				if ( 'post' === $post->post_type ) {
+					$blog = (int) get_option( 'page_for_posts' );
+
+					if ( $blog ) {
+						$trail[] = array( get_the_title( $blog ), get_permalink( $blog ) );
+					}
+
+					$cats = get_the_category( $post->ID );
+
+					if ( ! empty( $cats ) ) {
+						$trail[] = array( $cats[0]->name, get_category_link( $cats[0]->term_id ) );
+					}
+				} else {
+					foreach ( array_reverse( get_post_ancestors( $post ) ) as $ancestor ) {
+						$trail[] = array( get_the_title( $ancestor ), get_permalink( $ancestor ) );
+					}
+				}
+
+				$trail[] = array( get_the_title( $post ), '' );
+			}
+		} elseif ( is_search() ) {
+			/* translators: %s: search query. */
+			$trail[] = array( sprintf( __( 'Search results for: %s', 'smokytheme' ), get_search_query() ), '' );
+		} elseif ( is_archive() ) {
+			$trail[] = array( wp_strip_all_tags( get_the_archive_title() ), '' );
+		} elseif ( is_home() ) {
+			$trail[] = array( single_post_title( '', false ), '' );
+		}
+
+		if ( count( $trail ) < 2 ) {
+			return '';
+		}
+
+		$items = '';
+		$last  = count( $trail ) - 1;
+
+		foreach ( $trail as $i => $crumb ) {
+			if ( $i === $last || '' === $crumb[1] ) {
+				$items .= '<li aria-current="page">' . esc_html( $crumb[0] ) . '</li>';
+			} else {
+				$items .= '<li><a href="' . esc_url( $crumb[1] ) . '">' . esc_html( $crumb[0] ) . '</a></li>';
+			}
+		}
+
+		$html = '<nav class="st-breadcrumbs" aria-label="' . esc_attr__( 'Breadcrumb', 'smokytheme' ) . '"><ol>' . $items . '</ol></nav>';
+
+		/**
+		 * Filters the breadcrumb markup of the page title bar.
+		 *
+		 * @param string $html Safe HTML.
+		 */
+		return apply_filters( 'smokytheme_breadcrumbs_html', $html );
+	}
+}

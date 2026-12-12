@@ -16,6 +16,7 @@ get_header();
 	<?php do_action( 'smokytheme_before_content' ); ?>
 
 	<main id="primary" class="site-main">
+		<?php if ( ! smokytheme_title_in_bar() ) : ?>
 		<header class="page-header">
 			<h1 class="page-title">
 				<?php
@@ -27,6 +28,7 @@ get_header();
 				?>
 			</h1>
 		</header>
+		<?php endif; ?>
 
 		<?php if ( have_posts() ) : ?>
 			<div class="posts">

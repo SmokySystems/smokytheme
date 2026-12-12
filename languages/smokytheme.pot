@@ -447,3 +447,110 @@ msgstr ""
 
 msgid "Menu link of the current page"
 msgstr ""
+
+msgid "Back to top"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Breadcrumb"
+msgstr ""
+
+msgid "Site layout"
+msgstr ""
+
+msgid "Wide (full-width header and footer)"
+msgstr ""
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr ""
+
+msgid "Full width (no side margins)"
+msgstr ""
+
+msgid "Sidebar width (px)"
+msgstr ""
+
+msgid "Show a search icon in the header"
+msgstr ""
+
+msgid "Show the social links in the header"
+msgstr ""
+
+msgid "Header button text (empty = no button)"
+msgstr ""
+
+msgid "Header button link"
+msgstr ""
+
+msgid "Open the header button in a new tab"
+msgstr ""
+
+msgid "Show an author box under single posts"
+msgstr ""
+
+msgid "Show previous and next post links"
+msgstr ""
+
+msgid "Show the social links in the footer"
+msgstr ""
+
+msgid "Show a back-to-top button"
+msgstr ""
+
+msgid "Back-to-top button position"
+msgstr ""
+
+msgid "Bottom right"
+msgstr ""
+
+msgid "Bottom left"
+msgstr ""
+
+msgid "Social links"
+msgstr ""
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+
+msgid "Page title bar"
+msgstr ""
+
+msgid "Show a title bar under the header"
+msgstr ""
+
+msgid "Show breadcrumbs in the title bar"
+msgstr ""
+
+msgid "Text alignment"
+msgstr ""
+
+msgid "Left"
+msgstr ""
+
+msgid "Center"
+msgstr ""
+
+msgid "Right"
+msgstr ""
+
+msgid "Space above and below (px)"
+msgstr ""
+
+msgid "Background color"
+msgstr ""
+
+msgid "Text color"
+msgstr ""
+
+msgid "Background image"
+msgstr ""

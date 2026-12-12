@@ -51,11 +51,11 @@
 
 @media (min-width: 900px) {
 	.st-layout-right .site-content {
-		grid-template-columns: minmax(0, 1fr) 300px;
+		grid-template-columns: minmax(0, 1fr) var(--st-sidebar, 300px);
 	}
 
 	.st-layout-left .site-content {
-		grid-template-columns: 300px minmax(0, 1fr);
+		grid-template-columns: var(--st-sidebar, 300px) minmax(0, 1fr);
 	}
 
 	.st-layout-left .site-sidebar {

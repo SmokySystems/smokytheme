@@ -13,7 +13,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<?php do_action( 'smokytheme_before_entry' ); ?>
 
 	<header class="entry-header">
-		<?php the_title( '<h1 class="' . esc_attr( smokytheme_title_class() ) . '">', '</h1>' ); ?>
+		<?php if ( ! smokytheme_title_in_bar() ) : ?>
+			<?php the_title( '<h1 class="' . esc_attr( smokytheme_title_class() ) . '">', '</h1>' ); ?>
+		<?php endif; ?>
 		<?php smokytheme_entry_meta(); ?>
 	</header>
 

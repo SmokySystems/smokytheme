@@ -25,6 +25,10 @@ $smokytheme_columns = smokytheme_footer_columns();
 	<div class="site-footer__bottom st-container">
 		<div class="site-info"><?php echo smokytheme_footer_copyright(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped inside the function. ?></div>
 
+		<?php if ( SmokyTheme_Options::get( 'footer_social' ) ) : ?>
+			<?php SmokyTheme_Features::social_links( 'st-social--footer' ); ?>
+		<?php endif; ?>
+
 		<?php if ( has_nav_menu( 'footer' ) ) : ?>
 			<nav class="footer-navigation" aria-label="<?php esc_attr_e( 'Footer menu', 'smokytheme' ); ?>">
 				<?php
