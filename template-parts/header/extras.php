@@ -15,11 +15,17 @@ $smokytheme_text   = trim( (string) SmokyTheme_Options::get( 'header_button_text
 $smokytheme_url    = trim( (string) SmokyTheme_Options::get( 'header_button_url' ) );
 $smokytheme_button = '' !== $smokytheme_text && '' !== $smokytheme_url;
 
-if ( ! $smokytheme_search && ! $smokytheme_social && ! $smokytheme_button ) {
+if ( ! $smokytheme_search && ! $smokytheme_social && ! $smokytheme_button && ! has_action( 'smokytheme_header_extras' ) ) {
 	return;
 }
 ?>
 <div class="header-extras">
+	<?php
+	/**
+	 * Fires first inside the extra header items, so add-ons can print their own.
+	 */
+	do_action( 'smokytheme_header_extras' );
+	?>
 	<?php if ( $smokytheme_social ) : ?>
 		<?php SmokyTheme_Features::social_links( 'st-social--header' ); ?>
 	<?php endif; ?>
