@@ -182,3 +182,82 @@
 .st-site-full .st-container {
 	max-width: none;
 }
+
+@media (min-width: 768px) {
+	.st-header-side {
+		padding-inline-start: var(--st-side-w, 260px);
+	}
+
+	.st-header-side .site-header {
+		position: fixed;
+		z-index: 100;
+		inset-block: 0;
+		inset-inline-start: 0;
+		width: var(--st-side-w, 260px);
+		overflow-y: auto;
+		border-block-end: 0;
+		border-inline-end: 1px solid var(--wp--preset--color--border);
+	}
+
+	.admin-bar.st-header-side .site-header {
+		inset-block-start: 32px;
+	}
+
+	.st-header-side .site-header__inner {
+		flex-direction: column;
+		align-items: flex-start;
+		justify-content: flex-start;
+		padding-inline: 1.25rem;
+		padding-block: 1.5rem;
+	}
+
+	.st-header-side .main-navigation,
+	.st-header-side .main-navigation .menu {
+		display: block;
+		width: 100%;
+	}
+
+	.st-header-side .main-navigation .sub-menu {
+		position: static;
+		display: block;
+		min-width: 0;
+		border: 0;
+		box-shadow: none;
+		padding-inline-start: 1rem;
+	}
+
+	.st-header-side .header-extras {
+		flex-wrap: wrap;
+	}
+
+	.st-header-side .header-search__form {
+		position: static;
+		box-shadow: none;
+	}
+}
+
+.st-share {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem;
+	margin-block: 1.5rem;
+}
+
+.st-share__label {
+	margin-inline-end: 0.25rem;
+	font-weight: 700;
+}
+
+.st-share a {
+	display: inline-flex;
+	padding: 0.5rem;
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: 4px;
+	color: inherit;
+	line-height: 0;
+}
+
+.st-share a:hover {
+	background: var(--wp--preset--color--base-alt);
+}

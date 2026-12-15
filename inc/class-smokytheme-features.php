@@ -146,7 +146,9 @@ class SmokyTheme_Features {
 			|| $this->title_bar_active()
 			|| SmokyTheme_Options::get( 'author_box' )
 			|| SmokyTheme_Options::get( 'post_navigation' )
-			|| 'wide' !== SmokyTheme_Options::get( 'site_layout' );
+			|| 'wide' !== SmokyTheme_Options::get( 'site_layout' )
+			|| 'side' === SmokyTheme_Options::get( 'header_layout' )
+			|| SmokyTheme_Options::get( 'share_buttons' );
 	}
 
 	/**
@@ -304,6 +306,10 @@ class SmokyTheme_Features {
 			<?php
 		}
 
+		if ( SmokyTheme_Options::get( 'share_buttons' ) ) {
+			$this->share_buttons();
+		}
+
 		if ( SmokyTheme_Options::get( 'post_navigation' ) ) {
 			the_post_navigation(
 				array(
@@ -312,5 +318,29 @@ class SmokyTheme_Features {
 				)
 			);
 		}
+	}
+
+	/**
+	 * Share links. They are plain links to each network's share page: no scripts, no tracking.
+	 */
+	private function share_buttons() {
+		$url   = rawurlencode( get_permalink() );
+		$title = rawurlencode( wp_strip_all_tags( get_the_title() ) );
+		$links = array(
+			'facebook' => array( 'Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' . $url ),
+			'x'        => array( 'X', 'https://twitter.com/intent/tweet?url=' . $url . '&text=' . $title ),
+			'linkedin' => array( 'LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url=' . $url ),
+			'whatsapp' => array( 'WhatsApp', 'https://wa.me/?text=' . $title . '%20' . $url ),
+			'telegram' => array( 'Telegram', 'https://t.me/share/url?url=' . $url . '&text=' . $title ),
+			'email'    => array( __( 'Email', 'smokytheme' ), 'mailto:?subject=' . $title . '&body=' . $url ),
+		);
+		?>
+		<div class="st-share">
+			<span class="st-share__label"><?php esc_html_e( 'Share:', 'smokytheme' ); ?></span>
+			<?php foreach ( $links as $key => $link ) : ?>
+				<a href="<?php echo esc_url( $link[1], array( 'https', 'mailto' ) ); ?>" aria-label="<?php echo esc_attr( $link[0] ); ?>"<?php echo 'email' === $key ? '' : ' target="_blank" rel="noopener"'; ?>><?php echo self::icon( $key ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Fixed icon markup. ?></a>
+			<?php endforeach; ?>
+		</div>
+		<?php
 	}
 }

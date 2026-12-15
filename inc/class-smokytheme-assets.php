@@ -264,7 +264,7 @@ class SmokyTheme_Assets {
 	 */
 	private function build_css() {
 		$width = max( 600, (int) SmokyTheme_Options::get( 'container_width' ) );
-		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px;--st-sidebar:' . min( 500, max( 200, (int) SmokyTheme_Options::get( 'sidebar_width' ) ) ) . 'px}';
+		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px;--st-side-w:' . min( 420, max( 180, (int) SmokyTheme_Options::get( 'side_header_width' ) ) ) . 'px;--st-sidebar:' . min( 500, max( 200, (int) SmokyTheme_Options::get( 'sidebar_width' ) ) ) . 'px}';
 
 		$breakpoint = self::menu_breakpoint();
 
@@ -272,7 +272,7 @@ class SmokyTheme_Assets {
 			$part = $this->read_file( $path );
 
 			// The width where the menu switches between the mobile button and the full menu.
-			if ( 'navigation' === $slug && 768 !== $breakpoint ) {
+			if ( in_array( $slug, array( 'navigation', 'extras' ), true ) && 768 !== $breakpoint ) {
 				$part = str_replace( array( '(min-width:768px)', '(max-width:767.98px)' ), array( '(min-width:' . $breakpoint . 'px)', '(max-width:' . ( $breakpoint - 0.02 ) . 'px)' ), $part );
 			}
 

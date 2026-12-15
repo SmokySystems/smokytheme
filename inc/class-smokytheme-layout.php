@@ -83,6 +83,10 @@ class SmokyTheme_Layout {
 			$classes[] = 'st-header-stacked';
 		}
 
+		if ( 'side' === SmokyTheme_Options::get( 'header_layout' ) ) {
+			$classes[] = 'st-header-side';
+		}
+
 		if ( SmokyTheme_Options::get( 'header_sticky' ) ) {
 			$classes[] = 'st-sticky-header';
 		}

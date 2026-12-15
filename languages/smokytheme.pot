@@ -554,3 +554,15 @@ msgstr ""
 
 msgid "Background image"
 msgstr ""
+
+msgid "Vertical header on the left (wide screens)"
+msgstr ""
+
+msgid "Vertical header width (px)"
+msgstr ""
+
+msgid "Show share buttons under single posts"
+msgstr ""
+
+msgid "Share:"
+msgstr ""

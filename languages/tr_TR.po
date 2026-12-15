@@ -562,3 +562,15 @@ msgstr "Metin rengi"
 
 msgid "Background image"
 msgstr "Arka plan görseli"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Soldaki dikey header (geniş ekranlarda)"
+
+msgid "Vertical header width (px)"
+msgstr "Dikey header genişliği (px)"
+
+msgid "Show share buttons under single posts"
+msgstr "Yazıların altında paylaşım butonları göster"
+
+msgid "Share:"
+msgstr "Paylaş:"

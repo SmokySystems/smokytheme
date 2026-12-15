@@ -180,8 +180,10 @@ class SmokyTheme_Customizer {
 			array(
 				'inline'  => esc_html__( 'Logo left, menu right', 'smokytheme' ),
 				'stacked' => esc_html__( 'Logo centered, menu below', 'smokytheme' ),
+				'side'    => esc_html__( 'Vertical header on the left (wide screens)', 'smokytheme' ),
 			)
 		);
+		$this->add_number( $wp_customize, 'side_header_width', 'smokytheme_header', __( 'Vertical header width (px)', 'smokytheme' ), 180, 420, 10 );
 
 		$this->add_checkbox( $wp_customize, 'header_sticky', 'smokytheme_header', __( 'Keep the header visible while scrolling (sticky header)', 'smokytheme' ) );
 		$this->add_number( $wp_customize, 'header_padding_top', 'smokytheme_header', __( 'Space above the header content (px)', 'smokytheme' ), 0, 120, 1 );
@@ -236,6 +238,7 @@ class SmokyTheme_Customizer {
 		$this->add_checkbox( $wp_customize, 'show_author', 'smokytheme_blog', __( 'Show the author', 'smokytheme' ) );
 		$this->add_checkbox( $wp_customize, 'show_categories', 'smokytheme_blog', __( 'Show the categories', 'smokytheme' ) );
 		$this->add_checkbox( $wp_customize, 'author_box', 'smokytheme_blog', __( 'Show an author box under single posts', 'smokytheme' ) );
+		$this->add_checkbox( $wp_customize, 'share_buttons', 'smokytheme_blog', __( 'Show share buttons under single posts', 'smokytheme' ) );
 		$this->add_checkbox( $wp_customize, 'post_navigation', 'smokytheme_blog', __( 'Show previous and next post links', 'smokytheme' ) );
 	}
 
