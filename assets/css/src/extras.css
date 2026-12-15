@@ -188,7 +188,7 @@
 		padding-inline-start: var(--st-side-w, 260px);
 	}
 
-	.st-header-side .site-header {
+	.st-header-side.st-header-side.st-header-side .site-header {
 		position: fixed;
 		z-index: 100;
 		inset-block: 0;
@@ -199,7 +199,7 @@
 		border-inline-end: 1px solid var(--wp--preset--color--border);
 	}
 
-	.admin-bar.st-header-side .site-header {
+	.admin-bar.st-header-side.st-header-side.st-header-side .site-header {
 		inset-block-start: 32px;
 	}
 
