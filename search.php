@@ -31,6 +31,8 @@ get_header();
 		<?php endif; ?>
 
 		<?php if ( have_posts() ) : ?>
+			<?php do_action( 'smokytheme_before_posts' ); ?>
+
 			<div class="posts">
 				<?php
 				while ( have_posts() ) {

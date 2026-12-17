@@ -27,6 +27,8 @@ get_header();
 				?>
 			</header>
 
+			<?php do_action( 'smokytheme_before_posts' ); ?>
+
 			<div class="posts">
 				<?php
 				while ( have_posts() ) {
