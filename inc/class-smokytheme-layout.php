@@ -70,6 +70,19 @@ class SmokyTheme_Layout {
 	}
 
 	/**
+	 * Whether the content of the current page has an h1 of its own.
+	 *
+	 * @return bool
+	 */
+	public static function content_has_h1() {
+		if ( ! is_singular() ) {
+			return false;
+		}
+
+		return false !== stripos( (string) get_post_field( 'post_content', get_queried_object_id() ), '<h1' );
+	}
+
+	/**
 	 * Adds layout classes to the body.
 	 *
 	 * @param string[] $classes Body classes.

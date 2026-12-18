@@ -56,6 +56,29 @@ if ( ! function_exists( 'smokytheme_entry_meta' ) ) {
 	}
 }
 
+if ( ! function_exists( 'smokytheme_title_tag' ) ) {
+	/**
+	 * HTML tag for the main entry title.
+	 *
+	 * A page has one h1. When the page hides its title and its content brings its own h1, the hidden
+	 * title is not a heading; when there is no other h1 it stays one, so screen readers still get it.
+	 *
+	 * @return string h1 or p.
+	 */
+	function smokytheme_title_tag() {
+		$tag = ( SmokyTheme_Layout::is_title_hidden() && SmokyTheme_Layout::content_has_h1() ) ? 'p' : 'h1';
+
+		/**
+		 * Filters the tag of the main entry title.
+		 *
+		 * @param string $tag h1 or p.
+		 */
+		$tag = apply_filters( 'smokytheme_title_tag', $tag );
+
+		return 'p' === $tag ? 'p' : 'h1';
+	}
+}
+
 if ( ! function_exists( 'smokytheme_title_class' ) ) {
 	/**
 	 * CSS class for the main entry title: visually hidden when the page asks for it.

@@ -14,7 +14,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 	<header class="entry-header">
 		<?php if ( ! smokytheme_title_in_bar() ) : ?>
-			<?php the_title( '<h1 class="' . esc_attr( smokytheme_title_class() ) . '">', '</h1>' ); ?>
+			<?php
+			$smokytheme_tag = smokytheme_title_tag();
+			the_title( '<' . $smokytheme_tag . ' class="' . esc_attr( smokytheme_title_class() ) . '">', '</' . $smokytheme_tag . '>' );
+			?>
 		<?php endif; ?>
 		<?php smokytheme_entry_meta(); ?>
 	</header>
