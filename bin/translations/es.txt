@@ -1,0 +1,155 @@
+d0fbda|Página no encontrada
+57304a|No se ha encontrado nada en esta dirección. Prueba a buscar.
+17aed6|%s comentario ¦ %s comentarios
+496c55|Los comentarios están cerrados.
+b58273|Saltar al contenido
+682160|Suave
+1d565b|Tarjeta
+6d1ca8|Con marco
+787905|Esquinas suaves
+b82bd6|Enlaces subrayados
+280022|Ancho del logotipo (px, 0 = automático)
+53b919|Mostrar el título del sitio junto al logotipo
+c22227|Mostrar el eslogan debajo del título del sitio
+603850|Tipografía
+ab2c0c|Tamaños de fuente en píxeles. Deja 0 para mantener el tamaño del tema.
+9dffbf|Texto
+ac67fc|Encabezado %d
+89082e|Encabezado %d en móvil
+40e8d8|Grosor del menú
+618ace|Predeterminado del tema
+960b44|Normal
+87f8a6|Medio
+ae4cf6|Seminegrita
+114c30|Negrita
+ebd9be|Diseño
+266d22|Diseño del sitio
+899930|Ancho (cabecera y pie a todo el ancho)
+a016fc|Con marco (todo el sitio en una caja centrada)
+bf3201|Ancho completo (sin márgenes laterales)
+984cc2|Ancho del contenedor (px)
+bf8ab4|Ancho de la barra lateral (px)
+c2e6cf|Contenido y barra lateral derecha
+2ae9d7|Barra lateral izquierda y contenido
+5b89bf|Solo contenido
+37af42|Blog, archivos y búsqueda
+c29dd5|Entradas individuales
+453ace|Páginas
+bf50d5|Cabecera
+95d057|Diseño de la cabecera
+b05ecf|Logotipo a la izquierda, menú a la derecha
+f5fd86|Logotipo centrado, menú debajo
+81c33d|Cabecera vertical a la izquierda (pantallas anchas)
+ef6936|Ancho de la cabecera vertical (px)
+0e0cf6|Mantener la cabecera visible al desplazarse (cabecera fija)
+1b98ea|Espacio sobre el contenido de la cabecera (px)
+85bccf|Espacio bajo el contenido de la cabecera (px)
+cc580f|Espacio a la izquierda del contenido de la cabecera (px, 0 = automático)
+ee3bd7|Espacio a la derecha del contenido de la cabecera (px, 0 = automático)
+6a4b49|Espacio a izquierda y derecha de cada enlace del menú (px, 0 = automático)
+30459d|Mostrar un icono de búsqueda en la cabecera
+cd8398|Mostrar los enlaces sociales en la cabecera
+e78674|Texto del botón de la cabecera (vacío = sin botón)
+b52965|Enlace del botón de la cabecera
+6a6868|Abrir el botón de la cabecera en una pestaña nueva
+25365d|Diseño del Personalizador (el más rápido)
+345238|Parte de plantilla de bloques (se edita con bloques)
+724d29|Crear la cabecera con
+cf6dbc|Crear el pie de página con
+be8df1|Blog
+98bfb2|Columnas en las listas de entradas
+9d2923|1 columna
+fc3e36|2 columnas
+7f6ed1|3 columnas
+f7be75|Longitud del extracto (palabras)
+92d824|Mostrar la fecha
+a352d8|Mostrar el autor
+8e5679|Mostrar las categorías
+18e47b|Mostrar un cuadro de autor bajo las entradas individuales
+4622a6|Mostrar botones para compartir bajo las entradas individuales
+475d58|Mostrar enlaces a la entrada anterior y siguiente
+ded40f|Pie de página
+08bd36|Columnas de widgets del pie de página
+2a8997|Sin columnas de widgets
+08c1b3|Mostrar los enlaces sociales en el pie de página
+7f9a2f|Mostrar un botón para volver arriba
+936ca8|Posición del botón para volver arriba
+5968e3|Abajo a la derecha
+b67554|Abajo a la izquierda
+705215|Texto de copyright
+c2b5d5|Usa {year} y {site_title} como marcadores.
+07c279|Enlaces sociales
+f3c0f1|Rellena los perfiles que uses. Actívalos en las secciones Cabecera y Pie de página.
+a3b8bc|Barra de título de la página
+3bb659|Mostrar una barra de título bajo la cabecera
+b8fb2c|Mostrar migas de pan en la barra de título
+bf6bee|Alineación del texto
+945d5e|Izquierda
+4f1f60|Centro
+92b09c|Derecha
+630ce5|Espacio arriba y abajo (px)
+368d9a|Color de fondo
+5f111a|Color del texto
+69ee1a|Imagen de fondo
+a9ded1|Fondo
+9aa482|Fondo alternativo
+19dc8d|Texto atenuado
+02acbf|Enlaces y botones
+2b32ef|Enlaces y botones al pasar el cursor
+e31350|Bordes
+846cfb|Subrayar los enlaces del texto
+607010|Fondo de la cabecera
+c47d98|Texto de la cabecera y título del sitio
+f16e55|Enlaces del menú
+88ff8e|Enlaces del menú al pasar el cursor
+62f8b3|Enlace del menú de la página actual
+c33d77|Fondo del submenú
+626ded|Fondo del botón
+111082|Texto del botón
+5a14be|Fondo del botón al pasar el cursor
+00cf17|Si está vacío, se usan los colores anteriores.
+ce8ae9|Correo electrónico
+7c491b|Volver arriba
+e221d5|Compartir:
+f463b4|Ajustes de SmokyTheme
+7a1920|Predeterminado
+c6574f|Ocultar el título (los lectores de pantalla lo siguen leyendo)
+525a68|Cabecera transparente sobre el contenido
+135754|Widgets que se muestran junto a tu contenido.
+3efa3f|Columna del pie de página %d
+6eb4fb|Se muestra en el pie de página. El número de columnas se ajusta en el Personalizador.
+6a660a|SmokyTheme
+5522b7|Por
+8cf04a|Inicio
+1cdb52|Migas de pan
+d68057|Llamada a la acción
+0146b8|Un mensaje breve con un botón sobre un fondo de color.
+1c9f5b|¿Hablamos?
+02d448|Contáctanos
+39b8b9|Tres ventajas
+5d4f30|Tres columnas, cada una con un título y un texto breve.
+93c556|Primera ventaja
+48b26a|Describe el beneficio en una o dos frases cortas.
+632bcf|Segunda ventaja
+6a403d|Tercera ventaja
+1339f7|Portada con imagen de fondo
+7d689d|Una portada a todo el ancho para la parte superior de una página. Elige una imagen de fondo y activa «Cabecera transparente sobre el contenido» en esta página.
+ab5317|Un titular claro que diga lo que haces
+389bb0|Una o dos frases que expliquen para quién es y por qué importa.
+be11c7|Empezar
+e0a67c|Portada
+33fbf1|Un titular grande, un texto breve y dos botones.
+d59048|Saber más
+cfac2b|Resultados de búsqueda para: %s
+219ff7|Barra lateral
+dd1f77|Anterior
+10ac3d|Siguiente
+9076cb|No se ha encontrado nada
+8f409f|Nada coincide con tu búsqueda. Prueba con otras palabras clave.
+52edbb|Aquí todavía no hay nada.
+193cfc|Página
+9997e1|Seguir leyendo<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menú del pie de página
+133484|Buscar
+b59d0d|Menú principal
+b61541|Menú

@@ -1,0 +1,155 @@
+d0fbda|Stránka nebola nájdená
+57304a|Na tejto adrese sa nič nenašlo. Skúste namiesto toho vyhľadávanie.
+17aed6|%s komentár ¦ %s komentáre ¦ %s komentárov
+496c55|Komentáre sú zatvorené.
+b58273|Prejsť na obsah
+682160|Jemný
+1d565b|Karta
+6d1ca8|V rámčeku
+787905|Zaoblené rohy
+b82bd6|Podčiarknuté odkazy
+280022|Šírka loga (px, 0 = automaticky)
+53b919|Zobraziť názov webu vedľa loga
+c22227|Zobraziť popis webu pod názvom webu
+603850|Typografia
+ab2c0c|Veľkosti písma v pixeloch. Ponechajte 0 pre veľkosť z témy.
+9dffbf|Text
+ac67fc|Nadpis %d
+89082e|Nadpis %d na mobile
+40e8d8|Hrúbka písma menu
+618ace|Predvolené z témy
+960b44|Normálne
+87f8a6|Stredné
+ae4cf6|Polotučné
+114c30|Tučné
+ebd9be|Rozloženie
+266d22|Rozloženie webu
+899930|Široké (hlavička a pätička na celú šírku)
+a016fc|V rámčeku (celý web v zarovnanom rámčeku)
+bf3201|Celá šírka (bez bočných okrajov)
+984cc2|Šírka kontajnera (px)
+bf8ab4|Šírka bočného panela (px)
+c2e6cf|Obsah a pravý bočný panel
+2ae9d7|Ľavý bočný panel a obsah
+5b89bf|Iba obsah
+37af42|Blog, archívy a vyhľadávanie
+c29dd5|Jednotlivé príspevky
+453ace|Stránky
+bf50d5|Hlavička
+95d057|Rozloženie hlavičky
+b05ecf|Logo vľavo, menu vpravo
+f5fd86|Logo v strede, menu pod ním
+81c33d|Zvislá hlavička vľavo (široké obrazovky)
+ef6936|Šírka zvislej hlavičky (px)
+0e0cf6|Ponechať hlavičku viditeľnú pri posúvaní (prilepená hlavička)
+1b98ea|Medzera nad obsahom hlavičky (px)
+85bccf|Medzera pod obsahom hlavičky (px)
+cc580f|Medzera vľavo od obsahu hlavičky (px, 0 = automaticky)
+ee3bd7|Medzera vpravo od obsahu hlavičky (px, 0 = automaticky)
+6a4b49|Medzera vľavo a vpravo od každého odkazu menu (px, 0 = automaticky)
+30459d|Zobraziť ikonu vyhľadávania v hlavičke
+cd8398|Zobraziť odkazy na sociálne siete v hlavičke
+e78674|Text tlačidla v hlavičke (prázdne = bez tlačidla)
+b52965|Odkaz tlačidla v hlavičke
+6a6868|Otvoriť tlačidlo v hlavičke v novej karte
+25365d|Rozloženie v Prispôsobení (najrýchlejšie)
+345238|Časť blokovej šablóny (úpravy pomocou blokov)
+724d29|Vytvoriť hlavičku pomocou
+cf6dbc|Vytvoriť pätičku pomocou
+be8df1|Blog
+98bfb2|Stĺpce v zoznamoch príspevkov
+9d2923|1 stĺpec
+fc3e36|2 stĺpce
+7f6ed1|3 stĺpce
+f7be75|Dĺžka úryvku (slová)
+92d824|Zobraziť dátum
+a352d8|Zobraziť autora
+8e5679|Zobraziť kategórie
+18e47b|Zobraziť box autora pod jednotlivými príspevkami
+4622a6|Zobraziť tlačidlá na zdieľanie pod jednotlivými príspevkami
+475d58|Zobraziť odkazy na predchádzajúci a ďalší príspevok
+ded40f|Pätička
+08bd36|Stĺpce widgetov v pätičke
+2a8997|Žiadne stĺpce widgetov
+08c1b3|Zobraziť odkazy na sociálne siete v pätičke
+7f9a2f|Zobraziť tlačidlo späť hore
+936ca8|Pozícia tlačidla späť hore
+5968e3|Vpravo dole
+b67554|Vľavo dole
+705215|Text autorských práv
+c2b5d5|Ako zástupné symboly použite {year} a {site_title}.
+07c279|Odkazy na sociálne siete
+f3c0f1|Vyplňte profily, ktoré používate. Zapnite ich v sekciách Hlavička a Pätička.
+a3b8bc|Lišta s názvom stránky
+3bb659|Zobraziť lištu s názvom pod hlavičkou
+b8fb2c|Zobraziť omrvinkovú navigáciu v lište s názvom
+bf6bee|Zarovnanie textu
+945d5e|Vľavo
+4f1f60|Na stred
+92b09c|Vpravo
+630ce5|Medzera nad a pod (px)
+368d9a|Farba pozadia
+5f111a|Farba textu
+69ee1a|Obrázok na pozadí
+a9ded1|Pozadie
+9aa482|Alternatívne pozadie
+19dc8d|Tlmený text
+02acbf|Odkazy a tlačidlá
+2b32ef|Odkazy a tlačidlá pri prejdení myšou
+e31350|Orámovania
+846cfb|Podčiarkovať odkazy v texte
+607010|Pozadie hlavičky
+c47d98|Text hlavičky a názov webu
+f16e55|Odkazy menu
+88ff8e|Odkazy menu pri prejdení myšou
+62f8b3|Odkaz menu aktuálnej stránky
+c33d77|Pozadie podmenu
+626ded|Pozadie tlačidla
+111082|Text tlačidla
+5a14be|Pozadie tlačidla pri prejdení myšou
+00cf17|Prázdne pole použije vyššie uvedené farby.
+ce8ae9|E-mail
+7c491b|Hore
+e221d5|Zdieľať:
+f463b4|Nastavenia SmokyTheme
+7a1920|Predvolené
+c6574f|Skryť nadpis (čítačky obrazovky ho stále prečítajú)
+525a68|Priehľadná hlavička nad obsahom
+135754|Widgety zobrazené vedľa vášho obsahu.
+3efa3f|Stĺpec pätičky %d
+6eb4fb|Zobrazuje sa v pätičke. Počet stĺpcov sa nastavuje v Prispôsobení.
+6a660a|SmokyTheme
+5522b7|Autor:
+8cf04a|Domov
+1cdb52|Omrvinková navigácia
+d68057|Výzva na akciu
+0146b8|Krátka správa s tlačidlom na farebnom pozadí.
+1c9f5b|Chcete sa porozprávať?
+02d448|Kontaktujte nás
+39b8b9|Tri prednosti
+5d4f30|Tri stĺpce, každý s nadpisom a krátkym textom.
+93c556|Prvá prednosť
+48b26a|Opíšte prínos jednou alebo dvoma krátkymi vetami.
+632bcf|Druhá prednosť
+6a403d|Tretia prednosť
+1339f7|Úvodná sekcia s obrázkom na pozadí
+7d689d|Úvodný obrázok cez celú šírku pre hornú časť stránky. Vyberte obrázok na pozadí a pre túto stránku zapnite „Priehľadná hlavička nad obsahom“.
+ab5317|Jasný nadpis, ktorý hovorí, čo robíte
+389bb0|Jedna alebo dve vety, ktoré vysvetlia, pre koho to je a prečo na tom záleží.
+be11c7|Začať
+e0a67c|Úvodná sekcia
+33fbf1|Veľký nadpis, krátky text a dve tlačidlá.
+d59048|Zistiť viac
+cfac2b|Výsledky hľadania pre: %s
+219ff7|Bočný panel
+dd1f77|Predchádzajúce
+10ac3d|Ďalšie
+9076cb|Nič sa nenašlo
+8f409f|Vášmu hľadaniu nič nezodpovedá. Skúste iné kľúčové slová.
+52edbb|Zatiaľ tu nič nie je.
+193cfc|Stránka
+9997e1|Pokračovať v čítaní<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu v pätičke
+133484|Hľadať
+b59d0d|Hlavné menu
+b61541|Menu

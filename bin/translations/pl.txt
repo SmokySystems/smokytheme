@@ -1,0 +1,155 @@
+d0fbda|Nie znaleziono strony
+57304a|Pod tym adresem nic nie znaleziono. Spróbuj skorzystać z wyszukiwarki.
+17aed6|%s komentarz ¦ %s komentarze ¦ %s komentarzy
+496c55|Komentarze są zamknięte.
+b58273|Przejdź do treści
+682160|Miękki
+1d565b|Karta
+6d1ca8|W ramce
+787905|Miękkie rogi
+b82bd6|Podkreślone linki
+280022|Szerokość logo (px, 0 = automatycznie)
+53b919|Pokaż tytuł witryny obok logo
+c22227|Pokaż opis witryny pod tytułem
+603850|Typografia
+ab2c0c|Rozmiary czcionek w pikselach. Zostaw 0, aby zachować rozmiar motywu.
+9dffbf|Tekst
+ac67fc|Nagłówek %d
+89082e|Nagłówek %d na urządzeniach mobilnych
+40e8d8|Grubość czcionki menu
+618ace|Domyślne z motywu
+960b44|Normalna
+87f8a6|Średnia
+ae4cf6|Półgruba
+114c30|Pogrubiona
+ebd9be|Układ
+266d22|Układ witryny
+899930|Szeroki (nagłówek i stopka na całą szerokość)
+a016fc|W ramce (cała witryna w wyśrodkowanej ramce)
+bf3201|Pełna szerokość (bez marginesów bocznych)
+984cc2|Szerokość kontenera (px)
+bf8ab4|Szerokość paska bocznego (px)
+c2e6cf|Treść i prawy pasek boczny
+2ae9d7|Lewy pasek boczny i treść
+5b89bf|Tylko treść
+37af42|Blog, archiwa i wyszukiwanie
+c29dd5|Pojedyncze wpisy
+453ace|Strony
+bf50d5|Nagłówek
+95d057|Układ nagłówka
+b05ecf|Logo po lewej, menu po prawej
+f5fd86|Logo na środku, menu poniżej
+81c33d|Pionowy nagłówek po lewej (szerokie ekrany)
+ef6936|Szerokość pionowego nagłówka (px)
+0e0cf6|Zachowaj widoczny nagłówek podczas przewijania (przyklejony nagłówek)
+1b98ea|Odstęp nad zawartością nagłówka (px)
+85bccf|Odstęp pod zawartością nagłówka (px)
+cc580f|Odstęp po lewej stronie zawartości nagłówka (px, 0 = automatycznie)
+ee3bd7|Odstęp po prawej stronie zawartości nagłówka (px, 0 = automatycznie)
+6a4b49|Odstęp po lewej i prawej stronie każdego linku menu (px, 0 = automatycznie)
+30459d|Pokaż ikonę wyszukiwania w nagłówku
+cd8398|Pokaż linki do mediów społecznościowych w nagłówku
+e78674|Tekst przycisku w nagłówku (puste = bez przycisku)
+b52965|Link przycisku w nagłówku
+6a6868|Otwieraj przycisk w nagłówku w nowej karcie
+25365d|Układ w Personalizatorze (najszybszy)
+345238|Część szablonu blokowego (edytuj blokami)
+724d29|Twórz nagłówek za pomocą
+cf6dbc|Twórz stopkę za pomocą
+be8df1|Blog
+98bfb2|Kolumny na listach wpisów
+9d2923|1 kolumna
+fc3e36|2 kolumny
+7f6ed1|3 kolumny
+f7be75|Długość zajawki (słowa)
+92d824|Pokaż datę
+a352d8|Pokaż autora
+8e5679|Pokaż kategorie
+18e47b|Pokaż ramkę autora pod pojedynczymi wpisami
+4622a6|Pokaż przyciski udostępniania pod pojedynczymi wpisami
+475d58|Pokaż linki do poprzedniego i następnego wpisu
+ded40f|Stopka
+08bd36|Kolumny widżetów w stopce
+2a8997|Brak kolumn widżetów
+08c1b3|Pokaż linki do mediów społecznościowych w stopce
+7f9a2f|Pokaż przycisk powrotu na górę
+936ca8|Pozycja przycisku powrotu na górę
+5968e3|Prawy dolny róg
+b67554|Lewy dolny róg
+705215|Tekst praw autorskich
+c2b5d5|Użyj {year} i {site_title} jako symboli zastępczych.
+07c279|Linki społecznościowe
+f3c0f1|Wpisz profile, z których korzystasz. Włącz je w sekcjach Nagłówek i Stopka.
+a3b8bc|Pasek tytułu strony
+3bb659|Pokaż pasek tytułu pod nagłówkiem
+b8fb2c|Pokaż ścieżkę nawigacji w pasku tytułu
+bf6bee|Wyrównanie tekstu
+945d5e|Do lewej
+4f1f60|Do środka
+92b09c|Do prawej
+630ce5|Odstęp nad i pod (px)
+368d9a|Kolor tła
+5f111a|Kolor tekstu
+69ee1a|Obraz tła
+a9ded1|Tło
+9aa482|Alternatywne tło
+19dc8d|Przygaszony tekst
+02acbf|Linki i przyciski
+2b32ef|Linki i przyciski po najechaniu
+e31350|Obramowania
+846cfb|Podkreślaj linki w tekście
+607010|Tło nagłówka
+c47d98|Tekst nagłówka i tytuł witryny
+f16e55|Linki menu
+88ff8e|Linki menu po najechaniu
+62f8b3|Link menu bieżącej strony
+c33d77|Tło podmenu
+626ded|Tło przycisku
+111082|Tekst przycisku
+5a14be|Tło przycisku po najechaniu
+00cf17|Puste pole oznacza użycie kolorów powyżej.
+ce8ae9|E-mail
+7c491b|Do góry
+e221d5|Udostępnij:
+f463b4|Ustawienia SmokyTheme
+7a1920|Domyślny
+c6574f|Ukryj tytuł (czytniki ekranu nadal go odczytują)
+525a68|Przezroczysty nagłówek nad treścią
+135754|Widżety wyświetlane obok treści.
+3efa3f|Kolumna stopki %d
+6eb4fb|Wyświetlane w stopce. Liczbę kolumn ustawia się w Personalizatorze.
+6a660a|SmokyTheme
+5522b7|Autor:
+8cf04a|Strona główna
+1cdb52|Ścieżka nawigacji
+d68057|Wezwanie do działania
+0146b8|Krótka wiadomość z przyciskiem na kolorowym tle.
+1c9f5b|Porozmawiajmy?
+02d448|Skontaktuj się z nami
+39b8b9|Trzy zalety
+5d4f30|Trzy kolumny, każda z nagłówkiem i krótkim tekstem.
+93c556|Pierwsza zaleta
+48b26a|Opisz korzyść w jednym lub dwóch krótkich zdaniach.
+632bcf|Druga zaleta
+6a403d|Trzecia zaleta
+1339f7|Sekcja hero z obrazem tła
+7d689d|Okładka na całą szerokość na górze strony. Wybierz obraz tła i włącz dla tej strony opcję „Przezroczysty nagłówek nad treścią”.
+ab5317|Jasny nagłówek, który mówi, czym się zajmujesz
+389bb0|Jedno lub dwa zdania wyjaśniające, dla kogo to jest i dlaczego ma to znaczenie.
+be11c7|Zacznij
+e0a67c|Hero
+33fbf1|Duży nagłówek, krótki tekst i dwa przyciski.
+d59048|Dowiedz się więcej
+cfac2b|Wyniki wyszukiwania dla: %s
+219ff7|Pasek boczny
+dd1f77|Poprzedni
+10ac3d|Następny
+9076cb|Nic nie znaleziono
+8f409f|Nic nie pasuje do wyszukiwanego hasła. Spróbuj innych słów kluczowych.
+52edbb|Nie ma tu jeszcze niczego.
+193cfc|Strona
+9997e1|Czytaj dalej<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu w stopce
+133484|Szukaj
+b59d0d|Menu główne
+b61541|Menu

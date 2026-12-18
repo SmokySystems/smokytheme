@@ -1,0 +1,155 @@
+d0fbda|Page introuvable
+57304a|Rien n’a été trouvé à cette adresse. Essayez plutôt une recherche.
+17aed6|%s commentaire ¦ %s commentaires
+496c55|Les commentaires sont fermés.
+b58273|Aller au contenu
+682160|Doux
+1d565b|Carte
+6d1ca8|Encadré
+787905|Coins arrondis
+b82bd6|Liens soulignés
+280022|Largeur du logo (px, 0 = automatique)
+53b919|Afficher le titre du site à côté du logo
+c22227|Afficher le slogan sous le titre du site
+603850|Typographie
+ab2c0c|Tailles de police en pixels. Laissez 0 pour conserver la taille du thème.
+9dffbf|Texte
+ac67fc|Titre %d
+89082e|Titre %d sur mobile
+40e8d8|Graisse du menu
+618ace|Valeur par défaut du thème
+960b44|Normal
+87f8a6|Moyen
+ae4cf6|Demi-gras
+114c30|Gras
+ebd9be|Mise en page
+266d22|Mise en page du site
+899930|Large (en-tête et pied de page pleine largeur)
+a016fc|Encadré (tout le site dans un cadre centré)
+bf3201|Pleine largeur (sans marges latérales)
+984cc2|Largeur du conteneur (px)
+bf8ab4|Largeur de la barre latérale (px)
+c2e6cf|Contenu et barre latérale à droite
+2ae9d7|Barre latérale à gauche et contenu
+5b89bf|Contenu seul
+37af42|Blog, archives et recherche
+c29dd5|Articles seuls
+453ace|Pages
+bf50d5|En-tête
+95d057|Mise en page de l’en-tête
+b05ecf|Logo à gauche, menu à droite
+f5fd86|Logo centré, menu en dessous
+81c33d|En-tête vertical à gauche (grands écrans)
+ef6936|Largeur de l’en-tête vertical (px)
+0e0cf6|Garder l’en-tête visible pendant le défilement (en-tête fixe)
+1b98ea|Espace au-dessus du contenu de l’en-tête (px)
+85bccf|Espace sous le contenu de l’en-tête (px)
+cc580f|Espace à gauche du contenu de l’en-tête (px, 0 = automatique)
+ee3bd7|Espace à droite du contenu de l’en-tête (px, 0 = automatique)
+6a4b49|Espace à gauche et à droite de chaque lien du menu (px, 0 = automatique)
+30459d|Afficher une icône de recherche dans l’en-tête
+cd8398|Afficher les liens de réseaux sociaux dans l’en-tête
+e78674|Texte du bouton de l’en-tête (vide = pas de bouton)
+b52965|Lien du bouton de l’en-tête
+6a6868|Ouvrir le bouton de l’en-tête dans un nouvel onglet
+25365d|Mise en page du Personnalisateur (la plus rapide)
+345238|Partie de modèle de blocs (modifiable avec les blocs)
+724d29|Créer l’en-tête avec
+cf6dbc|Créer le pied de page avec
+be8df1|Blog
+98bfb2|Colonnes dans les listes d’articles
+9d2923|1 colonne
+fc3e36|2 colonnes
+7f6ed1|3 colonnes
+f7be75|Longueur de l’extrait (mots)
+92d824|Afficher la date
+a352d8|Afficher l’auteur
+8e5679|Afficher les catégories
+18e47b|Afficher un encadré d’auteur sous les articles
+4622a6|Afficher des boutons de partage sous les articles
+475d58|Afficher les liens vers l’article précédent et suivant
+ded40f|Pied de page
+08bd36|Colonnes de widgets du pied de page
+2a8997|Aucune colonne de widgets
+08c1b3|Afficher les liens de réseaux sociaux dans le pied de page
+7f9a2f|Afficher un bouton de retour en haut
+936ca8|Position du bouton de retour en haut
+5968e3|En bas à droite
+b67554|En bas à gauche
+705215|Texte de copyright
+c2b5d5|Utilisez {year} et {site_title} comme espaces réservés.
+07c279|Réseaux sociaux
+f3c0f1|Renseignez les profils que vous utilisez. Activez-les dans les sections En-tête et Pied de page.
+a3b8bc|Barre de titre de la page
+3bb659|Afficher une barre de titre sous l’en-tête
+b8fb2c|Afficher le fil d’Ariane dans la barre de titre
+bf6bee|Alignement du texte
+945d5e|Gauche
+4f1f60|Centre
+92b09c|Droite
+630ce5|Espace au-dessus et en dessous (px)
+368d9a|Couleur d’arrière-plan
+5f111a|Couleur du texte
+69ee1a|Image d’arrière-plan
+a9ded1|Arrière-plan
+9aa482|Arrière-plan alternatif
+19dc8d|Texte atténué
+02acbf|Liens et boutons
+2b32ef|Liens et boutons au survol
+e31350|Bordures
+846cfb|Souligner les liens dans le texte
+607010|Arrière-plan de l’en-tête
+c47d98|Texte de l’en-tête et titre du site
+f16e55|Liens du menu
+88ff8e|Liens du menu au survol
+62f8b3|Lien du menu de la page courante
+c33d77|Arrière-plan du sous-menu
+626ded|Arrière-plan du bouton
+111082|Texte du bouton
+5a14be|Arrière-plan du bouton au survol
+00cf17|Si vide, les couleurs ci-dessus sont utilisées.
+ce8ae9|E-mail
+7c491b|Haut de page
+e221d5|Partager :
+f463b4|Réglages de SmokyTheme
+7a1920|Par défaut
+c6574f|Masquer le titre (les lecteurs d’écran le lisent toujours)
+525a68|En-tête transparent sur le contenu
+135754|Widgets affichés à côté de votre contenu.
+3efa3f|Colonne du pied de page %d
+6eb4fb|Affiché dans le pied de page. Le nombre de colonnes se règle dans le Personnalisateur.
+6a660a|SmokyTheme
+5522b7|Par
+8cf04a|Accueil
+1cdb52|Fil d’Ariane
+d68057|Appel à l’action
+0146b8|Un court message avec un bouton sur un fond coloré.
+1c9f5b|Prêt à échanger ?
+02d448|Contactez-nous
+39b8b9|Trois atouts
+5d4f30|Trois colonnes avec un titre et un court texte chacune.
+93c556|Premier atout
+48b26a|Décrivez l’avantage en une ou deux phrases courtes.
+632bcf|Deuxième atout
+6a403d|Troisième atout
+1339f7|Bandeau avec image d’arrière-plan
+7d689d|Un bandeau pleine largeur pour le haut d’une page. Choisissez une image d’arrière-plan et activez « En-tête transparent sur le contenu » pour cette page.
+ab5317|Un titre clair qui dit ce que vous faites
+389bb0|Une ou deux phrases qui expliquent à qui cela s’adresse et pourquoi c’est important.
+be11c7|Commencer
+e0a67c|Bandeau
+33fbf1|Un grand titre, un court texte et deux boutons.
+d59048|En savoir plus
+cfac2b|Résultats de recherche pour : %s
+219ff7|Barre latérale
+dd1f77|Précédent
+10ac3d|Suivant
+9076cb|Aucun résultat
+8f409f|Aucun résultat ne correspond à votre recherche. Essayez d’autres mots-clés.
+52edbb|Il n’y a encore rien ici.
+193cfc|Page
+9997e1|Lire la suite<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu du pied de page
+133484|Recherche
+b59d0d|Menu principal
+b61541|Menu

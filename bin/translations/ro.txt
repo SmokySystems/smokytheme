@@ -1,0 +1,155 @@
+d0fbda|Pagina nu a fost găsită
+57304a|Nu s-a găsit nimic la această adresă. Încercați o căutare.
+17aed6|%s comentariu ¦ %s comentarii ¦ %s de comentarii
+496c55|Comentariile sunt închise.
+b58273|Salt la conținut
+682160|Moale
+1d565b|Card
+6d1ca8|Încadrat
+787905|Colțuri rotunjite
+b82bd6|Linkuri subliniate
+280022|Lățimea logoului (px, 0 = automat)
+53b919|Afișează titlul site-ului lângă logo
+c22227|Afișează sloganul sub titlul site-ului
+603850|Tipografie
+ab2c0c|Dimensiuni de font în pixeli. Lăsați 0 pentru dimensiunea temei.
+9dffbf|Text
+ac67fc|Titlu %d
+89082e|Titlu %d pe mobil
+40e8d8|Grosimea fontului din meniu
+618ace|Implicit din temă
+960b44|Normal
+87f8a6|Mediu
+ae4cf6|Seminegru
+114c30|Aldin
+ebd9be|Aspect
+266d22|Aspectul site-ului
+899930|Lat (antet și subsol pe toată lățimea)
+a016fc|Încadrat (tot site-ul într-un chenar centrat)
+bf3201|Lățime completă (fără margini laterale)
+984cc2|Lățimea containerului (px)
+bf8ab4|Lățimea barei laterale (px)
+c2e6cf|Conținut și bară laterală în dreapta
+2ae9d7|Bară laterală în stânga și conținut
+5b89bf|Doar conținut
+37af42|Blog, arhive și căutare
+c29dd5|Articole individuale
+453ace|Pagini
+bf50d5|Antet
+95d057|Aspectul antetului
+b05ecf|Logo în stânga, meniu în dreapta
+f5fd86|Logo centrat, meniu dedesubt
+81c33d|Antet vertical în stânga (ecrane late)
+ef6936|Lățimea antetului vertical (px)
+0e0cf6|Menține antetul vizibil la derulare (antet fix)
+1b98ea|Spațiu deasupra conținutului antetului (px)
+85bccf|Spațiu sub conținutul antetului (px)
+cc580f|Spațiu în stânga conținutului antetului (px, 0 = automat)
+ee3bd7|Spațiu în dreapta conținutului antetului (px, 0 = automat)
+6a4b49|Spațiu în stânga și în dreapta fiecărui link din meniu (px, 0 = automat)
+30459d|Afișează o pictogramă de căutare în antet
+cd8398|Afișează linkurile sociale în antet
+e78674|Textul butonului din antet (gol = fără buton)
+b52965|Linkul butonului din antet
+6a6868|Deschide butonul din antet într-o filă nouă
+25365d|Aspect din Personalizator (cel mai rapid)
+345238|Parte de șablon de blocuri (se editează cu blocuri)
+724d29|Construiește antetul cu
+cf6dbc|Construiește subsolul cu
+be8df1|Blog
+98bfb2|Coloane în listele de articole
+9d2923|1 coloană
+fc3e36|2 coloane
+7f6ed1|3 coloane
+f7be75|Lungimea rezumatului (cuvinte)
+92d824|Afișează data
+a352d8|Afișează autorul
+8e5679|Afișează categoriile
+18e47b|Afișează o casetă despre autor sub articolele individuale
+4622a6|Afișează butoane de distribuire sub articolele individuale
+475d58|Afișează linkuri către articolul anterior și următor
+ded40f|Subsol
+08bd36|Coloane de widgeturi în subsol
+2a8997|Fără coloane de widgeturi
+08c1b3|Afișează linkurile sociale în subsol
+7f9a2f|Afișează un buton de revenire sus
+936ca8|Poziția butonului de revenire sus
+5968e3|Jos în dreapta
+b67554|Jos în stânga
+705215|Text de copyright
+c2b5d5|Folosiți {year} și {site_title} ca substituenți.
+07c279|Linkuri sociale
+f3c0f1|Completați profilurile pe care le folosiți. Activați-le în secțiunile Antet și Subsol.
+a3b8bc|Bara de titlu a paginii
+3bb659|Afișează o bară de titlu sub antet
+b8fb2c|Afișează calea de navigare în bara de titlu
+bf6bee|Alinierea textului
+945d5e|Stânga
+4f1f60|Centru
+92b09c|Dreapta
+630ce5|Spațiu deasupra și dedesubt (px)
+368d9a|Culoare de fundal
+5f111a|Culoarea textului
+69ee1a|Imagine de fundal
+a9ded1|Fundal
+9aa482|Fundal alternativ
+19dc8d|Text estompat
+02acbf|Linkuri și butoane
+2b32ef|Linkuri și butoane la trecerea mouse-ului
+e31350|Borduri
+846cfb|Subliniază linkurile din text
+607010|Fundalul antetului
+c47d98|Textul antetului și titlul site-ului
+f16e55|Linkurile din meniu
+88ff8e|Linkurile din meniu la trecerea mouse-ului
+62f8b3|Linkul din meniu al paginii curente
+c33d77|Fundalul submeniului
+626ded|Fundalul butonului
+111082|Textul butonului
+5a14be|Fundalul butonului la trecerea mouse-ului
+00cf17|Dacă este gol, se folosesc culorile de mai sus.
+ce8ae9|E-mail
+7c491b|Sus
+e221d5|Distribuie:
+f463b4|Setările SmokyTheme
+7a1920|Implicit
+c6574f|Ascunde titlul (cititoarele de ecran îl citesc în continuare)
+525a68|Antet transparent peste conținut
+135754|Widgeturi afișate lângă conținutul dvs.
+3efa3f|Coloana de subsol %d
+6eb4fb|Se afișează în subsol. Numărul de coloane se setează în Personalizator.
+6a660a|SmokyTheme
+5522b7|De
+8cf04a|Acasă
+1cdb52|Calea de navigare
+d68057|Îndemn la acțiune
+0146b8|Un mesaj scurt cu un buton pe un fundal colorat.
+1c9f5b|Gata de discuție?
+02d448|Contactați-ne
+39b8b9|Trei avantaje
+5d4f30|Trei coloane, fiecare cu un titlu și un text scurt.
+93c556|Primul avantaj
+48b26a|Descrieți beneficiul în una sau două propoziții scurte.
+632bcf|Al doilea avantaj
+6a403d|Al treilea avantaj
+1339f7|Secțiune hero cu imagine de fundal
+7d689d|O copertă pe toată lățimea pentru partea de sus a unei pagini. Alegeți o imagine de fundal și activați „Antet transparent peste conținut” pentru această pagină.
+ab5317|Un titlu clar care spune ce faceți
+389bb0|Una sau două propoziții care explică pentru cine este și de ce contează.
+be11c7|Începeți
+e0a67c|Hero
+33fbf1|Un titlu mare, un text scurt și două butoane.
+d59048|Aflați mai multe
+cfac2b|Rezultatele căutării pentru: %s
+219ff7|Bară laterală
+dd1f77|Anterior
+10ac3d|Următor
+9076cb|Nu s-a găsit nimic
+8f409f|Nimic nu se potrivește căutării dvs. Încercați alte cuvinte cheie.
+52edbb|Nu există încă nimic aici.
+193cfc|Pagina
+9997e1|Continuați lectura<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Meniul subsolului
+133484|Căutare
+b59d0d|Meniul principal
+b61541|Meniu

@@ -1,0 +1,155 @@
+d0fbda|Sidan hittades inte
+57304a|Ingenting hittades på den här adressen. Försök med en sökning i stället.
+17aed6|%s kommentar ¦ %s kommentarer
+496c55|Kommentarer är stängda.
+b58273|Hoppa till innehåll
+682160|Mjuk
+1d565b|Kort
+6d1ca8|Inramad
+787905|Mjuka hörn
+b82bd6|Understrukna länkar
+280022|Logotypens bredd (px, 0 = automatisk)
+53b919|Visa webbplatsens titel bredvid logotypen
+c22227|Visa undertiteln under webbplatsens titel
+603850|Typografi
+ab2c0c|Teckenstorlekar i pixlar. Lämna 0 för att behålla temats storlek.
+9dffbf|Text
+ac67fc|Rubrik %d
+89082e|Rubrik %d på mobil
+40e8d8|Menyns teckentjocklek
+618ace|Temats standard
+960b44|Normal
+87f8a6|Medium
+ae4cf6|Halvfet
+114c30|Fet
+ebd9be|Layout
+266d22|Webbplatsens layout
+899930|Bred (sidhuvud och sidfot i full bredd)
+a016fc|Inramad (hela webbplatsen i en centrerad ruta)
+bf3201|Full bredd (inga sidmarginaler)
+984cc2|Behållarens bredd (px)
+bf8ab4|Sidofältets bredd (px)
+c2e6cf|Innehåll och sidofält till höger
+2ae9d7|Sidofält till vänster och innehåll
+5b89bf|Endast innehåll
+37af42|Blogg, arkiv och sök
+c29dd5|Enskilda inlägg
+453ace|Sidor
+bf50d5|Sidhuvud
+95d057|Sidhuvudets layout
+b05ecf|Logotyp till vänster, meny till höger
+f5fd86|Logotyp centrerad, meny under
+81c33d|Vertikalt sidhuvud till vänster (breda skärmar)
+ef6936|Det vertikala sidhuvudets bredd (px)
+0e0cf6|Behåll sidhuvudet synligt vid scrollning (fast sidhuvud)
+1b98ea|Utrymme ovanför sidhuvudets innehåll (px)
+85bccf|Utrymme under sidhuvudets innehåll (px)
+cc580f|Utrymme till vänster om sidhuvudets innehåll (px, 0 = automatisk)
+ee3bd7|Utrymme till höger om sidhuvudets innehåll (px, 0 = automatisk)
+6a4b49|Utrymme till vänster och höger om varje menylänk (px, 0 = automatisk)
+30459d|Visa en sökikon i sidhuvudet
+cd8398|Visa sociala länkar i sidhuvudet
+e78674|Text på knappen i sidhuvudet (tom = ingen knapp)
+b52965|Länk för knappen i sidhuvudet
+6a6868|Öppna knappen i sidhuvudet i en ny flik
+25365d|Anpassarens layout (snabbast)
+345238|Blockmallsdel (redigeras med block)
+724d29|Bygg sidhuvudet med
+cf6dbc|Bygg sidfoten med
+be8df1|Blogg
+98bfb2|Kolumner i inläggslistor
+9d2923|1 kolumn
+fc3e36|2 kolumner
+7f6ed1|3 kolumner
+f7be75|Utdragets längd (ord)
+92d824|Visa datum
+a352d8|Visa författare
+8e5679|Visa kategorier
+18e47b|Visa en författarruta under enskilda inlägg
+4622a6|Visa delningsknappar under enskilda inlägg
+475d58|Visa länkar till föregående och nästa inlägg
+ded40f|Sidfot
+08bd36|Widgetkolumner i sidfoten
+2a8997|Inga widgetkolumner
+08c1b3|Visa sociala länkar i sidfoten
+7f9a2f|Visa en knapp för att gå till toppen
+936ca8|Placering av knappen för att gå till toppen
+5968e3|Nere till höger
+b67554|Nere till vänster
+705215|Upphovsrättstext
+c2b5d5|Använd {year} och {site_title} som platshållare.
+07c279|Sociala länkar
+f3c0f1|Fyll i de profiler du använder. Slå på dem i avsnitten Sidhuvud och Sidfot.
+a3b8bc|Sidans titelfält
+3bb659|Visa ett titelfält under sidhuvudet
+b8fb2c|Visa sökvägsnavigering i titelfältet
+bf6bee|Textjustering
+945d5e|Vänster
+4f1f60|Centrerad
+92b09c|Höger
+630ce5|Utrymme ovanför och under (px)
+368d9a|Bakgrundsfärg
+5f111a|Textfärg
+69ee1a|Bakgrundsbild
+a9ded1|Bakgrund
+9aa482|Alternativ bakgrund
+19dc8d|Dämpad text
+02acbf|Länkar och knappar
+2b32ef|Länkar och knappar vid hovring
+e31350|Kantlinjer
+846cfb|Understryk länkar i text
+607010|Sidhuvudets bakgrund
+c47d98|Sidhuvudets text och webbplatsens titel
+f16e55|Menylänkar
+88ff8e|Menylänkar vid hovring
+62f8b3|Menylänk för den aktuella sidan
+c33d77|Undermenyns bakgrund
+626ded|Knappens bakgrund
+111082|Knappens text
+5a14be|Knappens bakgrund vid hovring
+00cf17|Tomt fält använder färgerna ovan.
+ce8ae9|E-post
+7c491b|Till toppen
+e221d5|Dela:
+f463b4|SmokyTheme-inställningar
+7a1920|Standard
+c6574f|Dölj rubriken (skärmläsare läser den fortfarande)
+525a68|Genomskinligt sidhuvud över innehållet
+135754|Widgetar som visas bredvid ditt innehåll.
+3efa3f|Sidfotskolumn %d
+6eb4fb|Visas i sidfoten. Antalet kolumner ställs in i Anpassaren.
+6a660a|SmokyTheme
+5522b7|Av
+8cf04a|Startsida
+1cdb52|Sökvägsnavigering
+d68057|Uppmaning till handling
+0146b8|Ett kort meddelande med en knapp på en färgad bakgrund.
+1c9f5b|Redo att prata?
+02d448|Kontakta oss
+39b8b9|Tre fördelar
+5d4f30|Tre kolumner med en rubrik och en kort text i varje.
+93c556|Första fördelen
+48b26a|Beskriv nyttan i en eller två korta meningar.
+632bcf|Andra fördelen
+6a403d|Tredje fördelen
+1339f7|Hero med bakgrundsbild
+7d689d|Ett omslag i full bredd för sidans topp. Välj en bakgrundsbild och slå på ”Genomskinligt sidhuvud över innehållet” för den här sidan.
+ab5317|En tydlig rubrik som säger vad du gör
+389bb0|En eller två meningar som förklarar vem det är till för och varför det spelar roll.
+be11c7|Kom igång
+e0a67c|Hero
+33fbf1|En stor rubrik, en kort text och två knappar.
+d59048|Läs mer
+cfac2b|Sökresultat för: %s
+219ff7|Sidofält
+dd1f77|Föregående
+10ac3d|Nästa
+9076cb|Inget hittades
+8f409f|Inget matchade din sökning. Försök med andra sökord.
+52edbb|Det finns inget här ännu.
+193cfc|Sida
+9997e1|Fortsätt läsa<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Sidfotsmeny
+133484|Sök
+b59d0d|Huvudmeny
+b61541|Meny

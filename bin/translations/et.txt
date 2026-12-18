@@ -1,0 +1,155 @@
+d0fbda|Lehte ei leitud
+57304a|Sellel aadressil ei leitud midagi. Proovige hoopis otsingut.
+17aed6|%s kommentaar ¦ %s kommentaari
+496c55|Kommentaarid on suletud.
+b58273|Liigu sisu juurde
+682160|Pehme
+1d565b|Kaart
+6d1ca8|Raamiga
+787905|Pehmed nurgad
+b82bd6|Allajoonitud lingid
+280022|Logo laius (px, 0 = automaatne)
+53b919|Näita saidi pealkirja logo kõrval
+c22227|Näita alapealkirja saidi pealkirja all
+603850|Tüpograafia
+ab2c0c|Fondi suurused pikslites. Jätke 0, et säilitada teema suurus.
+9dffbf|Tekst
+ac67fc|Pealkiri %d
+89082e|Pealkiri %d mobiilis
+40e8d8|Menüü fondi paksus
+618ace|Teema vaikeväärtus
+960b44|Tavaline
+87f8a6|Keskmine
+ae4cf6|Poolpaks
+114c30|Paks
+ebd9be|Paigutus
+266d22|Saidi paigutus
+899930|Lai (päis ja jalus täislaiuses)
+a016fc|Raamiga (kogu sait tsentreeritud kastis)
+bf3201|Täislaius (ilma külgmiste veeristeta)
+984cc2|Konteineri laius (px)
+bf8ab4|Külgriba laius (px)
+c2e6cf|Sisu ja parempoolne külgriba
+2ae9d7|Vasakpoolne külgriba ja sisu
+5b89bf|Ainult sisu
+37af42|Ajaveeb, arhiivid ja otsing
+c29dd5|Üksikud postitused
+453ace|Lehed
+bf50d5|Päis
+95d057|Päise paigutus
+b05ecf|Logo vasakul, menüü paremal
+f5fd86|Logo keskel, menüü all
+81c33d|Vertikaalne päis vasakul (laiad ekraanid)
+ef6936|Vertikaalse päise laius (px)
+0e0cf6|Hoia päis kerimisel nähtav (kinnitatud päis)
+1b98ea|Vahe päise sisu kohal (px)
+85bccf|Vahe päise sisu all (px)
+cc580f|Vahe päise sisust vasakul (px, 0 = automaatne)
+ee3bd7|Vahe päise sisust paremal (px, 0 = automaatne)
+6a4b49|Vahe iga menüülingi vasakul ja paremal (px, 0 = automaatne)
+30459d|Näita päises otsinguikooni
+cd8398|Näita päises sotsiaalmeedia linke
+e78674|Päise nupu tekst (tühi = nuppu pole)
+b52965|Päise nupu link
+6a6868|Ava päise nupp uues vahekaardis
+25365d|Kohandaja paigutus (kiireim)
+345238|Plokimalli osa (muuda plokkidega)
+724d29|Päise koostamise viis
+cf6dbc|Jaluse koostamise viis
+be8df1|Ajaveeb
+98bfb2|Veerud postituste loendites
+9d2923|1 veerg
+fc3e36|2 veergu
+7f6ed1|3 veergu
+f7be75|Katkendi pikkus (sõnu)
+92d824|Näita kuupäeva
+a352d8|Näita autorit
+8e5679|Näita kategooriaid
+18e47b|Näita autorikasti üksikute postituste all
+4622a6|Näita jagamisnuppe üksikute postituste all
+475d58|Näita linke eelmisele ja järgmisele postitusele
+ded40f|Jalus
+08bd36|Jaluse vidinaveerud
+2a8997|Vidinaveerge pole
+08c1b3|Näita jaluses sotsiaalmeedia linke
+7f9a2f|Näita nuppu „Tagasi üles“
+936ca8|Nupu „Tagasi üles“ asukoht
+5968e3|All paremal
+b67554|All vasakul
+705215|Autoriõiguse tekst
+c2b5d5|Kasutage kohatäidetena {year} ja {site_title}.
+07c279|Sotsiaalmeedia lingid
+f3c0f1|Täitke profiilid, mida kasutate. Lülitage need sisse jaotistes Päis ja Jalus.
+a3b8bc|Lehe tiitliriba
+3bb659|Näita päise all tiitliriba
+b8fb2c|Näita tiitliribal navigeerimisrada
+bf6bee|Teksti joondus
+945d5e|Vasakul
+4f1f60|Keskel
+92b09c|Paremal
+630ce5|Vahe üleval ja all (px)
+368d9a|Taustavärv
+5f111a|Tekstivärv
+69ee1a|Taustapilt
+a9ded1|Taust
+9aa482|Alternatiivne taust
+19dc8d|Tuhm tekst
+02acbf|Lingid ja nupud
+2b32ef|Lingid ja nupud kursori all
+e31350|Ääred
+846cfb|Joonista tekstis lingid alla
+607010|Päise taust
+c47d98|Päise tekst ja saidi pealkiri
+f16e55|Menüülingid
+88ff8e|Menüülingid kursori all
+62f8b3|Praeguse lehe menüülink
+c33d77|Alammenüü taust
+626ded|Nupu taust
+111082|Nupu tekst
+5a14be|Nupu taust kursori all
+00cf17|Tühja välja korral kasutatakse ülaltoodud värve.
+ce8ae9|E-post
+7c491b|Tagasi üles
+e221d5|Jaga:
+f463b4|SmokyTheme’i seaded
+7a1920|Vaikimisi
+c6574f|Peida pealkiri (ekraanilugejad loevad seda siiski)
+525a68|Läbipaistev päis sisu kohal
+135754|Vidinad, mida näidatakse teie sisu kõrval.
+3efa3f|Jaluse veerg %d
+6eb4fb|Kuvatakse jaluses. Veergude arv määratakse Kohandajas.
+6a660a|SmokyTheme
+5522b7|Autor:
+8cf04a|Avaleht
+1cdb52|Navigeerimisrada
+d68057|Üleskutse tegutseda
+0146b8|Lühike sõnum nupuga värvilisel taustal.
+1c9f5b|Valmis vestlema?
+02d448|Võtke meiega ühendust
+39b8b9|Kolm eelist
+5d4f30|Kolm veergu, igaühes pealkiri ja lühike tekst.
+93c556|Esimene eelis
+48b26a|Kirjeldage kasu ühe või kahe lühikese lausega.
+632bcf|Teine eelis
+6a403d|Kolmas eelis
+1339f7|Hero taustapildiga
+7d689d|Täislaiuses kaanepilt lehe ülaossa. Valige taustapilt ja lülitage sellel lehel sisse „Läbipaistev päis sisu kohal“.
+ab5317|Selge pealkiri, mis ütleb, mida te teete
+389bb0|Üks või kaks lauset, mis selgitavad, kellele see on mõeldud ja miks see oluline on.
+be11c7|Alusta
+e0a67c|Hero
+33fbf1|Suur pealkiri, lühike tekst ja kaks nuppu.
+d59048|Loe lähemalt
+cfac2b|Otsingutulemused päringule: %s
+219ff7|Külgriba
+dd1f77|Eelmine
+10ac3d|Järgmine
+9076cb|Midagi ei leitud
+8f409f|Teie otsingule ei vastanud miski. Proovige teisi märksõnu.
+52edbb|Siin pole veel midagi.
+193cfc|Leht
+9997e1|Jätka lugemist<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Jaluse menüü
+133484|Otsing
+b59d0d|Peamenüü
+b61541|Menüü

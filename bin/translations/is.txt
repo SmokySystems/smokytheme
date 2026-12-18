@@ -1,0 +1,155 @@
+d0fbda|Síðan fannst ekki
+57304a|Ekkert fannst á þessu vistfangi. Prófaðu frekar leit.
+17aed6|%s athugasemd ¦ %s athugasemdir
+496c55|Lokað er fyrir athugasemdir.
+b58273|Fara í efni
+682160|Mjúkt
+1d565b|Spjald
+6d1ca8|Með ramma
+787905|Mjúk horn
+b82bd6|Undirstrikaðir tenglar
+280022|Breidd lógós (px, 0 = sjálfvirkt)
+53b919|Sýna titil vefsins við hlið lógósins
+c22227|Sýna undirtitil undir titli vefsins
+603850|Leturgerð
+ab2c0c|Leturstærðir í dílum. Skildu eftir 0 til að halda stærð þemans.
+9dffbf|Texti
+ac67fc|Fyrirsögn %d
+89082e|Fyrirsögn %d í farsíma
+40e8d8|Leturþykkt valmyndar
+618ace|Sjálfgildi þemans
+960b44|Venjulegt
+87f8a6|Miðlungs
+ae4cf6|Hálffeitletrað
+114c30|Feitletrað
+ebd9be|Útlit
+266d22|Útlit vefsins
+899930|Breitt (haus og fótur í fullri breidd)
+a016fc|Með ramma (allur vefurinn í miðjuðum kassa)
+bf3201|Full breidd (engar hliðarspássíur)
+984cc2|Breidd íláts (px)
+bf8ab4|Breidd hliðarstikunnar (px)
+c2e6cf|Efni og hliðarstika til hægri
+2ae9d7|Hliðarstika til vinstri og efni
+5b89bf|Aðeins efni
+37af42|Blogg, skjalasöfn og leit
+c29dd5|Stakar færslur
+453ace|Síður
+bf50d5|Haus
+95d057|Útlit hauss
+b05ecf|Lógó til vinstri, valmynd til hægri
+f5fd86|Lógó í miðju, valmynd fyrir neðan
+81c33d|Lóðréttur haus til vinstri (breiðir skjáir)
+ef6936|Breidd lóðrétts hauss (px)
+0e0cf6|Hafa hausinn sýnilegan við skrun (fastur haus)
+1b98ea|Bil fyrir ofan efni hauss (px)
+85bccf|Bil fyrir neðan efni hauss (px)
+cc580f|Bil vinstra megin við efni hauss (px, 0 = sjálfvirkt)
+ee3bd7|Bil hægra megin við efni hauss (px, 0 = sjálfvirkt)
+6a4b49|Bil vinstra og hægra megin við hvern valmyndartengil (px, 0 = sjálfvirkt)
+30459d|Sýna leitartákn í hausnum
+cd8398|Sýna samfélagsmiðlatengla í hausnum
+e78674|Texti hnapps í haus (autt = enginn hnappur)
+b52965|Tengill hnapps í haus
+6a6868|Opna hnapp í haus í nýjum flipa
+25365d|Útlit sérsniðsins (hraðast)
+345238|Hluti blokkarsniðmáts (breytt með blokkum)
+724d29|Smíða hausinn með
+cf6dbc|Smíða fótinn með
+be8df1|Blogg
+98bfb2|Dálkar í færslulistum
+9d2923|1 dálkur
+fc3e36|2 dálkar
+7f6ed1|3 dálkar
+f7be75|Lengd útdráttar (orð)
+92d824|Sýna dagsetningu
+a352d8|Sýna höfund
+8e5679|Sýna flokka
+18e47b|Sýna höfundarkassa undir stökum færslum
+4622a6|Sýna deilingarhnappa undir stökum færslum
+475d58|Sýna tengla á fyrri og næstu færslu
+ded40f|Fótur
+08bd36|Græjudálkar í fæti
+2a8997|Engir græjudálkar
+08c1b3|Sýna samfélagsmiðlatengla í fætinum
+7f9a2f|Sýna hnapp til að fara efst
+936ca8|Staðsetning hnapps til að fara efst
+5968e3|Neðst til hægri
+b67554|Neðst til vinstri
+705215|Höfundarréttartexti
+c2b5d5|Notaðu {year} og {site_title} sem staðgengla.
+07c279|Samfélagsmiðlatenglar
+f3c0f1|Fylltu út þá prófíla sem þú notar. Kveiktu á þeim í hlutunum Haus og Fótur.
+a3b8bc|Titilstika síðu
+3bb659|Sýna titilstiku undir hausnum
+b8fb2c|Sýna brauðmylsnur í titilstikunni
+bf6bee|Textajöfnun
+945d5e|Vinstri
+4f1f60|Miðja
+92b09c|Hægri
+630ce5|Bil fyrir ofan og neðan (px)
+368d9a|Bakgrunnslitur
+5f111a|Textalitur
+69ee1a|Bakgrunnsmynd
+a9ded1|Bakgrunnur
+9aa482|Annar bakgrunnur
+19dc8d|Daufur texti
+02acbf|Tenglar og hnappar
+2b32ef|Tenglar og hnappar við yfirsvif
+e31350|Rammar
+846cfb|Undirstrika tengla í texta
+607010|Bakgrunnur hauss
+c47d98|Texti hauss og titill vefsins
+f16e55|Valmyndartenglar
+88ff8e|Valmyndartenglar við yfirsvif
+62f8b3|Valmyndartengill núverandi síðu
+c33d77|Bakgrunnur undirvalmyndar
+626ded|Bakgrunnur hnapps
+111082|Texti hnapps
+5a14be|Bakgrunnur hnapps við yfirsvif
+00cf17|Autt notar litina hér að ofan.
+ce8ae9|Netfang
+7c491b|Efst
+e221d5|Deila:
+f463b4|Stillingar SmokyTheme
+7a1920|Sjálfgefið
+c6574f|Fela titilinn (skjálesarar lesa hann samt)
+525a68|Gegnsær haus yfir efninu
+135754|Græjur sem birtast við hlið efnisins þíns.
+3efa3f|Fótardálkur %d
+6eb4fb|Birtist í fætinum. Fjöldi dálka er stilltur í Sérsniðinu.
+6a660a|SmokyTheme
+5522b7|Eftir
+8cf04a|Forsíða
+1cdb52|Brauðmylsnur
+d68057|Ákall til aðgerða
+0146b8|Stutt skilaboð með hnappi á lituðum bakgrunni.
+1c9f5b|Tilbúin að spjalla?
+02d448|Hafðu samband
+39b8b9|Þrír kostir
+5d4f30|Þrír dálkar, hver með fyrirsögn og stuttum texta.
+93c556|Fyrsti kostur
+48b26a|Lýstu ávinningnum í einni eða tveimur stuttum setningum.
+632bcf|Annar kostur
+6a403d|Þriðji kostur
+1339f7|Hetjusvæði með bakgrunnsmynd
+7d689d|Forsíðumynd í fullri breidd efst á síðu. Veldu bakgrunnsmynd og kveiktu á „Gegnsær haus yfir efninu“ fyrir þessa síðu.
+ab5317|Skýr fyrirsögn sem segir hvað þú gerir
+389bb0|Ein eða tvær setningar sem útskýra fyrir hvern þetta er og hvers vegna það skiptir máli.
+be11c7|Byrja
+e0a67c|Hetjusvæði
+33fbf1|Stór fyrirsögn, stuttur texti og tveir hnappar.
+d59048|Lesa meira
+cfac2b|Leitarniðurstöður fyrir: %s
+219ff7|Hliðarstika
+dd1f77|Fyrri
+10ac3d|Næsta
+9076cb|Ekkert fannst
+8f409f|Ekkert passaði við leitina. Prófaðu önnur leitarorð.
+52edbb|Hér er ekkert ennþá.
+193cfc|Síða
+9997e1|Halda áfram að lesa<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Fótarvalmynd
+133484|Leita
+b59d0d|Aðalvalmynd
+b61541|Valmynd

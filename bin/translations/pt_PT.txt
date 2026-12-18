@@ -1,0 +1,155 @@
+d0fbda|Página não encontrada
+57304a|Não foi encontrado nada neste endereço. Experimente fazer uma pesquisa.
+17aed6|%s comentário ¦ %s comentários
+496c55|Os comentários estão fechados.
+b58273|Saltar para o conteúdo
+682160|Suave
+1d565b|Cartão
+6d1ca8|Com moldura
+787905|Cantos suaves
+b82bd6|Ligações sublinhadas
+280022|Largura do logótipo (px, 0 = automática)
+53b919|Mostrar o título do site junto ao logótipo
+c22227|Mostrar o slogan por baixo do título do site
+603850|Tipografia
+ab2c0c|Tamanhos de letra em píxeis. Deixe 0 para manter o tamanho do tema.
+9dffbf|Texto
+ac67fc|Título %d
+89082e|Título %d em telemóvel
+40e8d8|Espessura do menu
+618ace|Predefinição do tema
+960b44|Normal
+87f8a6|Médio
+ae4cf6|Seminegrito
+114c30|Negrito
+ebd9be|Disposição
+266d22|Disposição do site
+899930|Largo (cabeçalho e rodapé em largura total)
+a016fc|Com moldura (todo o site numa caixa centrada)
+bf3201|Largura total (sem margens laterais)
+984cc2|Largura do contentor (px)
+bf8ab4|Largura da barra lateral (px)
+c2e6cf|Conteúdo e barra lateral à direita
+2ae9d7|Barra lateral à esquerda e conteúdo
+5b89bf|Apenas conteúdo
+37af42|Blogue, arquivos e pesquisa
+c29dd5|Artigos individuais
+453ace|Páginas
+bf50d5|Cabeçalho
+95d057|Disposição do cabeçalho
+b05ecf|Logótipo à esquerda, menu à direita
+f5fd86|Logótipo centrado, menu por baixo
+81c33d|Cabeçalho vertical à esquerda (ecrãs largos)
+ef6936|Largura do cabeçalho vertical (px)
+0e0cf6|Manter o cabeçalho visível ao deslocar a página (cabeçalho fixo)
+1b98ea|Espaço acima do conteúdo do cabeçalho (px)
+85bccf|Espaço abaixo do conteúdo do cabeçalho (px)
+cc580f|Espaço à esquerda do conteúdo do cabeçalho (px, 0 = automático)
+ee3bd7|Espaço à direita do conteúdo do cabeçalho (px, 0 = automático)
+6a4b49|Espaço à esquerda e à direita de cada ligação do menu (px, 0 = automático)
+30459d|Mostrar um ícone de pesquisa no cabeçalho
+cd8398|Mostrar as ligações sociais no cabeçalho
+e78674|Texto do botão do cabeçalho (vazio = sem botão)
+b52965|Ligação do botão do cabeçalho
+6a6868|Abrir o botão do cabeçalho num novo separador
+25365d|Disposição do Personalizador (a mais rápida)
+345238|Parte de modelo de blocos (editar com blocos)
+724d29|Criar o cabeçalho com
+cf6dbc|Criar o rodapé com
+be8df1|Blogue
+98bfb2|Colunas nas listas de artigos
+9d2923|1 coluna
+fc3e36|2 colunas
+7f6ed1|3 colunas
+f7be75|Tamanho do excerto (palavras)
+92d824|Mostrar a data
+a352d8|Mostrar o autor
+8e5679|Mostrar as categorias
+18e47b|Mostrar uma caixa do autor por baixo dos artigos individuais
+4622a6|Mostrar botões de partilha por baixo dos artigos individuais
+475d58|Mostrar ligações para o artigo anterior e seguinte
+ded40f|Rodapé
+08bd36|Colunas de widgets do rodapé
+2a8997|Sem colunas de widgets
+08c1b3|Mostrar as ligações sociais no rodapé
+7f9a2f|Mostrar um botão para voltar ao topo
+936ca8|Posição do botão para voltar ao topo
+5968e3|Em baixo à direita
+b67554|Em baixo à esquerda
+705215|Texto de direitos de autor
+c2b5d5|Utilize {year} e {site_title} como marcadores.
+07c279|Ligações sociais
+f3c0f1|Preencha os perfis que utiliza. Ative-os nas secções Cabeçalho e Rodapé.
+a3b8bc|Barra de título da página
+3bb659|Mostrar uma barra de título por baixo do cabeçalho
+b8fb2c|Mostrar breadcrumbs na barra de título
+bf6bee|Alinhamento do texto
+945d5e|Esquerda
+4f1f60|Centro
+92b09c|Direita
+630ce5|Espaço acima e abaixo (px)
+368d9a|Cor de fundo
+5f111a|Cor do texto
+69ee1a|Imagem de fundo
+a9ded1|Fundo
+9aa482|Fundo alternativo
+19dc8d|Texto suave
+02acbf|Ligações e botões
+2b32ef|Ligações e botões ao passar o rato
+e31350|Contornos
+846cfb|Sublinhar ligações no texto
+607010|Fundo do cabeçalho
+c47d98|Texto do cabeçalho e título do site
+f16e55|Ligações do menu
+88ff8e|Ligações do menu ao passar o rato
+62f8b3|Ligação do menu da página atual
+c33d77|Fundo do submenu
+626ded|Fundo do botão
+111082|Texto do botão
+5a14be|Fundo do botão ao passar o rato
+00cf17|Se estiver vazio, usa as cores acima.
+ce8ae9|E-mail
+7c491b|Voltar ao topo
+e221d5|Partilhar:
+f463b4|Definições do SmokyTheme
+7a1920|Predefinição
+c6574f|Ocultar o título (os leitores de ecrã continuam a lê-lo)
+525a68|Cabeçalho transparente sobre o conteúdo
+135754|Widgets apresentados junto ao seu conteúdo.
+3efa3f|Coluna do rodapé %d
+6eb4fb|Apresentado no rodapé. O número de colunas é definido no Personalizador.
+6a660a|SmokyTheme
+5522b7|Por
+8cf04a|Início
+1cdb52|Breadcrumb
+d68057|Apelo à ação
+0146b8|Uma mensagem curta com um botão sobre um fundo colorido.
+1c9f5b|Vamos conversar?
+02d448|Contacte-nos
+39b8b9|Três vantagens
+5d4f30|Três colunas, cada uma com um título e um texto curto.
+93c556|Primeira vantagem
+48b26a|Descreva o benefício numa ou duas frases curtas.
+632bcf|Segunda vantagem
+6a403d|Terceira vantagem
+1339f7|Hero com imagem de fundo
+7d689d|Uma capa em largura total para o topo de uma página. Escolha uma imagem de fundo e ative «Cabeçalho transparente sobre o conteúdo» nesta página.
+ab5317|Um título claro que diga o que faz
+389bb0|Uma ou duas frases que expliquem a quem se destina e porque é importante.
+be11c7|Começar
+e0a67c|Hero
+33fbf1|Um título grande, um texto curto e dois botões.
+d59048|Saber mais
+cfac2b|Resultados da pesquisa para: %s
+219ff7|Barra lateral
+dd1f77|Anterior
+10ac3d|Seguinte
+9076cb|Nada encontrado
+8f409f|Nada corresponde à sua pesquisa. Experimente outras palavras-chave.
+52edbb|Ainda não há nada aqui.
+193cfc|Página
+9997e1|Continuar a ler<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu do rodapé
+133484|Pesquisar
+b59d0d|Menu principal
+b61541|Menu

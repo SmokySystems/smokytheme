@@ -1,0 +1,155 @@
+d0fbda|Pagina niet gevonden
+57304a|Op dit adres is niets gevonden. Probeer in plaats daarvan te zoeken.
+17aed6|%s reactie ¦ %s reacties
+496c55|Reacties zijn gesloten.
+b58273|Ga naar de inhoud
+682160|Zacht
+1d565b|Kaart
+6d1ca8|Omkaderd
+787905|Zachte hoeken
+b82bd6|Onderstreepte links
+280022|Breedte van het logo (px, 0 = automatisch)
+53b919|Toon de sitetitel naast het logo
+c22227|Toon de slogan onder de sitetitel
+603850|Typografie
+ab2c0c|Lettergroottes in pixels. Laat 0 staan om de grootte van het thema te behouden.
+9dffbf|Tekst
+ac67fc|Kop %d
+89082e|Kop %d op mobiel
+40e8d8|Dikte van het menu
+618ace|Standaard van het thema
+960b44|Normaal
+87f8a6|Gemiddeld
+ae4cf6|Halfvet
+114c30|Vet
+ebd9be|Opmaak
+266d22|Opmaak van de site
+899930|Breed (kop en voet over de volle breedte)
+a016fc|Omkaderd (de hele site in een gecentreerd kader)
+bf3201|Volledige breedte (zonder zijmarges)
+984cc2|Breedte van de container (px)
+bf8ab4|Breedte van de zijbalk (px)
+c2e6cf|Inhoud en zijbalk rechts
+2ae9d7|Zijbalk links en inhoud
+5b89bf|Alleen inhoud
+37af42|Blog, archieven en zoeken
+c29dd5|Losse berichten
+453ace|Pagina’s
+bf50d5|Koptekst
+95d057|Opmaak van de koptekst
+b05ecf|Logo links, menu rechts
+f5fd86|Logo gecentreerd, menu eronder
+81c33d|Verticale koptekst links (brede schermen)
+ef6936|Breedte van de verticale koptekst (px)
+0e0cf6|Koptekst zichtbaar houden tijdens het scrollen (vaste koptekst)
+1b98ea|Ruimte boven de inhoud van de koptekst (px)
+85bccf|Ruimte onder de inhoud van de koptekst (px)
+cc580f|Ruimte links van de inhoud van de koptekst (px, 0 = automatisch)
+ee3bd7|Ruimte rechts van de inhoud van de koptekst (px, 0 = automatisch)
+6a4b49|Ruimte links en rechts van elke menulink (px, 0 = automatisch)
+30459d|Toon een zoekicoon in de koptekst
+cd8398|Toon de sociale links in de koptekst
+e78674|Tekst van de knop in de koptekst (leeg = geen knop)
+b52965|Link van de knop in de koptekst
+6a6868|Open de knop in de koptekst in een nieuw tabblad
+25365d|Opmaak van de Customizer (snelst)
+345238|Blokjabloononderdeel (bewerk met blokken)
+724d29|Bouw de koptekst met
+cf6dbc|Bouw de voettekst met
+be8df1|Blog
+98bfb2|Kolommen in berichtlijsten
+9d2923|1 kolom
+fc3e36|2 kolommen
+7f6ed1|3 kolommen
+f7be75|Lengte van het fragment (woorden)
+92d824|Toon de datum
+a352d8|Toon de auteur
+8e5679|Toon de categorieën
+18e47b|Toon een auteursvak onder losse berichten
+4622a6|Toon deelknoppen onder losse berichten
+475d58|Toon links naar het vorige en volgende bericht
+ded40f|Voettekst
+08bd36|Widgetkolommen in de voettekst
+2a8997|Geen widgetkolommen
+08c1b3|Toon de sociale links in de voettekst
+7f9a2f|Toon een knop om naar boven te gaan
+936ca8|Positie van de knop om naar boven te gaan
+5968e3|Rechtsonder
+b67554|Linksonder
+705215|Copyrighttekst
+c2b5d5|Gebruik {year} en {site_title} als plaatsaanduidingen.
+07c279|Sociale links
+f3c0f1|Vul de profielen in die je gebruikt. Zet ze aan in de onderdelen Koptekst en Voettekst.
+a3b8bc|Titelbalk van de pagina
+3bb659|Toon een titelbalk onder de koptekst
+b8fb2c|Toon broodkruimels in de titelbalk
+bf6bee|Tekstuitlijning
+945d5e|Links
+4f1f60|Gecentreerd
+92b09c|Rechts
+630ce5|Ruimte boven en onder (px)
+368d9a|Achtergrondkleur
+5f111a|Tekstkleur
+69ee1a|Achtergrondafbeelding
+a9ded1|Achtergrond
+9aa482|Alternatieve achtergrond
+19dc8d|Gedempte tekst
+02acbf|Links en knoppen
+2b32ef|Links en knoppen bij aanwijzen
+e31350|Randen
+846cfb|Onderstreep links in tekst
+607010|Achtergrond van de koptekst
+c47d98|Tekst van de koptekst en sitetitel
+f16e55|Menulinks
+88ff8e|Menulinks bij aanwijzen
+62f8b3|Menulink van de huidige pagina
+c33d77|Achtergrond van het submenu
+626ded|Achtergrond van de knop
+111082|Tekst van de knop
+5a14be|Achtergrond van de knop bij aanwijzen
+00cf17|Leeg gebruikt de kleuren hierboven.
+ce8ae9|E-mail
+7c491b|Terug naar boven
+e221d5|Delen:
+f463b4|SmokyTheme-instellingen
+7a1920|Standaard
+c6574f|Verberg de titel (schermlezers lezen hem nog steeds voor)
+525a68|Transparante koptekst boven de inhoud
+135754|Widgets die naast je inhoud worden getoond.
+3efa3f|Voettekstkolom %d
+6eb4fb|Wordt getoond in de voettekst. Het aantal kolommen stel je in via de Customizer.
+6a660a|SmokyTheme
+5522b7|Door
+8cf04a|Home
+1cdb52|Broodkruimelpad
+d68057|Oproep tot actie
+0146b8|Een kort bericht met een knop op een gekleurde achtergrond.
+1c9f5b|Zin om te praten?
+02d448|Neem contact op
+39b8b9|Drie voordelen
+5d4f30|Drie kolommen met elk een kop en een korte tekst.
+93c556|Eerste voordeel
+48b26a|Beschrijf het voordeel in een of twee korte zinnen.
+632bcf|Tweede voordeel
+6a403d|Derde voordeel
+1339f7|Hero met achtergrondafbeelding
+7d689d|Een omslag over de volle breedte bovenaan een pagina. Kies een achtergrondafbeelding en zet “Transparante koptekst boven de inhoud” aan voor deze pagina.
+ab5317|Een duidelijke kop die zegt wat je doet
+389bb0|Een of twee zinnen die uitleggen voor wie het is en waarom het ertoe doet.
+be11c7|Aan de slag
+e0a67c|Hero
+33fbf1|Een grote kop, een korte tekst en twee knoppen.
+d59048|Meer informatie
+cfac2b|Zoekresultaten voor: %s
+219ff7|Zijbalk
+dd1f77|Vorige
+10ac3d|Volgende
+9076cb|Niets gevonden
+8f409f|Er is niets gevonden voor je zoekopdracht. Probeer andere zoekwoorden.
+52edbb|Hier is nog niets.
+193cfc|Pagina
+9997e1|Verder lezen<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Voettekstmenu
+133484|Zoeken
+b59d0d|Hoofdmenu
+b61541|Menu

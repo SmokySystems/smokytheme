@@ -1,0 +1,155 @@
+d0fbda|Az oldal nem található
+57304a|Ezen a címen nem található semmi. Próbálkozzon inkább kereséssel.
+17aed6|%s hozzászólás ¦ %s hozzászólás
+496c55|A hozzászólások le vannak zárva.
+b58273|Ugrás a tartalomhoz
+682160|Lágy
+1d565b|Kártya
+6d1ca8|Keretes
+787905|Lágy sarkok
+b82bd6|Aláhúzott hivatkozások
+280022|Logó szélessége (px, 0 = automatikus)
+53b919|A webhely címének megjelenítése a logó mellett
+c22227|Az alcím megjelenítése a webhely címe alatt
+603850|Tipográfia
+ab2c0c|Betűméretek képpontban. Hagyja 0-n, ha a téma méretét szeretné megtartani.
+9dffbf|Szöveg
+ac67fc|%d. címsor
+89082e|%d. címsor mobilon
+40e8d8|Menü betűvastagsága
+618ace|A téma alapértelmezése
+960b44|Normál
+87f8a6|Közepes
+ae4cf6|Félkövér
+114c30|Kövér
+ebd9be|Elrendezés
+266d22|A webhely elrendezése
+899930|Széles (teljes szélességű fejléc és lábléc)
+a016fc|Keretes (az egész webhely középre igazított dobozban)
+bf3201|Teljes szélesség (oldalsó margók nélkül)
+984cc2|Tároló szélessége (px)
+bf8ab4|Oldalsáv szélessége (px)
+c2e6cf|Tartalom és jobb oldali oldalsáv
+2ae9d7|Bal oldali oldalsáv és tartalom
+5b89bf|Csak tartalom
+37af42|Blog, archívumok és keresés
+c29dd5|Önálló bejegyzések
+453ace|Oldalak
+bf50d5|Fejléc
+95d057|Fejléc elrendezése
+b05ecf|Logó balra, menü jobbra
+f5fd86|Logó középen, menü alatta
+81c33d|Függőleges fejléc balra (széles képernyőkön)
+ef6936|Függőleges fejléc szélessége (px)
+0e0cf6|A fejléc látható marad görgetéskor (rögzített fejléc)
+1b98ea|Térköz a fejléc tartalma felett (px)
+85bccf|Térköz a fejléc tartalma alatt (px)
+cc580f|Térköz a fejléc tartalmától balra (px, 0 = automatikus)
+ee3bd7|Térköz a fejléc tartalmától jobbra (px, 0 = automatikus)
+6a4b49|Térköz minden menüpont bal és jobb oldalán (px, 0 = automatikus)
+30459d|Keresés ikon megjelenítése a fejlécben
+cd8398|Közösségi hivatkozások megjelenítése a fejlécben
+e78674|A fejléc gombjának szövege (üres = nincs gomb)
+b52965|A fejléc gombjának hivatkozása
+6a6868|A fejléc gombjának megnyitása új lapon
+25365d|Testreszabó elrendezés (leggyorsabb)
+345238|Blokksablon-rész (szerkesztés blokkokkal)
+724d29|A fejléc létrehozása ezzel:
+cf6dbc|A lábléc létrehozása ezzel:
+be8df1|Blog
+98bfb2|Oszlopok a bejegyzéslistákban
+9d2923|1 oszlop
+fc3e36|2 oszlop
+7f6ed1|3 oszlop
+f7be75|Kivonat hossza (szó)
+92d824|Dátum megjelenítése
+a352d8|Szerző megjelenítése
+8e5679|Kategóriák megjelenítése
+18e47b|Szerzői doboz megjelenítése az önálló bejegyzések alatt
+4622a6|Megosztó gombok megjelenítése az önálló bejegyzések alatt
+475d58|Hivatkozások az előző és a következő bejegyzésre
+ded40f|Lábléc
+08bd36|Widgetoszlopok a láblécben
+2a8997|Nincsenek widgetoszlopok
+08c1b3|Közösségi hivatkozások megjelenítése a láblécben
+7f9a2f|Vissza a tetejére gomb megjelenítése
+936ca8|A Vissza a tetejére gomb helye
+5968e3|Jobbra lent
+b67554|Balra lent
+705215|Szerzői jogi szöveg
+c2b5d5|Helyőrzőként használja a {year} és a {site_title} kifejezést.
+07c279|Közösségi hivatkozások
+f3c0f1|Töltse ki a használt profilokat. Kapcsolja be őket a Fejléc és a Lábléc szakaszban.
+a3b8bc|Oldalcímsáv
+3bb659|Címsáv megjelenítése a fejléc alatt
+b8fb2c|Morzsanavigáció megjelenítése a címsávban
+bf6bee|Szöveg igazítása
+945d5e|Balra
+4f1f60|Középre
+92b09c|Jobbra
+630ce5|Térköz fent és lent (px)
+368d9a|Háttérszín
+5f111a|Szövegszín
+69ee1a|Háttérkép
+a9ded1|Háttér
+9aa482|Alternatív háttér
+19dc8d|Halvány szöveg
+02acbf|Hivatkozások és gombok
+2b32ef|Hivatkozások és gombok rámutatáskor
+e31350|Szegélyek
+846cfb|Hivatkozások aláhúzása a szövegben
+607010|Fejléc háttere
+c47d98|Fejléc szövege és webhelycím
+f16e55|Menühivatkozások
+88ff8e|Menühivatkozások rámutatáskor
+62f8b3|Az aktuális oldal menühivatkozása
+c33d77|Almenü háttere
+626ded|Gomb háttere
+111082|Gomb szövege
+5a14be|Gomb háttere rámutatáskor
+00cf17|Üresen hagyva a fenti színeket használja.
+ce8ae9|E-mail
+7c491b|Vissza a tetejére
+e221d5|Megosztás:
+f463b4|SmokyTheme beállítások
+7a1920|Alapértelmezett
+c6574f|Cím elrejtése (a képernyőolvasók továbbra is felolvassák)
+525a68|Átlátszó fejléc a tartalom felett
+135754|A tartalom mellett megjelenő widgetek.
+3efa3f|%d. láblécoszlop
+6eb4fb|A láblécben jelenik meg. Az oszlopok számát a Testreszabóban állíthatja be.
+6a660a|SmokyTheme
+5522b7|Szerző:
+8cf04a|Kezdőlap
+1cdb52|Morzsanavigáció
+d68057|Cselekvésre felhívás
+0146b8|Rövid üzenet gombbal, színes háttéren.
+1c9f5b|Készen áll a beszélgetésre?
+02d448|Lépjen kapcsolatba velünk
+39b8b9|Három előny
+5d4f30|Három oszlop, mindegyikben címsor és rövid szöveg.
+93c556|Első előny
+48b26a|Írja le a hasznot egy-két rövid mondatban.
+632bcf|Második előny
+6a403d|Harmadik előny
+1339f7|Hero háttérképpel
+7d689d|Teljes szélességű borító az oldal tetejére. Válasszon háttérképet, és kapcsolja be ennél az oldalnál az „Átlátszó fejléc a tartalom felett” beállítást.
+ab5317|Világos címsor, amely megmondja, mivel foglalkozik
+389bb0|Egy-két mondat, amely elmagyarázza, kinek szól, és miért fontos.
+be11c7|Kezdés
+e0a67c|Hero
+33fbf1|Nagy címsor, rövid szöveg és két gomb.
+d59048|Tudjon meg többet
+cfac2b|Keresési találatok: %s
+219ff7|Oldalsáv
+dd1f77|Előző
+10ac3d|Következő
+9076cb|Nincs találat
+8f409f|A keresésre nincs találat. Próbáljon más kulcsszavakat.
+52edbb|Itt még nincs semmi.
+193cfc|Oldal
+9997e1|Olvasson tovább<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Lábléc menü
+133484|Keresés
+b59d0d|Főmenü
+b61541|Menü

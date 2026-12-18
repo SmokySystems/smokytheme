@@ -1,0 +1,155 @@
+d0fbda|Seite nicht gefunden
+57304a|An dieser Adresse wurde nichts gefunden. Versuchen Sie es stattdessen mit einer Suche.
+17aed6|%s Kommentar ¦ %s Kommentare
+496c55|Kommentare sind geschlossen.
+b58273|Zum Inhalt springen
+682160|Weich
+1d565b|Karte
+6d1ca8|Umrahmt
+787905|Abgerundete Ecken
+b82bd6|Unterstrichene Links
+280022|Logobreite (px, 0 = automatisch)
+53b919|Websitetitel neben dem Logo anzeigen
+c22227|Untertitel unter dem Websitetitel anzeigen
+603850|Typografie
+ab2c0c|Schriftgrößen in Pixel. Bei 0 bleibt die Größe des Themes erhalten.
+9dffbf|Text
+ac67fc|Überschrift %d
+89082e|Überschrift %d auf Mobilgeräten
+40e8d8|Schriftstärke des Menüs
+618ace|Theme-Standard
+960b44|Normal
+87f8a6|Mittel
+ae4cf6|Halbfett
+114c30|Fett
+ebd9be|Layout
+266d22|Website-Layout
+899930|Breit (Header und Footer in voller Breite)
+a016fc|Umrahmt (die ganze Website in einem zentrierten Kasten)
+bf3201|Volle Breite (ohne seitliche Ränder)
+984cc2|Containerbreite (px)
+bf8ab4|Breite der Seitenleiste (px)
+c2e6cf|Inhalt und rechte Seitenleiste
+2ae9d7|Linke Seitenleiste und Inhalt
+5b89bf|Nur Inhalt
+37af42|Blog, Archive und Suche
+c29dd5|Einzelne Beiträge
+453ace|Seiten
+bf50d5|Header
+95d057|Header-Layout
+b05ecf|Logo links, Menü rechts
+f5fd86|Logo zentriert, Menü darunter
+81c33d|Vertikaler Header links (auf breiten Bildschirmen)
+ef6936|Breite des vertikalen Headers (px)
+0e0cf6|Header beim Scrollen sichtbar halten (Sticky-Header)
+1b98ea|Abstand über dem Header-Inhalt (px)
+85bccf|Abstand unter dem Header-Inhalt (px)
+cc580f|Abstand links vom Header-Inhalt (px, 0 = automatisch)
+ee3bd7|Abstand rechts vom Header-Inhalt (px, 0 = automatisch)
+6a4b49|Abstand links und rechts von jedem Menülink (px, 0 = automatisch)
+30459d|Suchsymbol im Header anzeigen
+cd8398|Social-Media-Links im Header anzeigen
+e78674|Text der Header-Schaltfläche (leer = keine Schaltfläche)
+b52965|Link der Header-Schaltfläche
+6a6868|Header-Schaltfläche in einem neuen Tab öffnen
+25365d|Customizer-Layout (am schnellsten)
+345238|Block-Template-Teil (mit Blöcken bearbeiten)
+724d29|Header erstellen mit
+cf6dbc|Footer erstellen mit
+be8df1|Blog
+98bfb2|Spalten in Beitragslisten
+9d2923|1 Spalte
+fc3e36|2 Spalten
+7f6ed1|3 Spalten
+f7be75|Länge des Auszugs (Wörter)
+92d824|Datum anzeigen
+a352d8|Autor anzeigen
+8e5679|Kategorien anzeigen
+18e47b|Autorenbox unter einzelnen Beiträgen anzeigen
+4622a6|Teilen-Schaltflächen unter einzelnen Beiträgen anzeigen
+475d58|Links zum vorherigen und nächsten Beitrag anzeigen
+ded40f|Footer
+08bd36|Widget-Spalten im Footer
+2a8997|Keine Widget-Spalten
+08c1b3|Social-Media-Links im Footer anzeigen
+7f9a2f|Schaltfläche „Nach oben“ anzeigen
+936ca8|Position der Schaltfläche „Nach oben“
+5968e3|Unten rechts
+b67554|Unten links
+705215|Copyright-Text
+c2b5d5|Verwenden Sie {year} und {site_title} als Platzhalter.
+07c279|Social-Media-Links
+f3c0f1|Tragen Sie die Profile ein, die Sie nutzen. Aktivieren Sie sie in den Bereichen Header und Footer.
+a3b8bc|Titelleiste der Seite
+3bb659|Eine Titelleiste unter dem Header anzeigen
+b8fb2c|Breadcrumbs in der Titelleiste anzeigen
+bf6bee|Textausrichtung
+945d5e|Links
+4f1f60|Zentriert
+92b09c|Rechts
+630ce5|Abstand oben und unten (px)
+368d9a|Hintergrundfarbe
+5f111a|Textfarbe
+69ee1a|Hintergrundbild
+a9ded1|Hintergrund
+9aa482|Alternativer Hintergrund
+19dc8d|Gedämpfter Text
+02acbf|Links und Schaltflächen
+2b32ef|Links und Schaltflächen beim Darüberfahren
+e31350|Rahmen
+846cfb|Links im Text unterstreichen
+607010|Header-Hintergrund
+c47d98|Header-Text und Websitetitel
+f16e55|Menülinks
+88ff8e|Menülinks beim Darüberfahren
+62f8b3|Menülink der aktuellen Seite
+c33d77|Hintergrund des Untermenüs
+626ded|Hintergrund der Schaltfläche
+111082|Text der Schaltfläche
+5a14be|Hintergrund der Schaltfläche beim Darüberfahren
+00cf17|Wenn leer, werden die obigen Farben verwendet.
+ce8ae9|E-Mail
+7c491b|Nach oben
+e221d5|Teilen:
+f463b4|SmokyTheme-Einstellungen
+7a1920|Standard
+c6574f|Titel ausblenden (Screenreader lesen ihn weiterhin vor)
+525a68|Transparenter Header über dem Inhalt
+135754|Widgets, die neben Ihrem Inhalt angezeigt werden.
+3efa3f|Footer-Spalte %d
+6eb4fb|Wird im Footer angezeigt. Die Anzahl der Spalten wird im Customizer festgelegt.
+6a660a|SmokyTheme
+5522b7|Von
+8cf04a|Startseite
+1cdb52|Brotkrümelnavigation
+d68057|Handlungsaufforderung
+0146b8|Eine kurze Nachricht mit einer Schaltfläche auf farbigem Hintergrund.
+1c9f5b|Bereit für ein Gespräch?
+02d448|Kontakt aufnehmen
+39b8b9|Drei Vorteile
+5d4f30|Drei Spalten mit je einer Überschrift und einem kurzen Text.
+93c556|Erster Vorteil
+48b26a|Beschreiben Sie den Nutzen in ein bis zwei kurzen Sätzen.
+632bcf|Zweiter Vorteil
+6a403d|Dritter Vorteil
+1339f7|Hero mit Hintergrundbild
+7d689d|Ein Titelbild in voller Breite für den Anfang einer Seite. Wählen Sie ein Hintergrundbild und aktivieren Sie für diese Seite „Transparenter Header über dem Inhalt“.
+ab5317|Eine klare Überschrift, die sagt, was Sie tun
+389bb0|Ein bis zwei Sätze, die erklären, für wen es gedacht ist und warum es wichtig ist.
+be11c7|Jetzt starten
+e0a67c|Hero
+33fbf1|Eine große Überschrift, ein kurzer Text und zwei Schaltflächen.
+d59048|Mehr erfahren
+cfac2b|Suchergebnisse für: %s
+219ff7|Seitenleiste
+dd1f77|Zurück
+10ac3d|Weiter
+9076cb|Nichts gefunden
+8f409f|Ihre Suche ergab keine Treffer. Versuchen Sie es mit anderen Suchbegriffen.
+52edbb|Hier gibt es noch nichts.
+193cfc|Seite
+9997e1|Weiterlesen<span class="screen-reader-text"> &#8222;%s&#8220;</span>
+ecf283|Footer-Menü
+133484|Suche
+b59d0d|Hauptmenü
+b61541|Menü

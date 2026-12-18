@@ -1,0 +1,155 @@
+d0fbda|Halaman tidak ditemukan
+57304a|Tidak ada yang ditemukan di alamat ini. Coba lakukan pencarian.
+17aed6|%s komentar
+496c55|Komentar ditutup.
+b58273|Langsung ke konten
+682160|Lembut
+1d565b|Kartu
+6d1ca8|Berbingkai
+787905|Sudut lembut
+b82bd6|Tautan bergaris bawah
+280022|Lebar logo (px, 0 = otomatis)
+53b919|Tampilkan judul situs di samping logo
+c22227|Tampilkan tagline di bawah judul situs
+603850|Tipografi
+ab2c0c|Ukuran font dalam piksel. Biarkan 0 untuk memakai ukuran tema.
+9dffbf|Teks
+ac67fc|Judul %d
+89082e|Judul %d di ponsel
+40e8d8|Ketebalan font menu
+618ace|Bawaan tema
+960b44|Normal
+87f8a6|Sedang
+ae4cf6|Semi tebal
+114c30|Tebal
+ebd9be|Tata letak
+266d22|Tata letak situs
+899930|Lebar (header dan footer selebar layar)
+a016fc|Berbingkai (seluruh situs dalam kotak di tengah)
+bf3201|Lebar penuh (tanpa margin samping)
+984cc2|Lebar kontainer (px)
+bf8ab4|Lebar sidebar (px)
+c2e6cf|Konten dan sidebar kanan
+2ae9d7|Sidebar kiri dan konten
+5b89bf|Hanya konten
+37af42|Blog, arsip, dan pencarian
+c29dd5|Tulisan tunggal
+453ace|Halaman
+bf50d5|Header
+95d057|Tata letak header
+b05ecf|Logo di kiri, menu di kanan
+f5fd86|Logo di tengah, menu di bawah
+81c33d|Header vertikal di kiri (layar lebar)
+ef6936|Lebar header vertikal (px)
+0e0cf6|Pertahankan header tetap terlihat saat menggulir (header lengket)
+1b98ea|Jarak di atas konten header (px)
+85bccf|Jarak di bawah konten header (px)
+cc580f|Jarak di kiri konten header (px, 0 = otomatis)
+ee3bd7|Jarak di kanan konten header (px, 0 = otomatis)
+6a4b49|Jarak di kiri dan kanan setiap tautan menu (px, 0 = otomatis)
+30459d|Tampilkan ikon pencarian di header
+cd8398|Tampilkan tautan sosial di header
+e78674|Teks tombol header (kosong = tanpa tombol)
+b52965|Tautan tombol header
+6a6868|Buka tombol header di tab baru
+25365d|Tata letak Penyesuai (tercepat)
+345238|Bagian templat blok (edit dengan blok)
+724d29|Buat header dengan
+cf6dbc|Buat footer dengan
+be8df1|Blog
+98bfb2|Kolom pada daftar tulisan
+9d2923|1 kolom
+fc3e36|2 kolom
+7f6ed1|3 kolom
+f7be75|Panjang kutipan (kata)
+92d824|Tampilkan tanggal
+a352d8|Tampilkan penulis
+8e5679|Tampilkan kategori
+18e47b|Tampilkan kotak penulis di bawah tulisan tunggal
+4622a6|Tampilkan tombol bagikan di bawah tulisan tunggal
+475d58|Tampilkan tautan tulisan sebelumnya dan berikutnya
+ded40f|Footer
+08bd36|Kolom widget footer
+2a8997|Tanpa kolom widget
+08c1b3|Tampilkan tautan sosial di footer
+7f9a2f|Tampilkan tombol kembali ke atas
+936ca8|Posisi tombol kembali ke atas
+5968e3|Kanan bawah
+b67554|Kiri bawah
+705215|Teks hak cipta
+c2b5d5|Gunakan {year} dan {site_title} sebagai placeholder.
+07c279|Tautan sosial
+f3c0f1|Isi profil yang Anda gunakan. Aktifkan di bagian Header dan Footer.
+a3b8bc|Bilah judul halaman
+3bb659|Tampilkan bilah judul di bawah header
+b8fb2c|Tampilkan breadcrumb di bilah judul
+bf6bee|Perataan teks
+945d5e|Kiri
+4f1f60|Tengah
+92b09c|Kanan
+630ce5|Jarak di atas dan di bawah (px)
+368d9a|Warna latar
+5f111a|Warna teks
+69ee1a|Gambar latar
+a9ded1|Latar
+9aa482|Latar alternatif
+19dc8d|Teks redup
+02acbf|Tautan dan tombol
+2b32ef|Tautan dan tombol saat kursor di atasnya
+e31350|Garis tepi
+846cfb|Garis bawahi tautan di dalam teks
+607010|Latar header
+c47d98|Teks header dan judul situs
+f16e55|Tautan menu
+88ff8e|Tautan menu saat kursor di atasnya
+62f8b3|Tautan menu halaman saat ini
+c33d77|Latar submenu
+626ded|Latar tombol
+111082|Teks tombol
+5a14be|Latar tombol saat kursor di atasnya
+00cf17|Jika kosong, warna di atas akan dipakai.
+ce8ae9|Email
+7c491b|Kembali ke atas
+e221d5|Bagikan:
+f463b4|Pengaturan SmokyTheme
+7a1920|Bawaan
+c6574f|Sembunyikan judul (pembaca layar tetap membacanya)
+525a68|Header transparan di atas konten
+135754|Widget yang ditampilkan di samping konten Anda.
+3efa3f|Kolom footer %d
+6eb4fb|Ditampilkan di footer. Jumlah kolom diatur di Penyesuai.
+6a660a|SmokyTheme
+5522b7|Oleh
+8cf04a|Beranda
+1cdb52|Breadcrumb
+d68057|Ajakan bertindak
+0146b8|Pesan singkat dengan tombol di atas latar berwarna.
+1c9f5b|Siap mengobrol?
+02d448|Hubungi kami
+39b8b9|Tiga keunggulan
+5d4f30|Tiga kolom, masing-masing dengan judul dan teks singkat.
+93c556|Keunggulan pertama
+48b26a|Jelaskan manfaatnya dalam satu atau dua kalimat pendek.
+632bcf|Keunggulan kedua
+6a403d|Keunggulan ketiga
+1339f7|Hero dengan gambar latar
+7d689d|Sampul selebar layar untuk bagian atas halaman. Pilih gambar latar dan aktifkan “Header transparan di atas konten” untuk halaman ini.
+ab5317|Judul jelas yang menyatakan apa yang Anda kerjakan
+389bb0|Satu atau dua kalimat yang menjelaskan untuk siapa ini dan mengapa penting.
+be11c7|Mulai
+e0a67c|Hero
+33fbf1|Judul besar, teks singkat, dan dua tombol.
+d59048|Pelajari lebih lanjut
+cfac2b|Hasil pencarian untuk: %s
+219ff7|Sidebar
+dd1f77|Sebelumnya
+10ac3d|Berikutnya
+9076cb|Tidak ditemukan
+8f409f|Tidak ada yang cocok dengan pencarian Anda. Coba kata kunci lain.
+52edbb|Belum ada apa pun di sini.
+193cfc|Halaman
+9997e1|Lanjutkan membaca<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu footer
+133484|Cari
+b59d0d|Menu utama
+b61541|Menu

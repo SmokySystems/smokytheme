@@ -1,0 +1,155 @@
+d0fbda|Stranica nije pronađena
+57304a|Na ovoj adresi nije pronađeno ništa. Pokušajte s pretraživanjem.
+17aed6|%s komentar ¦ %s komentara ¦ %s komentara
+496c55|Komentari su zatvoreni.
+b58273|Preskoči na sadržaj
+682160|Mekano
+1d565b|Kartica
+6d1ca8|S okvirom
+787905|Zaobljeni kutovi
+b82bd6|Podcrtane poveznice
+280022|Širina logotipa (px, 0 = automatski)
+53b919|Prikaži naslov web-mjesta pokraj logotipa
+c22227|Prikaži podnaslov ispod naslova web-mjesta
+603850|Tipografija
+ab2c0c|Veličine fonta u pikselima. Ostavite 0 za veličinu iz teme.
+9dffbf|Tekst
+ac67fc|Naslov %d
+89082e|Naslov %d na mobilnom uređaju
+40e8d8|Debljina fonta izbornika
+618ace|Zadano u temi
+960b44|Normalno
+87f8a6|Srednje
+ae4cf6|Poludebelo
+114c30|Podebljano
+ebd9be|Raspored
+266d22|Raspored web-mjesta
+899930|Široko (zaglavlje i podnožje preko cijele širine)
+a016fc|S okvirom (cijelo web-mjesto u centriranom okviru)
+bf3201|Puna širina (bez bočnih margina)
+984cc2|Širina spremnika (px)
+bf8ab4|Širina bočne trake (px)
+c2e6cf|Sadržaj i desna bočna traka
+2ae9d7|Lijeva bočna traka i sadržaj
+5b89bf|Samo sadržaj
+37af42|Blog, arhive i pretraživanje
+c29dd5|Pojedinačni članci
+453ace|Stranice
+bf50d5|Zaglavlje
+95d057|Raspored zaglavlja
+b05ecf|Logotip lijevo, izbornik desno
+f5fd86|Logotip u sredini, izbornik ispod
+81c33d|Okomito zaglavlje lijevo (široki zasloni)
+ef6936|Širina okomitog zaglavlja (px)
+0e0cf6|Zadrži zaglavlje vidljivim pri pomicanju (zalijepljeno zaglavlje)
+1b98ea|Razmak iznad sadržaja zaglavlja (px)
+85bccf|Razmak ispod sadržaja zaglavlja (px)
+cc580f|Razmak lijevo od sadržaja zaglavlja (px, 0 = automatski)
+ee3bd7|Razmak desno od sadržaja zaglavlja (px, 0 = automatski)
+6a4b49|Razmak lijevo i desno od svake poveznice izbornika (px, 0 = automatski)
+30459d|Prikaži ikonu pretraživanja u zaglavlju
+cd8398|Prikaži poveznice na društvene mreže u zaglavlju
+e78674|Tekst gumba u zaglavlju (prazno = bez gumba)
+b52965|Poveznica gumba u zaglavlju
+6a6868|Otvori gumb u zaglavlju u novoj kartici
+25365d|Raspored iz Prilagodbe (najbrže)
+345238|Dio predloška blokova (uređuje se blokovima)
+724d29|Izradi zaglavlje pomoću
+cf6dbc|Izradi podnožje pomoću
+be8df1|Blog
+98bfb2|Stupci u popisima članaka
+9d2923|1 stupac
+fc3e36|2 stupca
+7f6ed1|3 stupca
+f7be75|Duljina sažetka (riječi)
+92d824|Prikaži datum
+a352d8|Prikaži autora
+8e5679|Prikaži kategorije
+18e47b|Prikaži okvir o autoru ispod pojedinačnih članaka
+4622a6|Prikaži gumbe za dijeljenje ispod pojedinačnih članaka
+475d58|Prikaži poveznice na prethodni i sljedeći članak
+ded40f|Podnožje
+08bd36|Stupci widgeta u podnožju
+2a8997|Bez stupaca widgeta
+08c1b3|Prikaži poveznice na društvene mreže u podnožju
+7f9a2f|Prikaži gumb za povratak na vrh
+936ca8|Položaj gumba za povratak na vrh
+5968e3|Dolje desno
+b67554|Dolje lijevo
+705215|Tekst autorskih prava
+c2b5d5|Kao rezervirana mjesta upotrijebite {year} i {site_title}.
+07c279|Poveznice na društvene mreže
+f3c0f1|Unesite profile koje koristite. Uključite ih u odjeljcima Zaglavlje i Podnožje.
+a3b8bc|Naslovna traka stranice
+3bb659|Prikaži naslovnu traku ispod zaglavlja
+b8fb2c|Prikaži putanju navigacije u naslovnoj traci
+bf6bee|Poravnanje teksta
+945d5e|Lijevo
+4f1f60|Sredina
+92b09c|Desno
+630ce5|Razmak iznad i ispod (px)
+368d9a|Boja pozadine
+5f111a|Boja teksta
+69ee1a|Slika pozadine
+a9ded1|Pozadina
+9aa482|Alternativna pozadina
+19dc8d|Prigušeni tekst
+02acbf|Poveznice i gumbi
+2b32ef|Poveznice i gumbi pri prelasku mišem
+e31350|Obrubi
+846cfb|Podcrtaj poveznice u tekstu
+607010|Pozadina zaglavlja
+c47d98|Tekst zaglavlja i naslov web-mjesta
+f16e55|Poveznice izbornika
+88ff8e|Poveznice izbornika pri prelasku mišem
+62f8b3|Poveznica izbornika trenutačne stranice
+c33d77|Pozadina podizbornika
+626ded|Pozadina gumba
+111082|Tekst gumba
+5a14be|Pozadina gumba pri prelasku mišem
+00cf17|Ako je prazno, koriste se gornje boje.
+ce8ae9|E-pošta
+7c491b|Na vrh
+e221d5|Podijeli:
+f463b4|Postavke teme SmokyTheme
+7a1920|Zadano
+c6574f|Sakrij naslov (čitači zaslona ga i dalje čitaju)
+525a68|Prozirno zaglavlje preko sadržaja
+135754|Widgeti koji se prikazuju pokraj vašeg sadržaja.
+3efa3f|Stupac podnožja %d
+6eb4fb|Prikazuje se u podnožju. Broj stupaca postavlja se u Prilagodbi.
+6a660a|SmokyTheme
+5522b7|Autor:
+8cf04a|Početna
+1cdb52|Putanja navigacije
+d68057|Poziv na akciju
+0146b8|Kratka poruka s gumbom na obojenoj pozadini.
+1c9f5b|Spremni za razgovor?
+02d448|Kontaktirajte nas
+39b8b9|Tri prednosti
+5d4f30|Tri stupca, svaki s naslovom i kratkim tekstom.
+93c556|Prva prednost
+48b26a|Opišite korist u jednoj ili dvije kratke rečenice.
+632bcf|Druga prednost
+6a403d|Treća prednost
+1339f7|Hero sa slikom pozadine
+7d689d|Naslovnica preko cijele širine za vrh stranice. Odaberite sliku pozadine i za ovu stranicu uključite „Prozirno zaglavlje preko sadržaja”.
+ab5317|Jasan naslov koji kaže što radite
+389bb0|Jedna ili dvije rečenice koje objašnjavaju za koga je i zašto je važno.
+be11c7|Započnite
+e0a67c|Hero
+33fbf1|Veliki naslov, kratki tekst i dva gumba.
+d59048|Saznajte više
+cfac2b|Rezultati pretraživanja za: %s
+219ff7|Bočna traka
+dd1f77|Prethodno
+10ac3d|Sljedeće
+9076cb|Ništa nije pronađeno
+8f409f|Ništa ne odgovara vašem pretraživanju. Pokušajte s drugim ključnim riječima.
+52edbb|Ovdje još nema ničega.
+193cfc|Stranica
+9997e1|Nastavi čitati<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Izbornik podnožja
+133484|Traži
+b59d0d|Glavni izbornik
+b61541|Izbornik

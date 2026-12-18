@@ -1,0 +1,155 @@
+d0fbda|Không tìm thấy trang
+57304a|Không tìm thấy gì tại địa chỉ này. Hãy thử tìm kiếm.
+17aed6|%s bình luận
+496c55|Bình luận đã bị đóng.
+b58273|Chuyển đến nội dung
+682160|Mềm mại
+1d565b|Thẻ
+6d1ca8|Có khung
+787905|Góc bo mềm
+b82bd6|Liên kết có gạch chân
+280022|Chiều rộng logo (px, 0 = tự động)
+53b919|Hiển thị tiêu đề trang bên cạnh logo
+c22227|Hiển thị khẩu hiệu dưới tiêu đề trang
+603850|Kiểu chữ
+ab2c0c|Cỡ chữ tính bằng pixel. Để 0 để giữ cỡ của giao diện.
+9dffbf|Văn bản
+ac67fc|Tiêu đề %d
+89082e|Tiêu đề %d trên di động
+40e8d8|Độ đậm chữ của menu
+618ace|Mặc định của giao diện
+960b44|Thường
+87f8a6|Vừa
+ae4cf6|Bán đậm
+114c30|Đậm
+ebd9be|Bố cục
+266d22|Bố cục trang
+899930|Rộng (đầu trang và chân trang full-width)
+a016fc|Có khung (toàn bộ trang trong một hộp căn giữa)
+bf3201|Toàn chiều rộng (không có lề hai bên)
+984cc2|Chiều rộng vùng chứa (px)
+bf8ab4|Chiều rộng thanh bên (px)
+c2e6cf|Nội dung và thanh bên phải
+2ae9d7|Thanh bên trái và nội dung
+5b89bf|Chỉ nội dung
+37af42|Blog, lưu trữ và tìm kiếm
+c29dd5|Bài viết đơn
+453ace|Trang
+bf50d5|Đầu trang
+95d057|Bố cục đầu trang
+b05ecf|Logo bên trái, menu bên phải
+f5fd86|Logo ở giữa, menu bên dưới
+81c33d|Đầu trang dọc bên trái (màn hình rộng)
+ef6936|Chiều rộng đầu trang dọc (px)
+0e0cf6|Giữ đầu trang luôn hiển thị khi cuộn (đầu trang cố định)
+1b98ea|Khoảng cách phía trên nội dung đầu trang (px)
+85bccf|Khoảng cách phía dưới nội dung đầu trang (px)
+cc580f|Khoảng cách bên trái nội dung đầu trang (px, 0 = tự động)
+ee3bd7|Khoảng cách bên phải nội dung đầu trang (px, 0 = tự động)
+6a4b49|Khoảng cách bên trái và bên phải mỗi liên kết menu (px, 0 = tự động)
+30459d|Hiển thị biểu tượng tìm kiếm trên đầu trang
+cd8398|Hiển thị các liên kết mạng xã hội trên đầu trang
+e78674|Văn bản nút trên đầu trang (để trống = không có nút)
+b52965|Liên kết của nút trên đầu trang
+6a6868|Mở nút trên đầu trang trong tab mới
+25365d|Bố cục Trình tùy biến (nhanh nhất)
+345238|Phần mẫu khối (chỉnh sửa bằng khối)
+724d29|Tạo đầu trang bằng
+cf6dbc|Tạo chân trang bằng
+be8df1|Blog
+98bfb2|Số cột trong danh sách bài viết
+9d2923|1 cột
+fc3e36|2 cột
+7f6ed1|3 cột
+f7be75|Độ dài đoạn trích (từ)
+92d824|Hiển thị ngày
+a352d8|Hiển thị tác giả
+8e5679|Hiển thị chuyên mục
+18e47b|Hiển thị hộp tác giả bên dưới bài viết đơn
+4622a6|Hiển thị nút chia sẻ bên dưới bài viết đơn
+475d58|Hiển thị liên kết bài viết trước và sau
+ded40f|Chân trang
+08bd36|Cột tiện ích ở chân trang
+2a8997|Không có cột tiện ích
+08c1b3|Hiển thị các liên kết mạng xã hội ở chân trang
+7f9a2f|Hiển thị nút lên đầu trang
+936ca8|Vị trí nút lên đầu trang
+5968e3|Phía dưới bên phải
+b67554|Phía dưới bên trái
+705215|Văn bản bản quyền
+c2b5d5|Dùng {year} và {site_title} làm phần giữ chỗ.
+07c279|Liên kết mạng xã hội
+f3c0f1|Điền các hồ sơ bạn sử dụng. Bật chúng trong các mục Đầu trang và Chân trang.
+a3b8bc|Thanh tiêu đề trang
+3bb659|Hiển thị thanh tiêu đề bên dưới đầu trang
+b8fb2c|Hiển thị đường dẫn breadcrumb trong thanh tiêu đề
+bf6bee|Căn lề văn bản
+945d5e|Trái
+4f1f60|Giữa
+92b09c|Phải
+630ce5|Khoảng cách phía trên và phía dưới (px)
+368d9a|Màu nền
+5f111a|Màu chữ
+69ee1a|Ảnh nền
+a9ded1|Nền
+9aa482|Nền thay thế
+19dc8d|Chữ mờ
+02acbf|Liên kết và nút
+2b32ef|Liên kết và nút khi di chuột
+e31350|Đường viền
+846cfb|Gạch chân liên kết trong văn bản
+607010|Nền đầu trang
+c47d98|Chữ đầu trang và tiêu đề trang
+f16e55|Liên kết menu
+88ff8e|Liên kết menu khi di chuột
+62f8b3|Liên kết menu của trang hiện tại
+c33d77|Nền menu con
+626ded|Nền nút
+111082|Chữ nút
+5a14be|Nền nút khi di chuột
+00cf17|Để trống sẽ dùng các màu ở trên.
+ce8ae9|Email
+7c491b|Lên đầu trang
+e221d5|Chia sẻ:
+f463b4|Cài đặt SmokyTheme
+7a1920|Mặc định
+c6574f|Ẩn tiêu đề (trình đọc màn hình vẫn đọc)
+525a68|Đầu trang trong suốt phủ lên nội dung
+135754|Các tiện ích hiển thị bên cạnh nội dung của bạn.
+3efa3f|Cột chân trang %d
+6eb4fb|Hiển thị ở chân trang. Số cột được đặt trong Trình tùy biến.
+6a660a|SmokyTheme
+5522b7|Bởi
+8cf04a|Trang chủ
+1cdb52|Đường dẫn breadcrumb
+d68057|Lời kêu gọi hành động
+0146b8|Một thông điệp ngắn kèm nút trên nền màu.
+1c9f5b|Sẵn sàng trò chuyện?
+02d448|Liên hệ với chúng tôi
+39b8b9|Ba ưu điểm
+5d4f30|Ba cột, mỗi cột có tiêu đề và đoạn văn ngắn.
+93c556|Ưu điểm thứ nhất
+48b26a|Mô tả lợi ích trong một hoặc hai câu ngắn.
+632bcf|Ưu điểm thứ hai
+6a403d|Ưu điểm thứ ba
+1339f7|Hero với ảnh nền
+7d689d|Ảnh bìa toàn chiều rộng cho phần đầu trang. Chọn ảnh nền và bật “Đầu trang trong suốt phủ lên nội dung” cho trang này.
+ab5317|Một tiêu đề rõ ràng nói lên bạn làm gì
+389bb0|Một hoặc hai câu giải thích dành cho ai và vì sao quan trọng.
+be11c7|Bắt đầu
+e0a67c|Hero
+33fbf1|Một tiêu đề lớn, đoạn văn ngắn và hai nút.
+d59048|Tìm hiểu thêm
+cfac2b|Kết quả tìm kiếm cho: %s
+219ff7|Thanh bên
+dd1f77|Trước
+10ac3d|Tiếp
+9076cb|Không tìm thấy gì
+8f409f|Không có kết quả khớp với tìm kiếm của bạn. Hãy thử từ khóa khác.
+52edbb|Chưa có gì ở đây.
+193cfc|Trang
+9997e1|Đọc tiếp<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu chân trang
+133484|Tìm kiếm
+b59d0d|Menu chính
+b61541|Menu

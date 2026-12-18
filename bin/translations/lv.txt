@@ -1,0 +1,155 @@
+d0fbda|Lapa nav atrasta
+57304a|Šajā adresē nekas nav atrasts. Izmēģiniet meklēšanu.
+17aed6|%s komentārs ¦ %s komentāri ¦ %s komentāru
+496c55|Komentāri ir slēgti.
+b58273|Pāriet uz saturu
+682160|Maigs
+1d565b|Kartīte
+6d1ca8|Ar rāmi
+787905|Noapaļoti stūri
+b82bd6|Pasvītrotas saites
+280022|Logotipa platums (px, 0 = automātiski)
+53b919|Rādīt vietnes nosaukumu blakus logotipam
+c22227|Rādīt apakšvirsrakstu zem vietnes nosaukuma
+603850|Tipogrāfija
+ab2c0c|Fontu izmēri pikseļos. Atstājiet 0, lai saglabātu motīva izmēru.
+9dffbf|Teksts
+ac67fc|%d. virsraksts
+89082e|%d. virsraksts mobilajās ierīcēs
+40e8d8|Izvēlnes fonta biezums
+618ace|Motīva noklusējums
+960b44|Parasts
+87f8a6|Vidējs
+ae4cf6|Pustrekns
+114c30|Trekns
+ebd9be|Izkārtojums
+266d22|Vietnes izkārtojums
+899930|Plats (galvene un kājene pilnā platumā)
+a016fc|Ar rāmi (visa vietne centrētā rāmī)
+bf3201|Pilns platums (bez sānu malām)
+984cc2|Konteinera platums (px)
+bf8ab4|Sānjoslas platums (px)
+c2e6cf|Saturs un sānjosla labajā pusē
+2ae9d7|Sānjosla kreisajā pusē un saturs
+5b89bf|Tikai saturs
+37af42|Emuārs, arhīvi un meklēšana
+c29dd5|Atsevišķi ieraksti
+453ace|Lapas
+bf50d5|Galvene
+95d057|Galvenes izkārtojums
+b05ecf|Logotips pa kreisi, izvēlne pa labi
+f5fd86|Logotips centrā, izvēlne zem tā
+81c33d|Vertikāla galvene pa kreisi (platiem ekrāniem)
+ef6936|Vertikālās galvenes platums (px)
+0e0cf6|Saglabāt galveni redzamu ritināšanas laikā (piesprausta galvene)
+1b98ea|Atstarpe virs galvenes satura (px)
+85bccf|Atstarpe zem galvenes satura (px)
+cc580f|Atstarpe pa kreisi no galvenes satura (px, 0 = automātiski)
+ee3bd7|Atstarpe pa labi no galvenes satura (px, 0 = automātiski)
+6a4b49|Atstarpe pa kreisi un pa labi no katras izvēlnes saites (px, 0 = automātiski)
+30459d|Rādīt meklēšanas ikonu galvenē
+cd8398|Rādīt sociālo tīklu saites galvenē
+e78674|Galvenes pogas teksts (tukšs = bez pogas)
+b52965|Galvenes pogas saite
+6a6868|Atvērt galvenes pogu jaunā cilnē
+25365d|Pielāgotāja izkārtojums (ātrākais)
+345238|Bloku veidnes daļa (rediģē ar blokiem)
+724d29|Veidot galveni, izmantojot
+cf6dbc|Veidot kājeni, izmantojot
+be8df1|Emuārs
+98bfb2|Kolonnas ierakstu sarakstos
+9d2923|1 kolonna
+fc3e36|2 kolonnas
+7f6ed1|3 kolonnas
+f7be75|Izvilkuma garums (vārdi)
+92d824|Rādīt datumu
+a352d8|Rādīt autoru
+8e5679|Rādīt kategorijas
+18e47b|Rādīt autora lodziņu zem atsevišķiem ierakstiem
+4622a6|Rādīt kopīgošanas pogas zem atsevišķiem ierakstiem
+475d58|Rādīt saites uz iepriekšējo un nākamo ierakstu
+ded40f|Kājene
+08bd36|Logrīku kolonnas kājenē
+2a8997|Bez logrīku kolonnām
+08c1b3|Rādīt sociālo tīklu saites kājenē
+7f9a2f|Rādīt pogu “Uz augšu”
+936ca8|Pogas “Uz augšu” novietojums
+5968e3|Apakšā pa labi
+b67554|Apakšā pa kreisi
+705215|Autortiesību teksts
+c2b5d5|Kā vietturus izmantojiet {year} un {site_title}.
+07c279|Sociālo tīklu saites
+f3c0f1|Aizpildiet profilus, kurus izmantojat. Ieslēdziet tos sadaļās Galvene un Kājene.
+a3b8bc|Lapas nosaukuma josla
+3bb659|Rādīt nosaukuma joslu zem galvenes
+b8fb2c|Rādīt navigācijas ceļu nosaukuma joslā
+bf6bee|Teksta līdzinājums
+945d5e|Pa kreisi
+4f1f60|Centrā
+92b09c|Pa labi
+630ce5|Atstarpe virs un zem (px)
+368d9a|Fona krāsa
+5f111a|Teksta krāsa
+69ee1a|Fona attēls
+a9ded1|Fons
+9aa482|Alternatīvs fons
+19dc8d|Pelēcināts teksts
+02acbf|Saites un pogas
+2b32ef|Saites un pogas, virzot peli virsū
+e31350|Apmales
+846cfb|Pasvītrot saites tekstā
+607010|Galvenes fons
+c47d98|Galvenes teksts un vietnes nosaukums
+f16e55|Izvēlnes saites
+88ff8e|Izvēlnes saites, virzot peli virsū
+62f8b3|Pašreizējās lapas izvēlnes saite
+c33d77|Apakšizvēlnes fons
+626ded|Pogas fons
+111082|Pogas teksts
+5a14be|Pogas fons, virzot peli virsū
+00cf17|Ja tukšs, tiek izmantotas iepriekš norādītās krāsas.
+ce8ae9|E-pasts
+7c491b|Uz augšu
+e221d5|Kopīgot:
+f463b4|SmokyTheme iestatījumi
+7a1920|Noklusējums
+c6574f|Paslēpt virsrakstu (ekrāna lasītāji to joprojām nolasa)
+525a68|Caurspīdīga galvene virs satura
+135754|Logrīki, kas tiek rādīti blakus jūsu saturam.
+3efa3f|Kājenes kolonna %d
+6eb4fb|Tiek rādīts kājenē. Kolonnu skaitu iestata Pielāgotājā.
+6a660a|SmokyTheme
+5522b7|Autors:
+8cf04a|Sākums
+1cdb52|Navigācijas ceļš
+d68057|Aicinājums uz darbību
+0146b8|Īss ziņojums ar pogu krāsainā fonā.
+1c9f5b|Gatavi aprunāties?
+02d448|Sazinieties ar mums
+39b8b9|Trīs priekšrocības
+5d4f30|Trīs kolonnas, katrā virsraksts un īss teksts.
+93c556|Pirmā priekšrocība
+48b26a|Aprakstiet ieguvumu vienā vai divos īsos teikumos.
+632bcf|Otrā priekšrocība
+6a403d|Trešā priekšrocība
+1339f7|Hero ar fona attēlu
+7d689d|Pilna platuma vāks lapas augšdaļai. Izvēlieties fona attēlu un šai lapai ieslēdziet “Caurspīdīga galvene virs satura”.
+ab5317|Skaidrs virsraksts, kas pasaka, ko jūs darāt
+389bb0|Viens vai divi teikumi, kas izskaidro, kam tas paredzēts un kāpēc tas ir svarīgi.
+be11c7|Sākt
+e0a67c|Hero
+33fbf1|Liels virsraksts, īss teksts un divas pogas.
+d59048|Uzzināt vairāk
+cfac2b|Meklēšanas rezultāti: %s
+219ff7|Sānjosla
+dd1f77|Iepriekšējais
+10ac3d|Nākamais
+9076cb|Nekas nav atrasts
+8f409f|Nekas neatbilda jūsu meklējumam. Izmēģiniet citus atslēgvārdus.
+52edbb|Šeit vēl nekā nav.
+193cfc|Lapa
+9997e1|Turpināt lasīt<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Kājenes izvēlne
+133484|Meklēt
+b59d0d|Galvenā izvēlne
+b61541|Izvēlne

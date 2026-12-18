@@ -1,0 +1,155 @@
+d0fbda|Strani ni mogoče najti
+57304a|Na tem naslovu ni bilo najdeno nič. Poskusite z iskanjem.
+17aed6|%s komentar ¦ %s komentarja ¦ %s komentarji ¦ %s komentarjev
+496c55|Komentarji so zaprti.
+b58273|Preskoči na vsebino
+682160|Mehko
+1d565b|Kartica
+6d1ca8|Z okvirjem
+787905|Zaobljeni koti
+b82bd6|Podčrtane povezave
+280022|Širina logotipa (px, 0 = samodejno)
+53b919|Prikaži naslov spletnega mesta ob logotipu
+c22227|Prikaži podnaslov pod naslovom spletnega mesta
+603850|Tipografija
+ab2c0c|Velikosti pisave v pikslih. Pustite 0 za velikost iz teme.
+9dffbf|Besedilo
+ac67fc|Naslov %d
+89082e|Naslov %d na mobilnih napravah
+40e8d8|Debelina pisave menija
+618ace|Privzeto iz teme
+960b44|Običajno
+87f8a6|Srednje
+ae4cf6|Polkrepko
+114c30|Krepko
+ebd9be|Postavitev
+266d22|Postavitev spletnega mesta
+899930|Široka (glava in noga čez celotno širino)
+a016fc|Z okvirjem (celotno spletno mesto v osrediščenem okvirju)
+bf3201|Polna širina (brez stranskih robov)
+984cc2|Širina vsebnika (px)
+bf8ab4|Širina stranske vrstice (px)
+c2e6cf|Vsebina in desna stranska vrstica
+2ae9d7|Leva stranska vrstica in vsebina
+5b89bf|Samo vsebina
+37af42|Blog, arhivi in iskanje
+c29dd5|Posamezne objave
+453ace|Strani
+bf50d5|Glava
+95d057|Postavitev glave
+b05ecf|Logotip levo, meni desno
+f5fd86|Logotip na sredini, meni pod njim
+81c33d|Navpična glava levo (široki zasloni)
+ef6936|Širina navpične glave (px)
+0e0cf6|Ohrani glavo vidno med pomikanjem (prilepljena glava)
+1b98ea|Razmik nad vsebino glave (px)
+85bccf|Razmik pod vsebino glave (px)
+cc580f|Razmik levo od vsebine glave (px, 0 = samodejno)
+ee3bd7|Razmik desno od vsebine glave (px, 0 = samodejno)
+6a4b49|Razmik levo in desno od vsake povezave menija (px, 0 = samodejno)
+30459d|Prikaži ikono iskanja v glavi
+cd8398|Prikaži povezave do družabnih omrežij v glavi
+e78674|Besedilo gumba v glavi (prazno = brez gumba)
+b52965|Povezava gumba v glavi
+6a6868|Odpri gumb v glavi v novem zavihku
+25365d|Postavitev v Prilagajalniku (najhitrejša)
+345238|Del predloge blokov (urejanje z bloki)
+724d29|Ustvari glavo z
+cf6dbc|Ustvari nogo z
+be8df1|Blog
+98bfb2|Stolpci na seznamih objav
+9d2923|1 stolpec
+fc3e36|2 stolpca
+7f6ed1|3 stolpci
+f7be75|Dolžina izvlečka (besede)
+92d824|Prikaži datum
+a352d8|Prikaži avtorja
+8e5679|Prikaži kategorije
+18e47b|Prikaži polje o avtorju pod posameznimi objavami
+4622a6|Prikaži gumbe za deljenje pod posameznimi objavami
+475d58|Prikaži povezave do prejšnje in naslednje objave
+ded40f|Noga
+08bd36|Stolpci gradnikov v nogi
+2a8997|Brez stolpcev gradnikov
+08c1b3|Prikaži povezave do družabnih omrežij v nogi
+7f9a2f|Prikaži gumb za vrnitev na vrh
+936ca8|Položaj gumba za vrnitev na vrh
+5968e3|Spodaj desno
+b67554|Spodaj levo
+705215|Besedilo o avtorskih pravicah
+c2b5d5|Kot nadomestna mesta uporabite {year} in {site_title}.
+07c279|Povezave do družabnih omrežij
+f3c0f1|Vnesite profile, ki jih uporabljate. Vklopite jih v razdelkih Glava in Noga.
+a3b8bc|Naslovna vrstica strani
+3bb659|Prikaži naslovno vrstico pod glavo
+b8fb2c|Prikaži drobtinice v naslovni vrstici
+bf6bee|Poravnava besedila
+945d5e|Levo
+4f1f60|Na sredino
+92b09c|Desno
+630ce5|Razmik zgoraj in spodaj (px)
+368d9a|Barva ozadja
+5f111a|Barva besedila
+69ee1a|Slika ozadja
+a9ded1|Ozadje
+9aa482|Nadomestno ozadje
+19dc8d|Zatemnjeno besedilo
+02acbf|Povezave in gumbi
+2b32ef|Povezave in gumbi ob premiku miške
+e31350|Obrobe
+846cfb|Podčrtaj povezave v besedilu
+607010|Ozadje glave
+c47d98|Besedilo glave in naslov spletnega mesta
+f16e55|Povezave menija
+88ff8e|Povezave menija ob premiku miške
+62f8b3|Povezava menija trenutne strani
+c33d77|Ozadje podmenija
+626ded|Ozadje gumba
+111082|Besedilo gumba
+5a14be|Ozadje gumba ob premiku miške
+00cf17|Če je prazno, se uporabijo zgornje barve.
+ce8ae9|E-pošta
+7c491b|Na vrh
+e221d5|Deli:
+f463b4|Nastavitve teme SmokyTheme
+7a1920|Privzeto
+c6574f|Skrij naslov (bralniki zaslona ga še vedno preberejo)
+525a68|Prosojna glava čez vsebino
+135754|Gradniki, prikazani ob vaši vsebini.
+3efa3f|Stolpec noge %d
+6eb4fb|Prikazano v nogi. Število stolpcev se nastavi v Prilagajalniku.
+6a660a|SmokyTheme
+5522b7|Avtor:
+8cf04a|Domov
+1cdb52|Drobtinice
+d68057|Poziv k dejanju
+0146b8|Kratko sporočilo z gumbom na barvnem ozadju.
+1c9f5b|Pripravljeni na pogovor?
+02d448|Kontaktirajte nas
+39b8b9|Tri prednosti
+5d4f30|Trije stolpci, vsak z naslovom in kratkim besedilom.
+93c556|Prva prednost
+48b26a|Opišite korist z eno ali dvema kratkima povedma.
+632bcf|Druga prednost
+6a403d|Tretja prednost
+1339f7|Hero s sliko v ozadju
+7d689d|Naslovnica čez celotno širino za vrh strani. Izberite sliko ozadja in za to stran vklopite »Prosojna glava čez vsebino«.
+ab5317|Jasen naslov, ki pove, kaj počnete
+389bb0|Ena ali dve povedi, ki pojasnita, komu je namenjeno in zakaj je pomembno.
+be11c7|Začnite
+e0a67c|Hero
+33fbf1|Velik naslov, kratko besedilo in dva gumba.
+d59048|Več o tem
+cfac2b|Rezultati iskanja za: %s
+219ff7|Stranska vrstica
+dd1f77|Prejšnje
+10ac3d|Naslednje
+9076cb|Nič ni bilo najdeno
+8f409f|Nič ne ustreza vašemu iskanju. Poskusite z drugimi ključnimi besedami.
+52edbb|Tu še ni ničesar.
+193cfc|Stran
+9997e1|Nadaljuj z branjem<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Meni noge
+133484|Iskanje
+b59d0d|Glavni meni
+b61541|Meni

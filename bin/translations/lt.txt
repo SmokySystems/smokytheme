@@ -1,0 +1,155 @@
+d0fbda|Puslapis nerastas
+57304a|Šiuo adresu nieko nerasta. Pabandykite paiešką.
+17aed6|%s komentaras ¦ %s komentarai ¦ %s komentarų
+496c55|Komentarai uždaryti.
+b58273|Eiti prie turinio
+682160|Švelnus
+1d565b|Kortelė
+6d1ca8|Su rėmeliu
+787905|Suapvalinti kampai
+b82bd6|Pabrauktos nuorodos
+280022|Logotipo plotis (px, 0 = automatiškai)
+53b919|Rodyti svetainės pavadinimą šalia logotipo
+c22227|Rodyti paantraštę po svetainės pavadinimu
+603850|Tipografija
+ab2c0c|Šrifto dydžiai pikseliais. Palikite 0, jei norite išlaikyti temos dydį.
+9dffbf|Tekstas
+ac67fc|%d antraštė
+89082e|%d antraštė mobiliuosiuose
+40e8d8|Meniu šrifto storis
+618ace|Numatytoji temos reikšmė
+960b44|Įprastas
+87f8a6|Vidutinis
+ae4cf6|Pusjuodis
+114c30|Juodas
+ebd9be|Išdėstymas
+266d22|Svetainės išdėstymas
+899930|Platus (antraštė ir poraštė per visą plotį)
+a016fc|Su rėmeliu (visa svetainė centruotame lauke)
+bf3201|Visas plotis (be šoninių paraščių)
+984cc2|Konteinerio plotis (px)
+bf8ab4|Šoninės juostos plotis (px)
+c2e6cf|Turinys ir dešinioji šoninė juosta
+2ae9d7|Kairioji šoninė juosta ir turinys
+5b89bf|Tik turinys
+37af42|Tinklaraštis, archyvai ir paieška
+c29dd5|Pavieniai įrašai
+453ace|Puslapiai
+bf50d5|Antraštė
+95d057|Antraštės išdėstymas
+b05ecf|Logotipas kairėje, meniu dešinėje
+f5fd86|Logotipas centre, meniu žemiau
+81c33d|Vertikali antraštė kairėje (plačiuose ekranuose)
+ef6936|Vertikalios antraštės plotis (px)
+0e0cf6|Palikti antraštę matomą slenkant (prilipusi antraštė)
+1b98ea|Tarpas virš antraštės turinio (px)
+85bccf|Tarpas po antraštės turiniu (px)
+cc580f|Tarpas kairėje nuo antraštės turinio (px, 0 = automatiškai)
+ee3bd7|Tarpas dešinėje nuo antraštės turinio (px, 0 = automatiškai)
+6a4b49|Tarpas kairėje ir dešinėje nuo kiekvienos meniu nuorodos (px, 0 = automatiškai)
+30459d|Rodyti paieškos piktogramą antraštėje
+cd8398|Rodyti socialinių tinklų nuorodas antraštėje
+e78674|Antraštės mygtuko tekstas (tuščia = be mygtuko)
+b52965|Antraštės mygtuko nuoroda
+6a6868|Atidaryti antraštės mygtuką naujame skirtuke
+25365d|Tinkintuvo išdėstymas (greičiausias)
+345238|Blokų šablono dalis (redaguojama blokais)
+724d29|Sukurti antraštę naudojant
+cf6dbc|Sukurti poraštę naudojant
+be8df1|Tinklaraštis
+98bfb2|Stulpeliai įrašų sąrašuose
+9d2923|1 stulpelis
+fc3e36|2 stulpeliai
+7f6ed1|3 stulpeliai
+f7be75|Ištraukos ilgis (žodžiai)
+92d824|Rodyti datą
+a352d8|Rodyti autorių
+8e5679|Rodyti kategorijas
+18e47b|Rodyti autoriaus langelį po pavieniais įrašais
+4622a6|Rodyti bendrinimo mygtukus po pavieniais įrašais
+475d58|Rodyti nuorodas į ankstesnį ir kitą įrašą
+ded40f|Poraštė
+08bd36|Įskiepių stulpeliai poraštėje
+2a8997|Be įskiepių stulpelių
+08c1b3|Rodyti socialinių tinklų nuorodas poraštėje
+7f9a2f|Rodyti mygtuką „Į viršų“
+936ca8|Mygtuko „Į viršų“ vieta
+5968e3|Apačioje dešinėje
+b67554|Apačioje kairėje
+705215|Autorių teisių tekstas
+c2b5d5|Kaip vietos žymeklius naudokite {year} ir {site_title}.
+07c279|Socialinių tinklų nuorodos
+f3c0f1|Užpildykite naudojamus profilius. Įjunkite juos skyriuose Antraštė ir Poraštė.
+a3b8bc|Puslapio pavadinimo juosta
+3bb659|Rodyti pavadinimo juostą po antraštė
+b8fb2c|Rodyti naršymo kelią pavadinimo juostoje
+bf6bee|Teksto lygiavimas
+945d5e|Kairėje
+4f1f60|Centre
+92b09c|Dešinėje
+630ce5|Tarpas viršuje ir apačioje (px)
+368d9a|Fono spalva
+5f111a|Teksto spalva
+69ee1a|Fono paveikslėlis
+a9ded1|Fonas
+9aa482|Alternatyvus fonas
+19dc8d|Pritemdytas tekstas
+02acbf|Nuorodos ir mygtukai
+2b32ef|Nuorodos ir mygtukai užvedus pelę
+e31350|Kraštinės
+846cfb|Pabraukti nuorodas tekste
+607010|Antraštės fonas
+c47d98|Antraštės tekstas ir svetainės pavadinimas
+f16e55|Meniu nuorodos
+88ff8e|Meniu nuorodos užvedus pelę
+62f8b3|Dabartinio puslapio meniu nuoroda
+c33d77|Submeniu fonas
+626ded|Mygtuko fonas
+111082|Mygtuko tekstas
+5a14be|Mygtuko fonas užvedus pelę
+00cf17|Jei tuščia, naudojamos pirmiau nurodytos spalvos.
+ce8ae9|El. paštas
+7c491b|Į viršų
+e221d5|Dalytis:
+f463b4|SmokyTheme nustatymai
+7a1920|Numatytasis
+c6574f|Slėpti pavadinimą (ekrano skaitytuvai jį vis tiek skaito)
+525a68|Permatoma antraštė virš turinio
+135754|Įskiepiai, rodomi šalia jūsų turinio.
+3efa3f|Poraštės stulpelis %d
+6eb4fb|Rodoma poraštėje. Stulpelių skaičius nustatomas Tinkintuve.
+6a660a|SmokyTheme
+5522b7|Autorius:
+8cf04a|Pradžia
+1cdb52|Naršymo kelias
+d68057|Raginimas veikti
+0146b8|Trumpas pranešimas su mygtuku spalvotame fone.
+1c9f5b|Pasiruošę pasikalbėti?
+02d448|Susisiekite su mumis
+39b8b9|Trys privalumai
+5d4f30|Trys stulpeliai, kiekvienas su antrašte ir trumpu tekstu.
+93c556|Pirmas privalumas
+48b26a|Aprašykite naudą vienu ar dviem trumpais sakiniais.
+632bcf|Antras privalumas
+6a403d|Trečias privalumas
+1339f7|„Hero“ su fono paveikslėliu
+7d689d|Viso pločio viršelis puslapio viršuje. Pasirinkite fono paveikslėlį ir šiame puslapyje įjunkite „Permatoma antraštė virš turinio“.
+ab5317|Aiški antraštė, kuri sako, ką darote
+389bb0|Vienas ar du sakiniai, paaiškinantys, kam tai skirta ir kodėl tai svarbu.
+be11c7|Pradėti
+e0a67c|„Hero“
+33fbf1|Didelė antraštė, trumpas tekstas ir du mygtukai.
+d59048|Sužinoti daugiau
+cfac2b|Paieškos rezultatai: %s
+219ff7|Šoninė juosta
+dd1f77|Ankstesnis
+10ac3d|Kitas
+9076cb|Nieko nerasta
+8f409f|Nieko neatitiko jūsų paieškos. Pabandykite kitus raktažodžius.
+52edbb|Čia dar nieko nėra.
+193cfc|Puslapis
+9997e1|Skaityti toliau<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Poraštės meniu
+133484|Paieška
+b59d0d|Pagrindinis meniu
+b61541|Meniu

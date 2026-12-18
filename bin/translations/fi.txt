@@ -1,0 +1,155 @@
+d0fbda|Sivua ei löytynyt
+57304a|Tästä osoitteesta ei löytynyt mitään. Kokeile hakua.
+17aed6|%s kommentti ¦ %s kommenttia
+496c55|Kommentointi on suljettu.
+b58273|Siirry sisältöön
+682160|Pehmeä
+1d565b|Kortti
+6d1ca8|Kehystetty
+787905|Pehmeät kulmat
+b82bd6|Alleviivatut linkit
+280022|Logon leveys (px, 0 = automaattinen)
+53b919|Näytä sivuston nimi logon vieressä
+c22227|Näytä sivuston kuvaus nimen alla
+603850|Typografia
+ab2c0c|Fonttikoot pikseleinä. Jätä 0, jos haluat käyttää teeman kokoa.
+9dffbf|Teksti
+ac67fc|Otsikko %d
+89082e|Otsikko %d mobiilissa
+40e8d8|Valikon fontin paksuus
+618ace|Teeman oletus
+960b44|Normaali
+87f8a6|Keskipaksu
+ae4cf6|Puolilihava
+114c30|Lihavoitu
+ebd9be|Asettelu
+266d22|Sivuston asettelu
+899930|Leveä (ylä- ja alatunniste koko leveydeltä)
+a016fc|Kehystetty (koko sivusto keskitetyssä laatikossa)
+bf3201|Koko leveys (ei sivumarginaaleja)
+984cc2|Säiliön leveys (px)
+bf8ab4|Sivupalkin leveys (px)
+c2e6cf|Sisältö ja oikea sivupalkki
+2ae9d7|Vasen sivupalkki ja sisältö
+5b89bf|Vain sisältö
+37af42|Blogi, arkistot ja haku
+c29dd5|Yksittäiset artikkelit
+453ace|Sivut
+bf50d5|Ylätunniste
+95d057|Ylätunnisteen asettelu
+b05ecf|Logo vasemmalla, valikko oikealla
+f5fd86|Logo keskellä, valikko alla
+81c33d|Pystysuuntainen ylätunniste vasemmalla (leveät näytöt)
+ef6936|Pystysuuntaisen ylätunnisteen leveys (px)
+0e0cf6|Pidä ylätunniste näkyvissä vieritettäessä (kiinteä ylätunniste)
+1b98ea|Tila ylätunnisteen sisällön yläpuolella (px)
+85bccf|Tila ylätunnisteen sisällön alapuolella (px)
+cc580f|Tila ylätunnisteen sisällön vasemmalla puolella (px, 0 = automaattinen)
+ee3bd7|Tila ylätunnisteen sisällön oikealla puolella (px, 0 = automaattinen)
+6a4b49|Tila kunkin valikkolinkin vasemmalla ja oikealla puolella (px, 0 = automaattinen)
+30459d|Näytä hakukuvake ylätunnisteessa
+cd8398|Näytä sosiaalisen median linkit ylätunnisteessa
+e78674|Ylätunnisteen painikkeen teksti (tyhjä = ei painiketta)
+b52965|Ylätunnisteen painikkeen linkki
+6a6868|Avaa ylätunnisteen painike uudessa välilehdessä
+25365d|Mukautuksen asettelu (nopein)
+345238|Lohkomallin osa (muokkaus lohkoilla)
+724d29|Rakenna ylätunniste käyttäen
+cf6dbc|Rakenna alatunniste käyttäen
+be8df1|Blogi
+98bfb2|Sarakkeet artikkelilistoissa
+9d2923|1 sarake
+fc3e36|2 saraketta
+7f6ed1|3 saraketta
+f7be75|Katkelman pituus (sanaa)
+92d824|Näytä päivämäärä
+a352d8|Näytä kirjoittaja
+8e5679|Näytä kategoriat
+18e47b|Näytä kirjoittajalaatikko yksittäisten artikkelien alla
+4622a6|Näytä jakopainikkeet yksittäisten artikkelien alla
+475d58|Näytä linkit edelliseen ja seuraavaan artikkeliin
+ded40f|Alatunniste
+08bd36|Alatunnisteen vimpainsarakkeet
+2a8997|Ei vimpainsarakkeita
+08c1b3|Näytä sosiaalisen median linkit alatunnisteessa
+7f9a2f|Näytä Takaisin ylös -painike
+936ca8|Takaisin ylös -painikkeen sijainti
+5968e3|Oikea alakulma
+b67554|Vasen alakulma
+705215|Tekijänoikeusteksti
+c2b5d5|Käytä paikkamerkkeinä {year} ja {site_title}.
+07c279|Sosiaalisen median linkit
+f3c0f1|Täytä käyttämäsi profiilit. Ota ne käyttöön Ylätunniste- ja Alatunniste-osioissa.
+a3b8bc|Sivun otsikkopalkki
+3bb659|Näytä otsikkopalkki ylätunnisteen alla
+b8fb2c|Näytä leivänmurupolku otsikkopalkissa
+bf6bee|Tekstin tasaus
+945d5e|Vasen
+4f1f60|Keskitetty
+92b09c|Oikea
+630ce5|Tila ylä- ja alapuolella (px)
+368d9a|Taustaväri
+5f111a|Tekstin väri
+69ee1a|Taustakuva
+a9ded1|Tausta
+9aa482|Vaihtoehtoinen tausta
+19dc8d|Himmeä teksti
+02acbf|Linkit ja painikkeet
+2b32ef|Linkit ja painikkeet osoitettaessa
+e31350|Reunat
+846cfb|Alleviivaa linkit tekstissä
+607010|Ylätunnisteen tausta
+c47d98|Ylätunnisteen teksti ja sivuston nimi
+f16e55|Valikon linkit
+88ff8e|Valikon linkit osoitettaessa
+62f8b3|Nykyisen sivun valikkolinkki
+c33d77|Alavalikon tausta
+626ded|Painikkeen tausta
+111082|Painikkeen teksti
+5a14be|Painikkeen tausta osoitettaessa
+00cf17|Tyhjä käyttää yllä olevia värejä.
+ce8ae9|Sähköposti
+7c491b|Takaisin ylös
+e221d5|Jaa:
+f463b4|SmokyThemen asetukset
+7a1920|Oletus
+c6574f|Piilota otsikko (ruudunlukijat lukevat sen silti)
+525a68|Läpinäkyvä ylätunniste sisällön päällä
+135754|Sisällön viereen näytettävät vimpaimet.
+3efa3f|Alatunnisteen sarake %d
+6eb4fb|Näytetään alatunnisteessa. Sarakkeiden määrä asetetaan Mukauttimessa.
+6a660a|SmokyTheme
+5522b7|Kirjoittaja:
+8cf04a|Etusivu
+1cdb52|Leivänmurupolku
+d68057|Toimintakehotus
+0146b8|Lyhyt viesti ja painike värillisellä taustalla.
+1c9f5b|Valmis keskustelemaan?
+02d448|Ota yhteyttä
+39b8b9|Kolme etua
+5d4f30|Kolme saraketta, joissa kussakin otsikko ja lyhyt teksti.
+93c556|Ensimmäinen etu
+48b26a|Kuvaile hyöty yhdellä tai kahdella lyhyellä lauseella.
+632bcf|Toinen etu
+6a403d|Kolmas etu
+1339f7|Hero-osio taustakuvalla
+7d689d|Koko leveyden kansikuva sivun yläosaan. Valitse taustakuva ja ota tälle sivulle käyttöön ”Läpinäkyvä ylätunniste sisällön päällä”.
+ab5317|Selkeä otsikko, joka kertoo mitä teet
+389bb0|Yksi tai kaksi lausetta, jotka kertovat kenelle tämä on ja miksi sillä on merkitystä.
+be11c7|Aloita
+e0a67c|Hero
+33fbf1|Suuri otsikko, lyhyt teksti ja kaksi painiketta.
+d59048|Lue lisää
+cfac2b|Hakutulokset haulle: %s
+219ff7|Sivupalkki
+dd1f77|Edellinen
+10ac3d|Seuraava
+9076cb|Ei löytynyt mitään
+8f409f|Mikään ei vastannut hakuasi. Kokeile muita hakusanoja.
+52edbb|Täällä ei ole vielä mitään.
+193cfc|Sivu
+9997e1|Jatka lukemista<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Alatunnisteen valikko
+133484|Haku
+b59d0d|Päävalikko
+b61541|Valikko

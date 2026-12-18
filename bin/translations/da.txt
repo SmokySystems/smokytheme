@@ -1,0 +1,155 @@
+d0fbda|Siden blev ikke fundet
+57304a|Der blev ikke fundet noget på denne adresse. Prøv at søge i stedet.
+17aed6|%s kommentar ¦ %s kommentarer
+496c55|Kommentarer er lukkede.
+b58273|Gå til indhold
+682160|Blød
+1d565b|Kort
+6d1ca8|Indrammet
+787905|Bløde hjørner
+b82bd6|Understregede links
+280022|Logoets bredde (px, 0 = automatisk)
+53b919|Vis webstedets titel ved siden af logoet
+c22227|Vis undertitlen under webstedets titel
+603850|Typografi
+ab2c0c|Skriftstørrelser i pixels. Lad 0 stå for at beholde temaets størrelse.
+9dffbf|Tekst
+ac67fc|Overskrift %d
+89082e|Overskrift %d på mobil
+40e8d8|Menuens skrifttykkelse
+618ace|Temaets standard
+960b44|Normal
+87f8a6|Medium
+ae4cf6|Halvfed
+114c30|Fed
+ebd9be|Layout
+266d22|Webstedets layout
+899930|Bred (sidehoved og sidefod i fuld bredde)
+a016fc|Indrammet (hele webstedet i en centreret boks)
+bf3201|Fuld bredde (ingen sidemargener)
+984cc2|Containerens bredde (px)
+bf8ab4|Sidebjælkens bredde (px)
+c2e6cf|Indhold og sidebjælke til højre
+2ae9d7|Sidebjælke til venstre og indhold
+5b89bf|Kun indhold
+37af42|Blog, arkiver og søgning
+c29dd5|Enkelte indlæg
+453ace|Sider
+bf50d5|Sidehoved
+95d057|Sidehovedets layout
+b05ecf|Logo til venstre, menu til højre
+f5fd86|Logo centreret, menu nedenunder
+81c33d|Lodret sidehoved til venstre (brede skærme)
+ef6936|Det lodrette sidehoveds bredde (px)
+0e0cf6|Hold sidehovedet synligt ved scrolling (fast sidehoved)
+1b98ea|Afstand over sidehovedets indhold (px)
+85bccf|Afstand under sidehovedets indhold (px)
+cc580f|Afstand til venstre for sidehovedets indhold (px, 0 = automatisk)
+ee3bd7|Afstand til højre for sidehovedets indhold (px, 0 = automatisk)
+6a4b49|Afstand til venstre og højre for hvert menulink (px, 0 = automatisk)
+30459d|Vis et søgeikon i sidehovedet
+cd8398|Vis sociale links i sidehovedet
+e78674|Tekst på knappen i sidehovedet (tom = ingen knap)
+b52965|Link til knappen i sidehovedet
+6a6868|Åbn knappen i sidehovedet i en ny fane
+25365d|Tilpasserens layout (hurtigst)
+345238|Blokskabelondel (redigeres med blokke)
+724d29|Byg sidehovedet med
+cf6dbc|Byg sidefoden med
+be8df1|Blog
+98bfb2|Kolonner i indlægslister
+9d2923|1 kolonne
+fc3e36|2 kolonner
+7f6ed1|3 kolonner
+f7be75|Uddragets længde (ord)
+92d824|Vis datoen
+a352d8|Vis forfatteren
+8e5679|Vis kategorierne
+18e47b|Vis en forfatterboks under enkelte indlæg
+4622a6|Vis delingsknapper under enkelte indlæg
+475d58|Vis links til forrige og næste indlæg
+ded40f|Sidefod
+08bd36|Widgetkolonner i sidefoden
+2a8997|Ingen widgetkolonner
+08c1b3|Vis sociale links i sidefoden
+7f9a2f|Vis en knap til at gå til toppen
+936ca8|Placering af knappen til at gå til toppen
+5968e3|Nederst til højre
+b67554|Nederst til venstre
+705215|Copyrighttekst
+c2b5d5|Brug {year} og {site_title} som pladsholdere.
+07c279|Sociale links
+f3c0f1|Udfyld de profiler, du bruger. Slå dem til i afsnittene Sidehoved og Sidefod.
+a3b8bc|Sidens titellinje
+3bb659|Vis en titellinje under sidehovedet
+b8fb2c|Vis brødkrummesti i titellinjen
+bf6bee|Tekstjustering
+945d5e|Venstre
+4f1f60|Centreret
+92b09c|Højre
+630ce5|Afstand over og under (px)
+368d9a|Baggrundsfarve
+5f111a|Tekstfarve
+69ee1a|Baggrundsbillede
+a9ded1|Baggrund
+9aa482|Alternativ baggrund
+19dc8d|Dæmpet tekst
+02acbf|Links og knapper
+2b32ef|Links og knapper ved svævning
+e31350|Kanter
+846cfb|Understreg links i tekst
+607010|Sidehovedets baggrund
+c47d98|Sidehovedets tekst og webstedets titel
+f16e55|Menulinks
+88ff8e|Menulinks ved svævning
+62f8b3|Menulink til den aktuelle side
+c33d77|Undermenuens baggrund
+626ded|Knappens baggrund
+111082|Knappens tekst
+5a14be|Knappens baggrund ved svævning
+00cf17|Tomt felt bruger farverne ovenfor.
+ce8ae9|E-mail
+7c491b|Til toppen
+e221d5|Del:
+f463b4|SmokyTheme-indstillinger
+7a1920|Standard
+c6574f|Skjul titlen (skærmlæsere læser den stadig)
+525a68|Gennemsigtigt sidehoved over indholdet
+135754|Widgets, der vises ved siden af dit indhold.
+3efa3f|Sidefodskolonne %d
+6eb4fb|Vises i sidefoden. Antallet af kolonner indstilles i Tilpasseren.
+6a660a|SmokyTheme
+5522b7|Af
+8cf04a|Forside
+1cdb52|Brødkrummesti
+d68057|Opfordring til handling
+0146b8|En kort besked med en knap på en farvet baggrund.
+1c9f5b|Klar til at snakke?
+02d448|Kontakt os
+39b8b9|Tre fordele
+5d4f30|Tre kolonner med en overskrift og en kort tekst i hver.
+93c556|Første fordel
+48b26a|Beskriv fordelen i en eller to korte sætninger.
+632bcf|Anden fordel
+6a403d|Tredje fordel
+1339f7|Hero med baggrundsbillede
+7d689d|Et omslag i fuld bredde til toppen af en side. Vælg et baggrundsbillede, og slå “Gennemsigtigt sidehoved over indholdet” til for denne side.
+ab5317|En klar overskrift, der siger, hvad du laver
+389bb0|En eller to sætninger, der forklarer, hvem det er til, og hvorfor det betyder noget.
+be11c7|Kom i gang
+e0a67c|Hero
+33fbf1|En stor overskrift, en kort tekst og to knapper.
+d59048|Læs mere
+cfac2b|Søgeresultater for: %s
+219ff7|Sidebjælke
+dd1f77|Forrige
+10ac3d|Næste
+9076cb|Intet fundet
+8f409f|Intet matchede din søgning. Prøv andre søgeord.
+52edbb|Der er ikke noget her endnu.
+193cfc|Side
+9997e1|Fortsæt med at læse<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Sidefodsmenu
+133484|Søg
+b59d0d|Hovedmenu
+b61541|Menu

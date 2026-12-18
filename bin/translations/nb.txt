@@ -1,0 +1,155 @@
+d0fbda|Siden ble ikke funnet
+57304a|Ingenting ble funnet på denne adressen. Prøv å søke i stedet.
+17aed6|%s kommentar ¦ %s kommentarer
+496c55|Kommentarer er stengt.
+b58273|Gå til innhold
+682160|Myk
+1d565b|Kort
+6d1ca8|Innrammet
+787905|Myke hjørner
+b82bd6|Understrekede lenker
+280022|Logobredde (px, 0 = automatisk)
+53b919|Vis nettstedets tittel ved siden av logoen
+c22227|Vis undertittelen under nettstedets tittel
+603850|Typografi
+ab2c0c|Skriftstørrelser i piksler. La 0 stå for å beholde temaets størrelse.
+9dffbf|Tekst
+ac67fc|Overskrift %d
+89082e|Overskrift %d på mobil
+40e8d8|Menyens skrifttykkelse
+618ace|Temaets standard
+960b44|Normal
+87f8a6|Medium
+ae4cf6|Halvfet
+114c30|Fet
+ebd9be|Oppsett
+266d22|Nettstedets oppsett
+899930|Bred (topptekst og bunntekst i full bredde)
+a016fc|Innrammet (hele nettstedet i en sentrert boks)
+bf3201|Full bredde (ingen sidemarger)
+984cc2|Beholderbredde (px)
+bf8ab4|Sidefeltets bredde (px)
+c2e6cf|Innhold og sidefelt til høyre
+2ae9d7|Sidefelt til venstre og innhold
+5b89bf|Bare innhold
+37af42|Blogg, arkiver og søk
+c29dd5|Enkeltinnlegg
+453ace|Sider
+bf50d5|Topptekst
+95d057|Topptekstoppsett
+b05ecf|Logo til venstre, meny til høyre
+f5fd86|Logo sentrert, meny under
+81c33d|Vertikal topptekst til venstre (brede skjermer)
+ef6936|Bredde på vertikal topptekst (px)
+0e0cf6|Behold topptekstens synlighet ved rulling (fast topptekst)
+1b98ea|Avstand over topptekstens innhold (px)
+85bccf|Avstand under topptekstens innhold (px)
+cc580f|Avstand til venstre for topptekstens innhold (px, 0 = automatisk)
+ee3bd7|Avstand til høyre for topptekstens innhold (px, 0 = automatisk)
+6a4b49|Avstand til venstre og høyre for hver menylenke (px, 0 = automatisk)
+30459d|Vis et søkeikon i topptekst
+cd8398|Vis sosiale lenker i topptekst
+e78674|Tekst på knappen i topptekst (tom = ingen knapp)
+b52965|Lenke for knappen i topptekst
+6a6868|Åpne knappen i topptekst i en ny fane
+25365d|Tilpasserens oppsett (raskest)
+345238|Blokkmaldel (redigeres med blokker)
+724d29|Bygg topptekst med
+cf6dbc|Bygg bunntekst med
+be8df1|Blogg
+98bfb2|Kolonner i innleggslister
+9d2923|1 kolonne
+fc3e36|2 kolonner
+7f6ed1|3 kolonner
+f7be75|Utdragets lengde (ord)
+92d824|Vis datoen
+a352d8|Vis forfatteren
+8e5679|Vis kategoriene
+18e47b|Vis en forfatterboks under enkeltinnlegg
+4622a6|Vis delingsknapper under enkeltinnlegg
+475d58|Vis lenker til forrige og neste innlegg
+ded40f|Bunntekst
+08bd36|Widgetkolonner i bunnteksten
+2a8997|Ingen widgetkolonner
+08c1b3|Vis sosiale lenker i bunnteksten
+7f9a2f|Vis en knapp for å gå til toppen
+936ca8|Plassering av knappen for å gå til toppen
+5968e3|Nederst til høyre
+b67554|Nederst til venstre
+705215|Opphavsrettstekst
+c2b5d5|Bruk {year} og {site_title} som plassholdere.
+07c279|Sosiale lenker
+f3c0f1|Fyll inn profilene du bruker. Slå dem på i delene Topptekst og Bunntekst.
+a3b8bc|Sidens tittellinje
+3bb659|Vis en tittellinje under topptekst
+b8fb2c|Vis brødsmulesti i tittellinjen
+bf6bee|Tekstjustering
+945d5e|Venstre
+4f1f60|Sentrert
+92b09c|Høyre
+630ce5|Avstand over og under (px)
+368d9a|Bakgrunnsfarge
+5f111a|Tekstfarge
+69ee1a|Bakgrunnsbilde
+a9ded1|Bakgrunn
+9aa482|Alternativ bakgrunn
+19dc8d|Dempet tekst
+02acbf|Lenker og knapper
+2b32ef|Lenker og knapper ved hovring
+e31350|Kantlinjer
+846cfb|Understrek lenker i tekst
+607010|Topptekstens bakgrunn
+c47d98|Topptekstens tekst og nettstedets tittel
+f16e55|Menylenker
+88ff8e|Menylenker ved hovring
+62f8b3|Menylenke for gjeldende side
+c33d77|Undermenyens bakgrunn
+626ded|Knappens bakgrunn
+111082|Knappens tekst
+5a14be|Knappens bakgrunn ved hovring
+00cf17|Tomt felt bruker fargene ovenfor.
+ce8ae9|E-post
+7c491b|Til toppen
+e221d5|Del:
+f463b4|SmokyTheme-innstillinger
+7a1920|Standard
+c6574f|Skjul tittelen (skjermlesere leser den fortsatt)
+525a68|Gjennomsiktig topptekst over innholdet
+135754|Widgeter som vises ved siden av innholdet ditt.
+3efa3f|Bunntekstkolonne %d
+6eb4fb|Vises i bunnteksten. Antall kolonner angis i Tilpasseren.
+6a660a|SmokyTheme
+5522b7|Av
+8cf04a|Forside
+1cdb52|Brødsmulesti
+d68057|Oppfordring til handling
+0146b8|En kort melding med en knapp på en farget bakgrunn.
+1c9f5b|Klar for en prat?
+02d448|Kontakt oss
+39b8b9|Tre fordeler
+5d4f30|Tre kolonner med en overskrift og en kort tekst i hver.
+93c556|Første fordel
+48b26a|Beskriv nytten i en eller to korte setninger.
+632bcf|Andre fordel
+6a403d|Tredje fordel
+1339f7|Hero med bakgrunnsbilde
+7d689d|Et omslag i full bredde for toppen av en side. Velg et bakgrunnsbilde og slå på «Gjennomsiktig topptekst over innholdet» for denne siden.
+ab5317|En tydelig overskrift som sier hva du gjør
+389bb0|En eller to setninger som forklarer hvem det er for og hvorfor det betyr noe.
+be11c7|Kom i gang
+e0a67c|Hero
+33fbf1|En stor overskrift, en kort tekst og to knapper.
+d59048|Les mer
+cfac2b|Søkeresultater for: %s
+219ff7|Sidefelt
+dd1f77|Forrige
+10ac3d|Neste
+9076cb|Ingenting funnet
+8f409f|Ingenting passet med søket ditt. Prøv andre søkeord.
+52edbb|Det er ingenting her ennå.
+193cfc|Side
+9997e1|Fortsett å lese<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Bunntekstmeny
+133484|Søk
+b59d0d|Hovedmeny
+b61541|Meny

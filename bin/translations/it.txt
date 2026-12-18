@@ -1,0 +1,155 @@
+d0fbda|Pagina non trovata
+57304a|Non è stato trovato nulla a questo indirizzo. Prova a fare una ricerca.
+17aed6|%s commento ¦ %s commenti
+496c55|I commenti sono chiusi.
+b58273|Vai al contenuto
+682160|Morbido
+1d565b|Scheda
+6d1ca8|Con riquadro
+787905|Angoli arrotondati
+b82bd6|Link sottolineati
+280022|Larghezza del logo (px, 0 = automatica)
+53b919|Mostra il titolo del sito accanto al logo
+c22227|Mostra il sottotitolo sotto il titolo del sito
+603850|Tipografia
+ab2c0c|Dimensioni dei caratteri in pixel. Lascia 0 per mantenere la dimensione del tema.
+9dffbf|Testo
+ac67fc|Titolo %d
+89082e|Titolo %d su mobile
+40e8d8|Spessore del menu
+618ace|Predefinito del tema
+960b44|Normale
+87f8a6|Medio
+ae4cf6|Semigrassetto
+114c30|Grassetto
+ebd9be|Layout
+266d22|Layout del sito
+899930|Largo (header e footer a tutta larghezza)
+a016fc|Con riquadro (l’intero sito in un riquadro centrato)
+bf3201|Larghezza piena (senza margini laterali)
+984cc2|Larghezza del contenitore (px)
+bf8ab4|Larghezza della barra laterale (px)
+c2e6cf|Contenuto e barra laterale a destra
+2ae9d7|Barra laterale a sinistra e contenuto
+5b89bf|Solo contenuto
+37af42|Blog, archivi e ricerca
+c29dd5|Articoli singoli
+453ace|Pagine
+bf50d5|Header
+95d057|Layout dell’header
+b05ecf|Logo a sinistra, menu a destra
+f5fd86|Logo centrato, menu sotto
+81c33d|Header verticale a sinistra (schermi larghi)
+ef6936|Larghezza dell’header verticale (px)
+0e0cf6|Mantieni l’header visibile durante lo scorrimento (header fisso)
+1b98ea|Spazio sopra il contenuto dell’header (px)
+85bccf|Spazio sotto il contenuto dell’header (px)
+cc580f|Spazio a sinistra del contenuto dell’header (px, 0 = automatico)
+ee3bd7|Spazio a destra del contenuto dell’header (px, 0 = automatico)
+6a4b49|Spazio a sinistra e a destra di ogni link del menu (px, 0 = automatico)
+30459d|Mostra un’icona di ricerca nell’header
+cd8398|Mostra i link social nell’header
+e78674|Testo del pulsante dell’header (vuoto = nessun pulsante)
+b52965|Link del pulsante dell’header
+6a6868|Apri il pulsante dell’header in una nuova scheda
+25365d|Layout del Personalizza (il più veloce)
+345238|Parte di template a blocchi (modificabile con i blocchi)
+724d29|Crea l’header con
+cf6dbc|Crea il footer con
+be8df1|Blog
+98bfb2|Colonne negli elenchi di articoli
+9d2923|1 colonna
+fc3e36|2 colonne
+7f6ed1|3 colonne
+f7be75|Lunghezza dell’estratto (parole)
+92d824|Mostra la data
+a352d8|Mostra l’autore
+8e5679|Mostra le categorie
+18e47b|Mostra un riquadro autore sotto gli articoli singoli
+4622a6|Mostra i pulsanti di condivisione sotto gli articoli singoli
+475d58|Mostra i link all’articolo precedente e successivo
+ded40f|Footer
+08bd36|Colonne di widget del footer
+2a8997|Nessuna colonna di widget
+08c1b3|Mostra i link social nel footer
+7f9a2f|Mostra un pulsante per tornare su
+936ca8|Posizione del pulsante per tornare su
+5968e3|In basso a destra
+b67554|In basso a sinistra
+705215|Testo del copyright
+c2b5d5|Usa {year} e {site_title} come segnaposto.
+07c279|Link social
+f3c0f1|Compila i profili che usi. Attivali nelle sezioni Header e Footer.
+a3b8bc|Barra del titolo della pagina
+3bb659|Mostra una barra del titolo sotto l’header
+b8fb2c|Mostra la briciole di pane nella barra del titolo
+bf6bee|Allineamento del testo
+945d5e|Sinistra
+4f1f60|Centro
+92b09c|Destra
+630ce5|Spazio sopra e sotto (px)
+368d9a|Colore di sfondo
+5f111a|Colore del testo
+69ee1a|Immagine di sfondo
+a9ded1|Sfondo
+9aa482|Sfondo alternativo
+19dc8d|Testo attenuato
+02acbf|Link e pulsanti
+2b32ef|Link e pulsanti al passaggio del mouse
+e31350|Bordi
+846cfb|Sottolinea i link nel testo
+607010|Sfondo dell’header
+c47d98|Testo dell’header e titolo del sito
+f16e55|Link del menu
+88ff8e|Link del menu al passaggio del mouse
+62f8b3|Link del menu della pagina corrente
+c33d77|Sfondo del sottomenu
+626ded|Sfondo del pulsante
+111082|Testo del pulsante
+5a14be|Sfondo del pulsante al passaggio del mouse
+00cf17|Se vuoto, vengono usati i colori sopra.
+ce8ae9|E-mail
+7c491b|Torna su
+e221d5|Condividi:
+f463b4|Impostazioni di SmokyTheme
+7a1920|Predefinito
+c6574f|Nascondi il titolo (gli screen reader lo leggono comunque)
+525a68|Header trasparente sopra il contenuto
+135754|Widget mostrati accanto al tuo contenuto.
+3efa3f|Colonna del footer %d
+6eb4fb|Mostrato nel footer. Il numero di colonne si imposta nel Personalizza.
+6a660a|SmokyTheme
+5522b7|Di
+8cf04a|Home
+1cdb52|Briciole di pane
+d68057|Invito all’azione
+0146b8|Un breve messaggio con un pulsante su sfondo colorato.
+1c9f5b|Pronto a parlarne?
+02d448|Contattaci
+39b8b9|Tre vantaggi
+5d4f30|Tre colonne, ciascuna con un titolo e un breve testo.
+93c556|Primo vantaggio
+48b26a|Descrivi il beneficio in una o due frasi brevi.
+632bcf|Secondo vantaggio
+6a403d|Terzo vantaggio
+1339f7|Hero con immagine di sfondo
+7d689d|Una copertina a tutta larghezza per la parte alta di una pagina. Scegli un’immagine di sfondo e attiva «Header trasparente sopra il contenuto» per questa pagina.
+ab5317|Un titolo chiaro che dice cosa fai
+389bb0|Una o due frasi che spiegano a chi è rivolto e perché è importante.
+be11c7|Inizia
+e0a67c|Hero
+33fbf1|Un titolo grande, un breve testo e due pulsanti.
+d59048|Scopri di più
+cfac2b|Risultati della ricerca per: %s
+219ff7|Barra laterale
+dd1f77|Precedente
+10ac3d|Successivo
+9076cb|Nessun risultato
+8f409f|Nessun risultato corrisponde alla tua ricerca. Prova con altre parole chiave.
+52edbb|Non c’è ancora nulla qui.
+193cfc|Pagina
+9997e1|Continua a leggere<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu del footer
+133484|Cerca
+b59d0d|Menu principale
+b61541|Menu

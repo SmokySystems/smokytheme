@@ -1,0 +1,155 @@
+d0fbda|No s’ha trobat la pàgina
+57304a|No s’ha trobat res en aquesta adreça. Prova de fer una cerca.
+17aed6|%s comentari ¦ %s comentaris
+496c55|Els comentaris estan tancats.
+b58273|Salta al contingut
+682160|Suau
+1d565b|Targeta
+6d1ca8|Amb marc
+787905|Cantonades suaus
+b82bd6|Enllaços subratllats
+280022|Amplada del logotip (px, 0 = automàtica)
+53b919|Mostra el títol del lloc al costat del logotip
+c22227|Mostra el lema sota el títol del lloc
+603850|Tipografia
+ab2c0c|Mides de lletra en píxels. Deixa 0 per mantenir la mida del tema.
+9dffbf|Text
+ac67fc|Encapçalament %d
+89082e|Encapçalament %d al mòbil
+40e8d8|Gruix del menú
+618ace|Valor per defecte del tema
+960b44|Normal
+87f8a6|Mitjà
+ae4cf6|Seminegreta
+114c30|Negreta
+ebd9be|Disseny
+266d22|Disseny del lloc
+899930|Ample (capçalera i peu a tota l’amplada)
+a016fc|Amb marc (tot el lloc en una caixa centrada)
+bf3201|Amplada completa (sense marges laterals)
+984cc2|Amplada del contenidor (px)
+bf8ab4|Amplada de la barra lateral (px)
+c2e6cf|Contingut i barra lateral a la dreta
+2ae9d7|Barra lateral a l’esquerra i contingut
+5b89bf|Només contingut
+37af42|Blog, arxius i cerca
+c29dd5|Entrades individuals
+453ace|Pàgines
+bf50d5|Capçalera
+95d057|Disseny de la capçalera
+b05ecf|Logotip a l’esquerra, menú a la dreta
+f5fd86|Logotip centrat, menú a sota
+81c33d|Capçalera vertical a l’esquerra (pantalles amples)
+ef6936|Amplada de la capçalera vertical (px)
+0e0cf6|Mantén la capçalera visible en desplaçar-se (capçalera fixa)
+1b98ea|Espai sobre el contingut de la capçalera (px)
+85bccf|Espai sota el contingut de la capçalera (px)
+cc580f|Espai a l’esquerra del contingut de la capçalera (px, 0 = automàtic)
+ee3bd7|Espai a la dreta del contingut de la capçalera (px, 0 = automàtic)
+6a4b49|Espai a l’esquerra i a la dreta de cada enllaç del menú (px, 0 = automàtic)
+30459d|Mostra una icona de cerca a la capçalera
+cd8398|Mostra els enllaços socials a la capçalera
+e78674|Text del botó de la capçalera (buit = sense botó)
+b52965|Enllaç del botó de la capçalera
+6a6868|Obre el botó de la capçalera en una pestanya nova
+25365d|Disseny del Personalitzador (el més ràpid)
+345238|Part de plantilla de blocs (s’edita amb blocs)
+724d29|Crea la capçalera amb
+cf6dbc|Crea el peu de pàgina amb
+be8df1|Blog
+98bfb2|Columnes a les llistes d’entrades
+9d2923|1 columna
+fc3e36|2 columnes
+7f6ed1|3 columnes
+f7be75|Llargada de l’extracte (paraules)
+92d824|Mostra la data
+a352d8|Mostra l’autor
+8e5679|Mostra les categories
+18e47b|Mostra un quadre d’autor sota les entrades individuals
+4622a6|Mostra botons per compartir sota les entrades individuals
+475d58|Mostra enllaços a l’entrada anterior i la següent
+ded40f|Peu de pàgina
+08bd36|Columnes de ginys al peu de pàgina
+2a8997|Sense columnes de ginys
+08c1b3|Mostra els enllaços socials al peu de pàgina
+7f9a2f|Mostra un botó per tornar amunt
+936ca8|Posició del botó per tornar amunt
+5968e3|A baix a la dreta
+b67554|A baix a l’esquerra
+705215|Text de copyright
+c2b5d5|Utilitza {year} i {site_title} com a marcadors.
+07c279|Enllaços socials
+f3c0f1|Omple els perfils que fas servir. Activa’ls a les seccions Capçalera i Peu de pàgina.
+a3b8bc|Barra de títol de la pàgina
+3bb659|Mostra una barra de títol sota la capçalera
+b8fb2c|Mostra el camí de navegació a la barra de títol
+bf6bee|Alineació del text
+945d5e|Esquerra
+4f1f60|Centre
+92b09c|Dreta
+630ce5|Espai a dalt i a baix (px)
+368d9a|Color de fons
+5f111a|Color del text
+69ee1a|Imatge de fons
+a9ded1|Fons
+9aa482|Fons alternatiu
+19dc8d|Text atenuat
+02acbf|Enllaços i botons
+2b32ef|Enllaços i botons en passar-hi per sobre
+e31350|Vores
+846cfb|Subratlla els enllaços del text
+607010|Fons de la capçalera
+c47d98|Text de la capçalera i títol del lloc
+f16e55|Enllaços del menú
+88ff8e|Enllaços del menú en passar-hi per sobre
+62f8b3|Enllaç del menú de la pàgina actual
+c33d77|Fons del submenú
+626ded|Fons del botó
+111082|Text del botó
+5a14be|Fons del botó en passar-hi per sobre
+00cf17|Si és buit, s’usen els colors anteriors.
+ce8ae9|Correu electrònic
+7c491b|Torna amunt
+e221d5|Comparteix:
+f463b4|Configuració de SmokyTheme
+7a1920|Per defecte
+c6574f|Amaga el títol (els lectors de pantalla encara el llegeixen)
+525a68|Capçalera transparent sobre el contingut
+135754|Ginys que es mostren al costat del teu contingut.
+3efa3f|Columna del peu de pàgina %d
+6eb4fb|Es mostra al peu de pàgina. El nombre de columnes s’estableix al Personalitzador.
+6a660a|SmokyTheme
+5522b7|Per
+8cf04a|Inici
+1cdb52|Camí de navegació
+d68057|Crida a l’acció
+0146b8|Un missatge breu amb un botó sobre un fons de color.
+1c9f5b|Parlem?
+02d448|Contacta amb nosaltres
+39b8b9|Tres avantatges
+5d4f30|Tres columnes, cadascuna amb un títol i un text breu.
+93c556|Primer avantatge
+48b26a|Descriu el benefici en una o dues frases curtes.
+632bcf|Segon avantatge
+6a403d|Tercer avantatge
+1339f7|Portada amb imatge de fons
+7d689d|Una portada a tota l’amplada per a la part superior d’una pàgina. Tria una imatge de fons i activa «Capçalera transparent sobre el contingut» en aquesta pàgina.
+ab5317|Un títol clar que digui què fas
+389bb0|Una o dues frases que expliquin a qui va dirigit i per què importa.
+be11c7|Comença
+e0a67c|Portada
+33fbf1|Un títol gran, un text breu i dos botons.
+d59048|Més informació
+cfac2b|Resultats de la cerca de: %s
+219ff7|Barra lateral
+dd1f77|Anterior
+10ac3d|Següent
+9076cb|No s’ha trobat res
+8f409f|Res no coincideix amb la teva cerca. Prova amb altres paraules clau.
+52edbb|Encara no hi ha res aquí.
+193cfc|Pàgina
+9997e1|Continua llegint<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menú del peu de pàgina
+133484|Cerca
+b59d0d|Menú principal
+b61541|Menú
